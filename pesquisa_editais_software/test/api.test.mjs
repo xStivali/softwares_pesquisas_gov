@@ -5,6 +5,7 @@ import path from 'node:path';
 import { makeServer,root } from '../server.mjs';
 import { statusOf } from '../backend/status.mjs';
 import { participation } from '../backend/store.mjs';
+import { configuration } from '../backend/config.mjs';
 import { relevantProcurement } from '../backend/sources.mjs';
 import { identifiedPDF,ambiguousPDF } from './fixtures.mjs';
 
@@ -54,6 +55,26 @@ test('registros PNCP podem ser consultados e revisados pelo identificador comple
     assert.equal((await fetch(base+'/api/records/%ZZ',{headers})).status,400);
   } finally {
     await server.atlas.shutdown();const resolved=path.resolve(dataDir);assert.ok(resolved.startsWith(path.resolve(tempRoot)+path.sep));await fs.rm(resolved,{recursive:true,force:true});
+  }
+});
+
+test('banco Turso é encontrado com qualquer prefixo criado pela integração da Vercel',()=>{
+  const saved={...process.env};
+  try {
+    for(const key of Object.keys(process.env))if(/^(TURSO_|ATLAS_DATABASE_|STORAGE_|BANCO_)/.test(key))delete process.env[key];
+    process.env.BANCO_URL='libsql://atlas-stivas.aws-us-east-1.turso.io';process.env.BANCO_AUTH_TOKEN='token-integracao';
+    let config=configuration({serverless:false});
+    assert.equal(config.databaseURL,'libsql://atlas-stivas.aws-us-east-1.turso.io');assert.equal(config.databaseToken,'token-integracao');
+    // Nomes exatos criados pela integração Turso da Vercel com o prefixo TURSO_DATABASE.
+    process.env.TURSO_DATABASE_URL='libsql://database-bistre-notebook.turso.io';process.env.TURSO_DATABASE_TURSO_AUTH_TOKEN='token-vercel';
+    config=configuration({serverless:false});
+    assert.equal(config.databaseURL,'libsql://database-bistre-notebook.turso.io');assert.equal(config.databaseToken,'token-vercel');
+    delete process.env.TURSO_DATABASE_TURSO_AUTH_TOKEN;
+    process.env.TURSO_DATABASE_URL='libsql://outro.turso.io';process.env.TURSO_AUTH_TOKEN='token-manual';
+    config=configuration({serverless:false});
+    assert.equal(config.databaseURL,'libsql://outro.turso.io','o nome documentado tem prioridade');assert.equal(config.databaseToken,'token-manual');
+  } finally {
+    for(const key of Object.keys(process.env))if(!(key in saved))delete process.env[key];Object.assign(process.env,saved);
   }
 });
 

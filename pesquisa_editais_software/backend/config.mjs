@@ -3,14 +3,25 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+// A integração Turso da Vercel cria as variáveis com um prefixo escolhido na instalação (ex.: TURSO_DATABASE_URL,
+// STORAGE_URL). Os nomes documentados têm prioridade; senão, usa a variável *_URL que aponta para um banco libSQL.
+// Com o prefixo TURSO_DATABASE, a integração cria TURSO_DATABASE_URL e TURSO_DATABASE_TURSO_AUTH_TOKEN.
+function tursoDatabase(env) {
+  const key=['TURSO_DATABASE_URL','ATLAS_DATABASE_URL'].find(name=>env[name]) || Object.keys(env).sort().find(name=>name.endsWith('_URL') && /^libsql:\/\//.test(env[name] || ''));
+  if (!key) return { url:'',token:'' };
+  const prefix=key.slice(0,-'_URL'.length);
+  const token=[prefix+'_AUTH_TOKEN',prefix+'_TURSO_AUTH_TOKEN',prefix+'_TOKEN','TURSO_AUTH_TOKEN','ATLAS_DATABASE_TOKEN'].map(name=>env[name]).find(Boolean);
+  return { url:env[key],token:token || '' };
+}
+
 export function configuration(overrides={}) {
-  const env=process.env,serverless=overrides.serverless ?? Boolean(env.VERCEL);
+  const env=process.env,serverless=overrides.serverless ?? Boolean(env.VERCEL),database=tursoDatabase(env);
   const config = {
     serverless,
     dataDir: path.resolve(env.ATLAS_DATA_DIR || (serverless ? '/tmp/atlas' : path.join(ROOT,'data'))),
     // Turso (libSQL) na Vercel; arquivo SQLite local no desenvolvimento e nos testes.
-    databaseURL: env.TURSO_DATABASE_URL || env.ATLAS_DATABASE_URL || '',
-    databaseToken: env.TURSO_AUTH_TOKEN || env.ATLAS_DATABASE_TOKEN || '',
+    databaseURL: database.url,
+    databaseToken: database.token,
     // Vercel Blob guarda os PDFs enviados quando o token existe; sem ele, ficam em dataDir/uploads.
     blobToken: env.BLOB_READ_WRITE_TOKEN || '',
     cronSecret: env.CRON_SECRET || '',
