@@ -13,9 +13,6 @@ __pycache__
 **/__pycache__
 *.pyc
 *.zip
-Dockerfile
-compose.yaml
-.dockerignore
 validar_pagina.mjs
 atualizar_dados.mjs
 assets/dados.js
