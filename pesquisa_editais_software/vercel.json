@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.mjs": {
+      "maxDuration": 300,
+      "includeFiles": "{backend/taxonomy.json,src/listagem_consolidada.json,src/municipios-br.json,src/seed-documents.json,src/Listagem_Editais_Software_Regiao_2021-2026.xlsx,src/Relatorio_Editais_Software_Regiao_2021-2026.md}"
+    },
+    "api/analisar.py": {
+      "maxDuration": 300,
+      "includeFiles": "{backend/analisar_pdf.py,backend/taxonomy.json,src/municipios-br.json}"
+    }
+  },
+  "rewrites": [
+    { "source": "/login", "destination": "/login.html" },
+    { "source": "/health", "destination": "/api/index" },
+    { "source": "/api/:path((?!analisar$|index$).*)", "destination": "/api/index" }
+  ],
+  "crons": [
+    { "path": "/api/cron/sync", "schedule": "0 10 * * *" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "same-origin" },
+        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://vercel.com https://*.blob.vercel-storage.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'" }
+      ]
+    },
+    {
+      "source": "/(index.html|login.html)?",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    }
+  ]
+}

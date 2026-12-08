@@ -1,0 +1,235 @@
+{
+  "url": "https://www.andradas.mg.gov.br/",
+  "forms": [
+    [
+      "form",
+      {
+        "class": "frmBuscaCompleta_v2",
+        "method": "get",
+        "action": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2",
+        "type": "text",
+        "id": "buscaCompleta_v2",
+        "name": "buscaCompleta_v2",
+        "placeholder": "Buscar",
+        "title": "Buscar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca_v2 btnBuscaCompleta",
+        "type": "submit",
+        "id": "btnBuscaCompleta_v2",
+        "name": "btnBuscaCompleta_v2",
+        "value": "",
+        "title": "Buscar",
+        "aria-label": "Buscar"
+      }
+    ],
+    [
+      "form",
+      {
+        "class": "frmBuscaCompleta_v2",
+        "method": "get",
+        "action": "#"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2",
+        "type": "text",
+        "id": "buscaCompletaMobile_v2",
+        "name": "buscaCompletaMobile_v2",
+        "placeholder": "Buscar",
+        "title": "Buscar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca_v2 btnBuscaCompleta_v2",
+        "type": "submit",
+        "id": "btnBuscaCompleta_v2Mobile",
+        "name": "btnBuscaCompleta_v2",
+        "value": "",
+        "title": "Buscar",
+        "aria-label": "Buscar"
+      }
+    ],
+    [
+      "form",
+      {
+        "class": "frmBuscaAcesso_v2",
+        "method": "get",
+        "action": "#"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2",
+        "type": "text",
+        "id": "buscarServico_v2",
+        "name": "buscarServico_v2",
+        "placeholder": "Buscar serviço",
+        "title": "Buscar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca_v2 btnBuscaCompleta_v2",
+        "type": "submit",
+        "id": "btnBuscarServico_v2",
+        "name": "btnBuscarServico_v2",
+        "value": "",
+        "title": "Buscar serviço",
+        "aria-label": "Buscar serviço"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "csrf",
+        "value": "87db80f94f18fba6ab28a7ac4609afcf-3560ce6017b0097a824dfa1dfc301354"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "_hp_c7f2",
+        "id": "_hp_c7f2",
+        "autocomplete": "off",
+        "tabindex": "-1",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "email",
+        "name": "email",
+        "id": "email",
+        "placeholder": "Digite seu e-mail",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[id]",
+        "id": "captchaNewsletterIdHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[input]",
+        "id": "captchaNewsletterInputHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "id": "captchaModalInput",
+        "class": "form-control mt-2",
+        "placeholder": "Digite o código acima",
+        "autocomplete": "off",
+        "maxlength": "10"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-necessarios",
+        "checked": null,
+        "disabled": null
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-desempenho"
+      }
+    ]
+  ],
+  "links": [
+    [
+      "https://www.andradas.mg.gov.br/pagina/49/lei-paulo-gustavo-edital-andradas",
+      "LEI PAULO GUSTAVO - EDITAL ANDRADAS"
+    ],
+    [
+      "https://sonner.andradas.mg.gov.br/portalcidadao/#78c3e513dd43cb27d8a3e2f376196ffc656d7ea577b2c6fbdbf9fb5a6%C4%B5%C4%B62982476378193871a14f00ea19056a8ea84d3030744933287d1916748b9e10af3d45e3b3ef4283d2a48afe58f1627c582185c38a120420f2a431d19cd440deba998f3d70da247cde99a36b440ae01bd0bb98cbc7e1067af7a2ade32ba9bf22ecf495e31ad389e3ceff7ff350739fe8de439b203ec3eaf45943ca497ca17735cf9374970e94205df76d0dc7fe544d92f6de66656db269a963301e84543063526afae163e833e7daa2cd785",
+      "Licitações"
+    ],
+    [
+      "https://www.andradas.mg.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.andradas.mg.gov.br/noticia/5163/prefeitura-de-andradas-promove-capacitacao-sobre-resgate-de-animais-em-situacoes-de-desastres/",
+      ". 75 . 27 de Novembro de 2026 Causa animal . Prefeitura de Andradas promove capacitação sobre resgate de animais em situações de desastres . Ações foram realizadas em três dias e envolveu estudantes e profissionais de diversas áreas . . Continuar lendo ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/noticia/5162/andradas-celebra-casamento-de-22-casais-em-acao-de-promocao-da-cidadania-e-garantia-de-direitos/",
+      ". 107 . 26 de Novembro de 2026 Assistência Social . Andradas celebra casamento de 22 casais em ação de promoção da cidadania e garantia de direitos . Cerimônia integrou a programação da Defensoria Pública Itinerante e marcou a conversão de uniões estáveis em casamento civil . . Continuar lendo ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/noticia/5161/prefeitura-de-andradas-prepara-decoracao-natalina-com-o-tema-a-magia-esta-fora-da-tela/",
+      ". 165 . 26 de Novembro de 2026 Cultura . Prefeitura de Andradas prepara decoração natalina com o tema “A Magia Está Fora da Tela” . Projeto da Secretaria de Turismo e Cultura levará iluminação especial e cenários temáticos a ruas, praças e prédios públicos. Acendimento das luzes e chegada do Papai Noel serão no dia 11 de dezembro, às 19 horas . . Continuar lendo ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/noticia/5160/prefeitura-recebe-nova-unidade-de-suporte-avancado-do-samu-e-inaugura-ubs-no-jardim-ipe/",
+      ". 181 . 25 de Novembro de 2026 Saúde . Prefeitura recebe nova Unidade de Suporte Avançado do SAMU e inaugura UBS no Jardim Ipê . Solenidades contarão com a presença do secretário de Estado de Saúde de Minas Gerais, Fábio Baccheretti. As entregas ampliam a estrutura de atendimento de urgência e fortalecem os serviços de saúde preventiva no município . . Continuar lendo ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/noticia/5159/professora-de-andradas-conquista-premio-nacional-de-educacao/",
+      ". 192 . 24 de Novembro de 2026 Educação . Professora de Andradas conquista prêmio nacional de educação . Adriana Silva Lopes Muniz foi premiada no 16º Prêmio Ação Destaque, realizado pela Editora Opet, em Curitiba, com o projeto “Gibiteca Viva”, na categoria Ensino Fundamental – Anos Iniciais . . Continuar lendo ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/noticia/5158/prefeitura-abre-sondagem-de-mercado-para-atrair-investidores-interessados-na-adega-izidro/",
+      ". 239 . 23 de Novembro de 2026 Cultura . Prefeitura abre sondagem de mercado para atrair investidores interessados na Adega Izidro . Iniciativa busca alternativas para valorizar o patrimônio histórico e ampliar o potencial turístico de Andradas . . Continuar lendo ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/public/admin/globalarq/uploads/files/2026/EDITAL%20E%20LISTAGEM%20COMPLETA.pdf",
+      "Dívida Ativa"
+    ],
+    [
+      "https://www.andradas.mg.gov.br/public/admin/globalarq/uploads/files/2026/EDITAL%20E%20LISTAGEM%20COMPLETA.pdf",
+      "LER MAIS ."
+    ],
+    [
+      "https://www.andradas.mg.gov.br/public/admin/globalarq/uploads/files/2026/EDITAL%20E%20LISTAGEM%20COMPLETA.pdf",
+      ""
+    ],
+    [
+      "https://www.andradas.mg.gov.br/public/admin/globalarq/uploads/files/2026/EDITAL%20E%20LISTAGEM%20COMPLETA.pdf",
+      "Dívida Ativa VEJA MAIS"
+    ],
+    [
+      "https://www.andradas.mg.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.andradas.mg.gov.br/atualizacoes-do-portal/page/1/?dataInicial=27%2F11%2F2026&dataFinal=27%2F11%2F2026",
+      "Portal atualizado em: 27/11/2026 16:35:49"
+    ]
+  ],
+  "text": " Prefeitura de Andradas . . . . Acessibilidade Aumentar Fonte . Diminuir Fonte . Fonte Normal . Alto Contraste . Atalhos . Alt + Z - Abrir Caixa de Pesquisa Alt + C - Foco no Menu Alt + R - Ir para o Rodapé do Site Alt + B - Ativar Alto Contraste Alt + W - Aumentar Letra Alt + S - Diminuir Letra Alt + Q - Letra Normal Alt + N - Ir para o Conteúdo do Site Alt + L - Abrir Libras Mapa do Site . Acesso à informação . Atendimento ao público: De segunda a sexta, das 12h às 18h. Buscar conteúdo Buscar: Português Idioma Português Português English Español Français Deutsch Italiano . . . . . . . Prefeitura de Andradas . Transparência ▼ . . Portal da Transparência Emprega Andradas . Concurso . Nota Fiscal Eletrônica . Clima hoje 18° 25° Prefeitura Andradas . . . A Cidade História do Município Hino Símbolos Municipais Patrimônio Histórico Álbuns Jornais Históricos Dados Demográficos Localização Guia da Cidade Turismo - Descubra Andradas Parceiros Prefeitura Prefeito Vice-prefeito Secretarias Conselhos Contratos Estrutura Física Canal da Prefeitura Organograma Carta de Serviço Cidadão Auxílio Transporte Universitário Empresa Servidor Portal de Leis Municipais Links Oficiais Cultura Festa do Vinho Editais PNAB Andradas Conselho Municipal de Cultura Chamamento Público - Iluminação de Natal LEI PAULO GUSTAVO - EDITAL ANDRADAS Lei Aldir Blanc Contas Públicas Estudo de Impacto Ambiental - EIA Licitações Perguntas Frequentes Publicações Oficiais Portal da Transparência Notícias Entre em Contato Ouvidoria Telefones Úteis Ouvidoria SUS Assessoria de Comunicação Poda de Árvores Troca de Lâmpadas Boletim Epidemiológico . Idioma Português English Español Français Deutsch Italiano Buscar conteúdo Buscar: . Transparência ▼ . . Portal da Transparência Emprega Andradas . Concurso . Nota Fiscal Eletrônica . . . Acesso Rápido . Buscar serviço Buscar serviço: . Cidadão Clique para ver os acessos . Empresa Clique para ver os acessos . Servidor Clique para ver os acessos . Nenhum acesso rápido encontrado Cidadão Clique para ser direcionado à página desejada: Agendamento Online Auxílio Brasil Auxílio Transporte Universitário Concurso Denúncia de Descarte Irregular e-Sic Emendas Parlamentares Fazenda Judicialização da Saúde Junta Militar Leis Municipais Meio Ambiente Notícias Obras em Andamento Ouvidoria Ouvidoria SUS Parcerias Portal da Transparência Protocolo Digital Rede de Proteção à Vida Trânsito Vigilância Sanitária Empresa Clique para ser direcionado à página desejada: Contratos e-Sic Legislação Licitação Nota Fiscal Eletrônica Notícias Ouvidoria Seja um Parceiro da Prefeitura Servidor Clique para ser direcionado à página desejada: Betha Cloud Emissão de Contracheque Informe de Rendimentos Nenhum acesso rápido encontrado Clique para ser direcionado à página desejada: Nenhum acesso rápido encontrado . Notícias . VER MAIS . . 75 . 27 de Novembro de 2026 Causa animal . Prefeitura de Andradas promove capacitação sobre resgate de animais em situações de desastres . Ações foram realizadas em três dias e envolveu estudantes e profissionais de diversas áreas . . Continuar lendo . . 107 . 26 de Novembro de 2026 Assistência Social . Andradas celebra casamento de 22 casais em ação de promoção da cidadania e garantia de direitos . Cerimônia integrou a programação da Defensoria Pública Itinerante e marcou a conversão de uniões estáveis em casamento civil . . Continuar lendo . . 165 . 26 de Novembro de 2026 Cultura . Prefeitura de Andradas prepara decoração natalina com o tema “A Magia Está Fora da Tela” . Projeto da Secretaria de Turismo e Cultura levará iluminação especial e cenários temáticos a ruas, praças e prédios públicos. Acendimento das luzes e chegada do Papai Noel serão no dia 11 de dezembro, às 19 horas . . Continuar lendo . . 181 . 25 de Novembro de 2026 Saúde . Prefeitura recebe nova Unidade de Suporte Avançado do SAMU e inaugura UBS no Jardim Ipê . Solenidades contarão com a presença do secretário de Estado de Saúde de Minas Gerais, Fábio Baccheretti. As entregas ampliam a estrutura de atendimento de urgência e fortalecem os serviços de saúde preventiva no município . . Continuar lendo . . 192 . 24 de Novembro de 2026 Educação . Professora de Andradas conquista prêmio nacional de educação . Adriana Silva Lopes Muniz foi premiada no 16º Prêmio Ação Destaque, realizado pela Editora Opet, em Curitiba, com o projeto “Gibiteca Viva”, na categoria Ensino Fundamental – Anos Iniciais . . Continuar lendo . . 239 . 23 de Novembro de 2026 Cultura . Prefeitura abre sondagem de mercado para atrair investidores interessados na Adega Izidro . Iniciativa busca alternativas para valorizar o patrimônio histórico e ampliar o potencial turístico de Andradas . . Continuar lendo . . Galeria Multimídia . VER GALERIA DE FOTOS . . . VER GALERIA DE VÍDEOS . . registros históricos 09 de Agosto de 2022 VER FOTOS . . 09 de Agosto de 2022 registros históricos . . . . . 16 de Dezembro de 2021 4 Livros que Contam a História de Andradas . . . . . 28 de Dezembro de 2021 Lançamento do Juro Zero Andradas . . . . . 18 de Abril de 2022 Técnico em ADM . . . . . 24 de Maio de 2022 Live Mercado Livre . . . . . 13 de Junho de 2022 Descubra Andradas . Secretarias . VER MAIS . Vice-Prefeito . José Antônio Stivanin . . 12:00 às 18 horas . . Praça 22 de fevereiro . . (35) 3739-2550 . . Não declarado Ver perfil . Secretaria de Controladoria Interna do Município . Mariana Teixeira Cancherini Ribeiro . . De Segunda-Feira a Sexta-Feira, das 12:00 às 18h . . controle.interno@andradas.mg.gov.br . . (35) 3739-2550 . . controle.interno@andradas.mg.gov.br Ver perfil . Secretaria de Procuradoria Geral do Município . Daniel Henrique Ferraz . . De Segunda-Feira a Sexta-Feira, das 12:00 às 18h . . Praça 22 de Fevereiro, s/n, Centro - Andradas-MG . . (35) 3739-2550 . . procuradoria.daniel@andradas.mg.gov.br Ver perfil . Secretaria de Secretaria Municipal de Administração e Gestão ... . Renata Martins Couto . . De Segunda-Feira a Sexta-Feira, das12h às 18h . . Praça 22 de Fevereiro, s/n, Centro - Andradas-MG . . (35) 3739-2550 . . administracao.renata@andradas.mg.gov.br Ver perfil . Secretaria de Serviços Públicos e Transporte Interno . Vanderlei Silvio Paulino . . De Segunda-Feira a Sexta-Feira das 07 às 16 horas . . Rua Argemiro Pereira de Oliveira, s/n - Bairro do Horto. Andradas-MG | CEP: 37795-000 . . (35) 3731-1312 . . obras@andradas.mg.gov.br Ver perfil . Secretaria de Saúde e Ação Social . Ana Beatriz Sasseron . . De Segunda-Feira a Sexta-Feira, das12h às 18h . . Av. Dr. Bias Fortes, 418 - Centro . . (35) 3731-4865 . . saude@andradas.mg.gov.br Ver perfil . Natal 26 de Novembro de 2026 Cultura Prefeitura de Andradas prepara decoração natalina com o tema “A Magia Está Fora da Tela” Natal LER MAIS . Processo seletivo 23 de Outubro de 2026 Processo seletivo Processo seletivo LER MAIS . Dívida Ativa 07 de Outubro de 2026 Dívida Ativa /public/admin/globalarq/uploads/files/2026/EDITAL%20E%20LISTAGEM%20COMPLETA.pdf LER MAIS . Luz de led 25 de Setembro de 2026 Luz de led LER MAIS . Ouvidoria 09 de Setembro de 2026 Ouvidoria Ouvidoria LER MAIS . Estágio 18 de Agosto de 2026 Estágio Estágio LER MAIS . Natal Natal Natal VEJA MAIS Processo seletivo Processo seletivo Processo seletivo VEJA MAIS Dívida Ativa /public/admin/globalarq/uploads/files/2026/EDITAL%20E%20LISTAGEM%20COMPLETA.pdf Dívida Ativa VEJA MAIS Luz de led Luz de led VEJA MAIS Ouvidoria Ouvidoria Ouvidoria VEJA MAIS Estágio Estágio Estágio VEJA MAIS . . Calendário de eventos . . Acompanhe-nos . . Newsletter Cadastre-se para receber nossas informações. Cadastrar Prefeitura de Andradas CNPJ: 17.884.412/0001-34 PREFEITURA MUNICIPAL DE ANDRADAS Cidadão Agendamento Online Auxílio Brasil Auxílio Transporte Universitário Concurso Denúncia de Descarte Irregular e-Sic Emendas Parlamentares Fazenda Judicialização da Saúde Junta Militar Leis Municipais Meio Ambiente Notícias Obras em Andamento Ouvidoria Ouvidoria SUS Parcerias Portal da Transparência Protocolo Digital Rede de Proteção à Vida Trânsito Vigilância Sanitária Empresa Contratos e-Sic Legislação Licitação Nota Fiscal Eletrônica Notícias Ouvidoria Seja um Parceiro da Prefeitura Servidor Betha Cloud Emissão de Contracheque Informe de Rendimentos Atendimento ao público: De segunda a sexta, das 12h às 18h. . Praça 22 de Fevereiro, s/nº, Centro CEP: 37838-042 (35) 3739-2550 / . andradas@andradas.mg.gov.br . Webmail Ver Localização Siga nas redes sociais: . . . . . . . Termos e condições gerais de uso Políticas de cookies Lei Geral de Proteção de Dados . . . Versão do sistema: 2.0.0 - 27/11/2026 . Portal atualizado em: 27/11/2026 16:35:49 . . Copyright 2026 - Prefeitura de Andradas - Todos os direitos reservados. Confirmação de Segurança Digite o código da imagem para confirmar seu cadastro. Gerar novo código Cancelar Confirmar Cadastro . × Prefeitura de Andradas - MG. Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa Políticas de cookies e Termos e condições gerais de uso . Aceitar Personalizar Rejeitar Personalizar Cookies × Clique aqui para ver nossas políticas de cookies Selecione os tipos de cookies que você deseja permitir: . Cookies estritamente necessários (sempre ativos) Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site. . Cookies de desempenho Estes cookies coletam informações sobre como os visitantes usam o site, como quais páginas são mais visitadas e se ocorrem erros. Eles nos ajudam a melhorar o desempenho do site e a entender como os usuários interagem com ele. As informações coletadas são agregadas e anônimas. Salvar QR Code da página atual × Imprimir Baixar QR Code Novembro Azul Novembro Azul × Novembro Azul promove conscientização sobre cuidados com a saúde masculina. Durante o mês de novembro, diversos prédios e monumentos históricos se iluminam de azul com o objetivo de chamar a atenção para o movimento global de conscientização em prol da saúde do homem. Seu navegador não possui suporte para JavaScript! "
+}

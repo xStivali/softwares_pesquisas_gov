@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-ds-tema class="ds-scrollbar">
+
+<head>
+    <meta charset="UTF-8">
+        
+        
+    <meta name="theme-color" content="#008080">
+
+    <title>Licitação - CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE GESTÃO, ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVE... - Prefeitura Municipal de Santo Antônio do Jardim</title>
+                            <meta name="description" content="Licitação da Prefeitura Municipal de Santo Antônio do Jardim - CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE GESTÃO, ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVE..." />
+                            <meta name="keywords" content="CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE GESTÃO, ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVE..., licitacao, prefeitura, municipal, santo antônio do jardim, cidade" />
+                <meta property="og:url" content="http://www.sajardim.sp.gov.br/licitacao/detalhe/163/pstrongcontratacao-de-prestacao-de-servicos-de-gestao-administracao-e-gerenciamento-de-manutencao-preventiva-e-corretiva-de-frota-implantacao-e-operacao-de-um-sistema-informatizado-e-integrado-com-utilizacao-de-cartao-magnetico-atraves-de-rede-de-estabelecimento-credenciados-para-atender-a/" />
+                <meta property="og:image" content="https://www.sajardim.sp.gov.br/admin/globalarq/logo/314fa82c86dcb4eab7f3bb4692970c61_reta.jpeg" />
+                <meta property="og:title" content="Prefeitura Municipalde Santo Antônio do Jardim" />
+                <meta property="og:description" content="Prefeitura Municipalde Santo Antônio do Jardim" />
+                <meta property="og:site_name" content="Prefeitura Municipalde Santo Antônio do Jardim" />
+                <meta property="og:type" content="website" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/site/js/plugins/grid-tab/gridtab.css?v=1795796674"><link rel="stylesheet" type="text/css" href="/site/js/plugins/timeline/css/timeline.min.css?v=1787242677">    <!-- Le styles -->
+    <link href="/admin/icones/familia/style.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/bootstrap-4.3.1/css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/normalize.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/cssCustom.css?v=" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/css_v2.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/tradutor/tradutor.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/font/icomoon_v2/style.css?v=1795796675" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/mini-plugins.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/animate.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/ekko-lightbox.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/calendario/dncalendar-skin.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/font/fontawesome/font-awesome.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/js/plugins/menu/sm-core-css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/js/plugins/menu/sm-clean.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.carousel.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.theme.default.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/speech.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/acessibilidade/jbility.css?v=1795796674" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/boletim-informativo/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/admin/globalarq/logo/favicon.webp" rel="shortcut icon" type="image/vnd.microsoft.icon">
+<link href="/site/css/componentes.css?v=1795796672" media="screen" rel="stylesheet" type="text/css">    
+          <script>
+          var _paq = window._paq = window._paq || [];
+          /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+              var u="https://analytics.kingpage.com.br/";
+              _paq.push(['setTrackerUrl', u+'matomo.php']);
+              _paq.push(['setSiteId', '27']);
+              var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+              g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+          })();
+      </script>
+            <link rel="stylesheet" type="text/css" href="/site/css/tema-efeito.css?v=1795796671"></head>
+
+<style>
+     :root {
+        --tamanho-fonte-cidade: 40px;
+                    --cor-primaria: #008080;
+            --cor-secundaria: #808000;
+            --cor-icon: #008080;
+                /*Design System: componentes ds- seguem a cor da prefeitura*/
+        --ds-tema-cor: #008080; --ds-tema-cor-texto: #ffffff; --ds-tema-cor-clara: #808000; --ds-tema-cor-faixa: color-mix(in srgb, #008080 50%, #808000);    }
+        /*Layout 2: a regra do Design System que alinha a coluna .center col-xl-10 das internas ao topo do layout 1
+      (componentes.css) desalinhava o conteúdo do topo e do rodapé do layout 2 (.container-xl, até 1280 px).
+      Aqui a coluna volta à largura de antes do redesign; o padding continua o de cada view.*/
+    html:root .container-conteudo:not(.ds-home .container-conteudo) > .center[class*="col-xl-10"] {
+        box-sizing: border-box;
+        width: min(1280px, 100%);
+    }
+        
+    .img-logo {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/314fa82c86dcb4eab7f3bb4692970c61_reta.jpeg);
+        background-size: 100% 100%;
+    }
+
+    .img-logo-rodape {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/a3e779df7008531e098cd186f3f5ceb2.png);
+        background-size: 100% 100%;
+        margin-bottom: 10px;
+    }
+
+    .btn-menu-mobile {
+        background: url('../../../../admin/globalarq/logo/314fa82c86dcb4eab7f3bb4692970c61_reta.jpeg') no-repeat;
+        background-size: 50px auto;
+    }
+
+    .caixa-dialogo {
+        background: linear-gradient(rgba(255, 255, 255, .9), rgba(255, 255, 255, .9)), url('../../admin/globalarq/logo/314fa82c86dcb4eab7f3bb4692970c61_reta.jpeg') space;
+    }
+</style>
+
+<body>    
+    <!--barra lateral de acessibilidade-->
+    
+            <div class="container-btn-lateral_v2 enquete-left_v2"><a class="web-whatsapp_v2 btn-lateral_v2 btn-whatsapp_v2" href="https://wa.me/5519990019282" rel="nofollow" title="Abrir conversa no WhatsApp" target="_blank">
+                    <i class="icon_v2 icon_v2-whatsapp">
+                        <pre class="conteudo-hidden_v2">.</pre>
+                    </i>
+                </a>
+            <div id="generate" class="qr-code_v2 btn-lateral_v2 btn-qr-code_v2" title="QR Code">
+                <i class="fa fa-qrcode qr-code_v2-icon"></i>
+            </div><button type="button" class="btn-lateral_v2 btn-tema_v2" aria-label="Novembro&#x20;Azul: soltar a animação" aria-controls="tema-efeito-balao" aria-expanded="false" data-tema-efeito-botao><span class="btn-tema_v2-superficie"><svg class="btn-tema_v2-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 22.5 13.7 10.2C15.6 6.9 15 1.8 12 1.8S8.4 6.9 10.3 10.2L17.5 22.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/></svg></span></button> <div class="btn-lateral_v2 botao_push_acessibilidade_v2 fixa-lado-topo_v2">
+                <i class="icon_v2 icon_v2-acessibilidade-atalho">
+                <pre class="conteudo-hidden_v2">.</pre>
+                </i>
+            </div> </div>
+            <!-- INICIO VLIBRAS -->
+            <div vw class="enabled" id="vlibras_open" data-vlibras-position="R">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                    <div class="vw-plugin-top-wrapper"></div>
+                </div>
+            </div>
+            <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+            <script>
+                new window.VLibras.Widget({
+                    rootPath: "https://vlibras.gov.br/app",
+                    position: (document.querySelector("div[vw]") && document.querySelector("div[vw]").getAttribute("data-vlibras-position")) || "R"
+                });
+            </script>
+            <!-- FIM VLIBRAS -->
+            <section class="layout_v2 on_v2 on-topo_v2">
+                <div class="acessibilidade_v2 acessibilidade_topo_v2">
+                    <div class="titulo-acessibilidade_v2 flex_v2">
+                        <button type="button" id="acessibilidade_fechar_v2" class="fecha-acessibilidade_v2">
+                        <i class="icon_v2 icon_v2-acessibilidade-fechar" aria-hidden="true">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </button>
+                        <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                        <p>Acessibilidade</p>
+                        </div>
+                    </div>
+                    <div id="increaseFont_v2" class="acessibilidade_div_v2 flex_v2 alinha-acess-left_v2" title="Aumentar Fonte">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Aumentar Fonte</span>
+                        <div class="img-acessibilidade_v2 aumenta-texto_v2">
+                        <i class="icon_v2 icon_v2-acessibilidade-aumentar-fonte">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="decreaseFont_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Diminuir Fonte</span>
+                        <div class="img-acessibilidade_v2 diminui-texto_v2" title="Diminuir Fonte">
+                        <i class="icon_v2 icon_v2-acessibilidade-diminuir-fonte">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="resetaFont_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Fonte Normal</span>
+                        <div class="img-acessibilidade_v2 reseta-texto_v2" title="Fonte Normal">
+                        <i class="icon_v2 icon_v2-acessibilidade-texto-normal">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="contrast_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Alto Contraste</span>
+                        <div class="img-acessibilidade_v2 contraste_v2" title="Alto Contraste">
+                        <i class="icon_v2 icon_v2-acessibilidade-contraste">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+
+                    <div class="mostra-balao_v2 mostra-atalho_v2" rel="" title="Teclas de Atalho">
+                        <div class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Atalhos</span>
+                        <div class="img-acessibilidade_v2 libras_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-atalho">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                        <div class="caixa-balao_v2 caixa-atalho_v2">
+                        <div class="balao_v2">
+                            <p><a id="altZ_v2" title="Abrir Caixa de Pesquisa">Alt + Z - Abrir Caixa de Pesquisa</a></p>
+                            <p><a id="altC_v2" title="Foco no Menu">Alt + C - Foco no Menu</a></p>
+                            <p><a id="altR_v2" title="Ir para o Rodapé do Site">Alt + R - Ir para o Rodapé do Site</a></p>
+                            <p><a id="altB_v2" title="Ativar Alto Contraste">Alt + B - Ativar Alto Contraste</a></p>
+                            <p><a id="altW_v2" title="Aumentar Letra">Alt + W - Aumentar Letra</a></p>
+                            <p><a id="altS_v2" title="Diminuir Letra">Alt + S - Diminuir Letra</a></p>
+                            <p><a id="altQ_v2" title="Letra Normal">Alt + Q - Letra Normal</a></p>
+                            <p><a id="altN_v2" title="Ir para o Conteúdo do Site">Alt + N - Ir para o Conteúdo do Site</a></p>
+                            <p class="mostra-libra_v2"><a id="altL_v2" title="Abrir Libras">Alt + L - Abrir Libras</a></p>
+                        </div>
+                        </div>
+                    </div>
+                    <a class="" rel="" href="/mapa-site/" title="Mapa do Site">
+                        <div class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Mapa do Site</span>
+                        <div class="img-acessibilidade_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-mapa-do-site">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                    </a><a target="_blank" href="" rel="nofollow" title="Acesso à informação">
+                        <div class="acessibilidade_div_v2 flex_v2 alinha-acess-right_v2" >
+                        <span class="texto-acessibilidade_v2" unselectable="on">Acesso à informação</span>
+                        <div class="img-acessibilidade_v2 acesso-informacao_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-acesso-a-informacao">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            
+        
+    <div class="container-all">
+        
+                <link rel="stylesheet" href="/site2/css/hover-min.css">
+                <link rel="stylesheet" href="/site2/js/plugins/acessibilidade/jbility.css">
+                <link rel="stylesheet" href="/site2/js/plugins/calendario-evento/datepickk.css">
+                <link rel="stylesheet" href="/site2/css/font/icomoon_v2/style.css?v=1795796675">
+                <link rel="stylesheet" href="/site2/js/plugins/owlcarousel/owl.theme.default.min.css">
+                <link rel="stylesheet" href="/site2/js/plugins/owlcarousel/owl.carousel.min.css">
+                <link rel="stylesheet" href="/site2/css/font/open-sans/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/poppins/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/kulim-park/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/gotham-rounded/stylesheet.css">                
+                <link rel="stylesheet" href="/site2/css/font/catamaran-cufonfonts-webfont/style.css">
+                <link rel="stylesheet" href="/site2/css/normalize.css">
+                <link rel="stylesheet" href="/site2/css/css-mobile_v2.css">   
+                <link rel="stylesheet" href="/site2/css/cssCustom.css?v=">  
+            
+            <header>
+                <section class="layout_v2 barra-topo_v2">
+                <div class="container-xl col-md-12 col-lg-12 col-xl-12">
+                    <div class="row">
+                    <div class="topo-atendimento_v2 alinha-left_v2 col marquee-topo_v2">
+                        <div class="marquee-topo_text"><p>De Segunda a Sexta das 8:00 às 11h 30min - 13h às 17h</p></div>
+                    </div>
+                    
+                        <style>
+                            @media only screen and (max-width:1240px){
+                                .linguagem_button_v2 {
+                                    width: 40px;
+                                    min-width: 40px
+                                }
+                                .linguagem_button_v2 span {
+                                    display:none;
+                                }
+                            }
+                            @media only screen and (max-width:991px){
+                                .container_linguagem_v2 {
+                                    display: inline-flex !important;
+                                    margin-left: 0px !important;
+                                }
+                                .linguagem_button_v2 span {
+                                    display: inline-flex;
+                                }
+                            }
+                        </style>
+                    
+                        <style>
+                            .container_linguagem_v2 {
+                                margin-left: 35px;
+                            }
+                        </style>
+                        <div class="topo-acessibilidade_v2 col">
+                        <div class="btn-busca_v2 busca-desktop_v2">
+                            <div class="desktop_v2 nav-busca_v2">
+                                <div class="search-box_v2 search-desktop_v2">
+                                    <form class="frmBuscaCompleta_v2" method="get" action="">
+                                    <fieldset>
+                                        <legend>Buscar conteúdo</legend>
+                                        <label for="buscaCompleta_v2">Buscar: </label>
+                                        <input class="col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2" type="text" id="buscaCompleta_v2" name="buscaCompleta_v2" placeholder="Buscar" title="Buscar">
+                                        <input class="enviar_busca_v2 btnBuscaCompleta" type="submit" id="btnBuscaCompleta_v2" name="btnBuscaCompleta_v2" value="&#xe912" title="Buscar" aria-label="Buscar">
+                                    </fieldset>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div id="google_translate_element"></div>
+                    <div class="topo-atendimento_v2 top-right_v2  col">
+                        <div class="container_linguagem_v2">
+                            <button class="linguagem_button_v2" aria-label="Selecionar idioma" title="Selecionar idioma">
+                                <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                <span translate="no">Português</span>
+                            </button>
+                            <div class="linguagem_content_v2 animate__fadeIn">
+                                <div class="linguagem_titulo_v2"><p>Idioma</p></div>
+                                <button class="linguagem_card_v2" id="pt">
+                                    <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                    <p translate="no" style="display: none">Português</p>
+                                    <span class="linguagem_selecionada_v2">Português</span>
+                                </button>
+                                <button class="linguagem_card_v2" id="en">
+                                    <img src="/site/imagens/linguagem/estados-unidos.png" alt="" />
+                                    <p>English</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="es">
+                                    <img src="/site/imagens/linguagem/espanha.png" alt="" />
+                                    <p>Español</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="fr">
+                                    <img src="/site/imagens/linguagem/franca.png" alt="" />
+                                    <p>Français</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="de">
+                                    <img src="/site/imagens/linguagem/alemanha.png" alt="" />
+                                    <p>Deutsch</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="it">
+                                    <img src="/site/imagens/linguagem/italia.png" alt="" />
+                                    <p>Italiano</p>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-end_v2 alinha-right_v2" style="display: flex;flex: 1 1 0%;">
+                                <a href="https://wa.me/5519990019282" rel="nofollow" target="_blank" title="Abrir conversa no WhatsApp" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-whatsapp">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.facebook.com/profile.php?id=100074331983891" rel="nofollow" target="_blank" title="Acessar Facebook" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-facebook">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.youtube.com/channel/UC7KeDG78ERjBqMaT3ohUE8g" rel="nofollow" target="_blank" title="Acessar YouTube" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-youtube">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.facebook.com/profile.php?id=100074331983891" rel="nofollow" target="_blank" title="Acessar Instagram" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-instagram">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-linkedin">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-pinterest">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-snapchat">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-tiktok">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </section>
+
+                <nav>
+                <section class="layout_v2 container-menu_v2 container-xl">
+                    <div class="clima_v2 flex_v2"><div class="info-topo_v2 flex_v2">
+                        <div class="orgao_v2 flex_v2 alinha-left_v2">
+                        <a href="https://www.sajardim.sp.gov.br/">
+                            <img src="/admin/globalarq/logo/314fa82c86dcb4eab7f3bb4692970c61_reta.jpeg" alt="Prefeitura Municipal de Santo Antônio do Jardim" class="alinha-left_v2">
+                        </a>                        
+                        </div>
+                        </div>
+                            
+            <div class="layout_v2 container-link-topo_v2 col">
+                <div class="row link-rapido_v2">
+                <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://santoantoniodojardim.simplissweb.com.br/contrib/Account/Login" rel="nofollow" target="_blank" title="Nota Fiscal Eletrônica" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Nota Fiscal Eletrônica</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.sajardim.sp.gov.br/licitacao" rel="" target="_self" title="Licitações" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Licitações</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.sajardim.sp.gov.br/diario-oficial-eletronico" rel="" target="_self" title="Diário Oficial Eletrônico" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Diário Oficial Eletrônico</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.sajardim.sp.gov.br/conta-publica" rel="" target="_self" title="Contas Públicas" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Contas Públicas</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                </div>
+            </div>
+        
+                            <div class="infoma-clima_v2 flex_v2 alinha-right_v2">
+                    <div class="background-clima_v2">
+                        <div class="layout_v2 icon-clima_v2 alinha-left_v2">
+                            <div class="tempo_v2" style="background:url(/site/imagens/prev-tempo/clima.png) -2px 2px no-repeat;background-size: 440px;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="background-clima-2_v2">
+                        <div class="layout_v2 texto-clima_v2 alinha-left_v2 text-end_v2">
+                            <p>Clima hoje</p>
+                            <span class="min_v2 alinha-left_v2">19°</span>
+                            <span class="max_v2 alinha-right_v2">27°</span>
+                        </div>
+                    </div>
+                </div>
+        
+                    </div><div class="container-xl col text-xl-center">
+                        <div class="link_v2 menu-fixo-habilitado">
+                        <div class="menu col-12 alinha-centro_v2" style="padding: 0 !important">
+                            <nav id="main-nav_v2" class="greedy_v2"><div class="btn-menu-mobile_v2">
+                                        <a href="https://www.sajardim.sp.gov.br/" rel="" title="Prefeitura Municipal de Santo Antônio do Jardim">
+                                            <img src="/admin/globalarq/logo/314fa82c86dcb4eab7f3bb4692970c61_reta.jpeg" alt="Prefeitura Municipal de Santo Antônio do Jardim" class="alinha-left_v2 logo-tamanho_v2">
+                                        </a><div id="toggle_v2">
+                                <div class="one_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                <div class="two_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                <div class="three_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </div>
+                            <ul id="main-menu" class="sm sm-clean left links">
+                                <li class="grupo-menu box-shadow"><a href=# target=_self rel="">Cidade</a><ul><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/10/centro-de-informacoes-turisticas-cit target=_self rel="">Centro de Informações Turísticas (CIT)</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/noticia/categoria target=_self rel="">Notícias</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/cidade target=_self rel="">História do Município</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/cidade/hino target=_self rel="">Hino</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/guia-da-cidade target=_self rel="">Guia da Cidade</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/cidade/simbolo target=_self rel="">Símbolos Municipais</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/album-de-fotos target=_self rel="">Álbuns</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/web-radio target=_self rel="">Web Rádio</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Prefeitura</a><ul><li class="box-shadow sub-link"><a href=https://sajardim.sp.gov.br/prefeitura/departamento target=_self rel="">Secretarias</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/detalhe-departamento/42/administracao/ target=_self rel="">Administração</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/portal-educacao target=_self rel="">Educação</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/sus target=_self rel="">Saúde</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/detalhe-departamento/59/esportes-e-lazer/ target=_self rel="">Esportes</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/detalhe-departamento/47/juridica/ target=_self rel="">Jurídico</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/detalhe-departamento/52/transporte/ target=_self rel="">Transporte</a></li><li class="grupo-menu box-shadow"><a href=https://www.sajardim.sp.gov.br/pagina/2/municipio-verde-azul target=_self rel="">Agricultura e Meio Ambiente</a><ul><li class="box-shadow sub-link"><a href=https://sajardim.sp.gov.br/prefeitura/departamento target=_self rel="">Secretarias</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/noticia/categoria/33/agricultura/ target=_self rel="">Agricultura</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/noticia/categoria/11/meio-ambiente-e-agricultura/ target=_self rel="">Meio Ambiente</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/noticia/categoria/32/defesa-civil/ target=_self rel="">Defesa Civil</a></li></ul></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/detalhe-departamento/50/recursos-humanos/ target=_self rel="">RH</a></li><li class="box-shadow sub-link"><a href=https://sajardim.sp.gov.br/obra target=_self rel="">Obras</a></li><li class="box-shadow sub-link"><a href=https://sajardim.sp.gov.br/prefeitura/detalhe-departamento/49/promocao-social-e-habitacao/ target=_self rel="">Promoção Social E Habitação</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura target=_self rel="">Galeria de Prefeitos</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/organograma target=_self rel="">Organograma</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/estrutura target=_self rel="">Estrutura Física</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/galeria-videos target=_self rel="">Canal da Prefeitura</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/glossario target=_self rel="">Glossário</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/telefones target=_self rel="">Telefones Úteis</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/links-uteis target=_self rel="">Links Úteis</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/expediente target=_self rel="">Expediente</a></li></ul></li><li class="grupo-menu box-shadow"><a href=https://turismo.sajardim.sp.gov.br/ target=_self rel="">Turismo</a><ul><li class="box-shadow sub-link"><a href=https://turismo.sajardim.sp.gov.br/ target=_self rel="">Site de Turismo</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Transparência</a><ul><li class="box-shadow sub-link"><a href=https://transparencia.sajardim.sp.gov.br/login.html? target=_self rel="">Portal da Transparência</a></li><li class="box-shadow sub-link"><a href=https://portal.contaspublicas.topdata-info.com.br/prefeituras/index.php?municipios=stoantoniojardim target=_self rel="">Contas Públicas</a></li><li class="box-shadow sub-link"><a href=https://sajardim.sp.gov.br/portal-da-transparencia target=_blank rel="nofollow">Links de Transparência</a></li><li class="box-shadow sub-link"><a href=/diario-oficial-eletronico target=_blank rel="nofollow">Diário Oficial Eletrônico</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/licitacao target=_self rel="">Licitação</a></li></ul></li><li class="grupo-menu box-shadow"><a href=https://www.sajardim.sp.gov.br/empresa target=_self rel="">Empresa</a><ul><li class="box-shadow sub-link"><a href=http://leideacesso.etransparencia.com.br/santoantoniodojardim.prefeitura.sp/Portal/ target=_blank rel="nofollow">Nota Fiscal Eletrônica</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/licitacao target=_self rel="">Licitação</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/3/cadastro-de-fornecedores target=_self rel="">Cadastro de Fornecedores</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/perguntas-frequentes target=_self rel="">Perguntas Frequentes</a></li></ul></li><li class="grupo-menu box-shadow"><a href=https://www.sajardim.sp.gov.br/cidadao target=_self rel="">Cidadão</a><ul><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/legislacao target=_self rel="">Legislação</a></li><li class="grupo-menu box-shadow"><a href=https://www.sajardim.sp.gov.br/noticia/3339/denuncia/ target=_self rel="">Defesa Civil</a><ul><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/24/boletins-meteorologicos/ target=_self rel="">Boletins Defesa Civil</a></li></ul></li><li class="box-shadow sub-link"><a href=http://portal.contaspublicas.topdata-info.com.br/prefeituras/index.php?municipios=stoantoniojardim target=_self rel="">Contas Públicas</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/bolsa-familia target=_self rel="">Bolsa Família</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/23/biblioteca/ target=_self rel="">Biblioteca</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/vivaleite target=_self rel="">Vivaleite</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/junta-militar target=_self rel="">Junta Militar</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/denuncia-de-descarte target=_self rel="">Denúncia de Descarte Irregular</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/noticia/categoria target=_self rel="">Notícias</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/portal-educacao target=_self rel="">Portal da Educação</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/prefeitura/perguntas-frequentes target=_self rel="">Perguntas Frequentes</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/sus target=_self rel="">Sus</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/carta-servico/categoria target=_self rel="">Carta de Serviço</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/concurso target=_self rel="">Concurso</a></li></ul></li><li class="grupo-menu box-shadow"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim target=_self rel="">Serviços On-line</a><ul><li class="box-shadow sub-link"><a href=https://protocolodigital.conam.com.br/1751 target=_self rel="">Protocolo Digital</a></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/2via_parcelamento_soap.php target=_self rel="">Dívida Ativa</a></li><li class="grupo-menu box-shadow"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/processo_soap.php target=_self rel="">Consultar os processos do protocolo</a><ul><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/#:~:text=%2D-,Emiss%C3%A3o%20da%20certid%C3%A3o%20negativa%20de%20d%C3%A9bitos,-Cadastro%20Mobili%C3%A1rio target=_self rel="">Emissão da certidão negativa de débitos Imobiliários</a></li></ul></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/2via_iss_taxas_soap.php target=_self rel="">Emissão da segunda via de ISS e Taxas</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/11/documentos-classificados-e-desclassificados target=_self rel="">Documentos Classificados E Desclassificados</a></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/veracidade.php?acao=consulta&comportamento= target=_self rel="">Consultar as certidões emitidas para validar sua autenticidade.</a></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/#:~:text=%2D-,Emiss%C3%A3o%20da%20certid%C3%A3o%20negativa%20de%20d%C3%A9bitos,-Autenticidade%20das%20certid%C3%B5es target=_self rel="">Emissão da certidão negativa de débitos</a></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/certidao_venal.php target=_self rel="">Emissão da certidão do valor venal do imóvel</a></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/stoantoniojardim/2via_iptu.php target=_self rel="">Emissão da segunda via de IPTU para pagamento na rede bancária</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Contato</a><ul><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/16/ouvidorias target=_self rel="">Ouvidorias</a></li><li class="box-shadow sub-link"><a href=https://transparencia.sajardim.sp.gov.br/TDAPortalClient.aspx?417 target=_self rel="">e-sic</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/carta-servico/categoria target=_self rel="">Carta de Serviço</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/fale-conosco target=_self rel="">Fale Conosco</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/poda-arvore target=_self rel="">Poda de Árvores</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/pagina/17/troca-de-lampadas/ target=_self rel="">Troca de Lâmpadas</a></li><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/denuncia-de-descarte target=_self rel="">Denúncia de Descarte Irregular</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Servidor</a><ul><li class="box-shadow sub-link"><a href=https://www.sajardim.sp.gov.br/webmail target=_blank rel="nofollow">Webmail</a></li><li class="box-shadow sub-link"><a href=https://novoportal.conam.com.br/rhsantoantoniojardim/login.php target=_blank rel="nofollow">Holerite Online</a></li></ul></li>
+                            </ul>
+                            <button aria-label="Mais itens do menu" title="Mais itens do menu">
+                                <div id="toggle-btn_v2">
+                                    <i class="icon_v2 icon_v2-seta-leia-mais"><pre class="conteudo-hidden_v2">.</pre></i>
+                                </div>
+                            </button>
+                            <ul class="hidden-links hidden row"></ul>
+                            </nav>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="linguagem_busca_mobile">
+                    <div class="container_linguagem_v2" style="display: none;">
+                        <button class="linguagem_button_v2" aria-label="Selecionar idioma" title="Selecionar idioma">
+                            <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                        </button>
+                        <div class="linguagem_content_v2 animate__fadeIn">
+                            <div class="linguagem_titulo_v2"><p>Idioma</p></div>
+                            <button class="linguagem_card_v2" id="pt">
+                                <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                <span class="linguagem_selecionada_v2">Português</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="en">
+                                <img src="/site/imagens/linguagem/estados-unidos.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">English</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="es">
+                                <img src="/site/imagens/linguagem/espanha.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Español</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="fr">
+                                <img src="/site/imagens/linguagem/franca.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Français</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="de">
+                                <img src="/site/imagens/linguagem/alemanha.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Deutsch</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="it">
+                                <img src="/site/imagens/linguagem/italia.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Italiano</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="search-box_v2 busca-mobile_v2 hvr-sweep-to-left">
+                        <form class="frmBuscaCompleta_v2" method="get" action="#">
+                        <fieldset>
+                            <legend>Buscar conteúdo</legend>
+                            <label for="buscaCompletaMobile_v2">Buscar: </label>
+                            <input class="col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2" type="text" id="buscaCompletaMobile_v2" name="buscaCompletaMobile_v2" placeholder="Buscar" title="Buscar">
+                            <input class="enviar_busca_v2 btnBuscaCompleta_v2" type="submit" id="btnBuscaCompleta_v2Mobile" name="btnBuscaCompleta_v2" value="&#xe912" title="Buscar" aria-label="Buscar">
+                        </fieldset>
+                        </form>
+                    </div>
+                    </div>
+                    <div class="link-rapido-mobile">
+            <div class="layout_v2 container-link-topo_v2 col">
+                <div class="row link-rapido_v2">
+                <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://santoantoniodojardim.simplissweb.com.br/contrib/Account/Login" rel="nofollow" target="_blank" title="Nota Fiscal Eletrônica" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Nota Fiscal Eletrônica</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.sajardim.sp.gov.br/licitacao" rel="" target="_self" title="Licitações" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Licitações</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.sajardim.sp.gov.br/diario-oficial-eletronico" rel="" target="_self" title="Diário Oficial Eletrônico" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Diário Oficial Eletrônico</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.sajardim.sp.gov.br/conta-publica" rel="" target="_self" title="Contas Públicas" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Contas Públicas</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                </div>
+            </div>
+        </div>
+                </section>
+                </nav>
+            </header>
+        
+        <div class="container-conteudo background-cinza padding-padrao">
+    <div class="container-titulo">
+        <h2><span>Licitação</span></h2>
+    </div>
+
+    <div class="center col-md-12 col-lg-12 col-xl-10">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Início</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao">Licitação</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao/categoria/22/pregao-presencial/">Pregão Presencial</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Página Atual</li>
+            </ol>
+        </nav>
+
+        
+        <div class="separa-conteudo"></div>
+        
+                                                <strong>Faça o download completo da Licitação: </strong> <a class="ds-action-button ds-action-button--link" target="_blank" title="Gerar Comprovante" href="/licitacao/comprovante/163/pregao-presencial/"><span class="ds-action-button__label">GERAR COMPROVANTE</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></a>
+                <div class="separa-conteudo"></div>
+                <div class="mostra-aba">
+                    <dl class="ds-tabs-dl" data-ds-tabs-dl>
+                        <dt>
+                            <div class="icon icon-descricao-dados">
+                                <span class="path1"></span>
+                            </div>
+                            <p class="center">Dados</p>
+                            <div class="seta-servico"></div>
+                        </dt>
+                        <dd>
+                            <section class="ds-speech-reader ds-speech-reader--centro" aria-label="Leitura de conteúdo em voz alta" data-ds-speech-reader data-ds-speech-target=".speak-area" data-ds-speech-scope="parent" data-state="idle"><div class="ds-speech-reader__speaker"><button class="ds-speech-reader__button ds-speech-reader__volume-toggle" type="button" aria-label="Volume: 100%. Ajustar volume" aria-expanded="false" data-ds-speech-volume-toggle><svg class="ds-speech-reader__speaker-icon" viewBox="0 0 40 34" aria-hidden="true" focusable="false"><path d="M1 10h6v14H1zM9 10 21 2q1-.7 1 1v28q0 1-1 .3L9 24z"/><g class="ds-speech-reader__volume-waves" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="ds-speech-reader__volume-wave--low" d="M26 14v6"/><path class="ds-speech-reader__volume-wave--medium" d="M31 9v16"/><path class="ds-speech-reader__volume-wave--high" d="M36 12v10m3-7v4"/></g><path class="ds-speech-reader__volume-muted" d="m28 12 10 10m0-10L28 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="ds-speech-reader__volume-panel" role="group" aria-label="Controle de volume" data-ds-speech-volume-panel hidden><div class="ds-speech-reader__volume-heading"><span>Volume</span><output class="ds-speech-reader__volume-value" aria-hidden="true" data-ds-speech-volume-label>100%</output></div><input class="ds-speech-reader__volume-range" type="range" min="0" max="100" step="1" value="100" aria-label="Volume da leitura" aria-valuetext="100%" data-ds-speech-volume></div></div><div class="ds-speech-reader__track"><button class="ds-speech-reader__button ds-speech-reader__help-toggle" type="button" aria-label="Como usar o leitor de conteúdo" aria-expanded="false" data-ds-speech-help><svg class="ds-speech-reader__help-icon" viewBox="0 0 32 34" aria-hidden="true" focusable="false"><path d="M12 1h9c7 0 10 5 10 14s-6 13-15 13h-1l-5 4c-1 .8-1.5 .3-1.5-.5V28C4 26 2 22 2 15 2 6 5 1 12 1Z"/><path class="ds-speech-reader__question" d="M12.5 12c0-4.5 7-4.5 7 0 0 2.5-3.5 2.5-3.5 5.5m0 4v.1"/></svg></button><div class="ds-speech-reader__play-slot"><button class="ds-speech-reader__button ds-speech-reader__play" type="button" aria-label="Iniciar leitura" aria-pressed="false" data-ds-speech-play><svg class="ds-speech-reader__play-icon" viewBox="0 0 32 34" aria-hidden="true" focusable="false"><path d="M9 3c-1.5-.8-3 .1-3 2v24c0 1.9 1.5 2.8 3 2l21-12c2-1.2 2-3 0-4Z"/></svg><svg class="ds-speech-reader__pause-icon" viewBox="0 0 32 34" aria-hidden="true" focusable="false"><rect x="7" y="4" width="6" height="26" rx="2"/><rect x="20" y="4" width="6" height="26" rx="2"/></svg></button></div><div class="ds-speech-reader__speed"><button class="ds-speech-reader__button ds-speech-reader__speed-toggle" type="button" aria-label="Velocidade da leitura: Normal" aria-expanded="false" data-ds-speech-speed-toggle><span class="ds-speech-reader__speed-text" aria-hidden="true"><span class="ds-speech-reader__speed-label">Velocidade:</span><span class="ds-speech-reader__speed-value" data-ds-speech-speed-label>Normal</span></span><svg class="ds-speech-reader__chevron" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m4 7 6 6 6-6"/></svg></button><select class="ds-speech-reader__select" aria-label="Velocidade da leitura" data-ds-speech-rate hidden><option value="0.75">Lenta</option><option value="1" selected>Normal</option><option value="1.25">Rápida</option><option value="1.5" data-ds-speech-label="1,5×">Muito rápida (1,5×)</option></select><div class="ds-speech-reader__speed-panel" data-ds-speech-speed-panel hidden><span class="ds-speech-reader__speed-heading">Velocidade</span><fieldset class="ds-speech-reader__speed-options"><legend class="ds-visually-hidden">Velocidade da leitura</legend><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="0.75" data-ds-speech-speed-option><span>Lenta</span><span class="ds-speech-reader__speed-multiplier">0,75×</span></label><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="1" data-ds-speech-speed-option checked><span>Normal</span><span class="ds-speech-reader__speed-multiplier">1×</span></label><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="1.25" data-ds-speech-speed-option><span>Rápida</span><span class="ds-speech-reader__speed-multiplier">1,25×</span></label><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="1.5" data-ds-speech-speed-option><span>Muito rápida</span><span class="ds-speech-reader__speed-multiplier">1,5×</span></label></fieldset></div></div></div><aside class="ds-speech-reader__help" aria-label="Ajuda do leitor de conteúdo" data-ds-speech-help-panel hidden><strong class="ds-speech-reader__help-title">Ouça o conteúdo</strong>Use o botão central para iniciar a leitura, pausar ou continuar. Clique no alto-falante para ajustar o volume e escolha a velocidade à direita. Para fechar esta ajuda, pressione Escape ou clique fora do controle.</aside><aside class="ds-speech-reader__help ds-speech-reader__help--aviso" role="alert" data-ds-speech-alert hidden></aside><span class="ds-visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-ds-speech-status>Pronto para iniciar a leitura.</span></section>                            <div class="separa-conteudo"></div>
+                            <h3>Modalidade - Pregão Presencial - 23/2022</h3>
+                            <div class="ds-table-group">
+                                                                <div class="ds-table-container" role="region" aria-label="Datas e horários do processo" tabindex="0"><table class="ds-table ds-table--dates">
+                                        <caption class="ds-visually-hidden">Datas e horários do processo</caption>
+                                    <thead>
+                                        <tr>
+                                            <th class="ds-table__heading" scope="col">DATA DE CADASTRO | HORÁRIO</th>
+                                            <th class="ds-table__heading" scope="col">DATA DE ACOLHIMENTO | HORÁRIO</th>
+                                            <th class="ds-table__heading" scope="col">DATA DE ABERTURA | HORÁRIO</th>
+                                            <th class="ds-table__heading" scope="col">DATA DA DISPUTA | HORÁRIO</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                                                                                <td class="ds-table__cell">29/09/2022 | 10:00:00</td>
+                                                                                                                                            <td class="ds-table__cell">14/09/2022 | 11:30:00</td>
+                                                                                                                                        <td class="ds-table__cell">14/09/2022 | 11:30:00</td>
+                                                                                                                                        <td class="ds-table__cell">29/09/2022 | 10:00:00</td>
+                                                                                    </tr>
+                                    </tbody>
+                                </table></div>
+                                                        <div class="ds-table-container" role="region" aria-label="Dados e descrição do processo" tabindex="0"><table class="ds-table ds-table--process">
+                                        <caption class="ds-visually-hidden">Dados e descrição do processo</caption>
+                                        <tbody>
+                                            <tr>
+                                                <th class="ds-table__heading" scope="col">N° DO PROCESSO</th>
+                                                <th class="ds-table__heading" scope="col">STATUS</th>
+                                                <th class="ds-table__heading" scope="col">VALOR ESTIMADO</th>
+                                            </tr>
+                                            <tr>
+                                                                                                    <td class="ds-table__cell">94/2022</td>
+                                                                                                                                                <td class="ds-table__cell"><span class="ds-info ds-info--status ds-info--closed">ENCERRADO</span></td>
+                                                <td class="ds-table__cell speak-area">
+                                                    Não definido                                                </td>
+                                            </tr>
+                                        </tbody>
+                                        <tbody>
+                                            <tr><th class="ds-table__heading" scope="rowgroup" colspan="3">OBJETO</th></tr>
+                                            <tr><td class="ds-table__cell ds-table__cell--description speak-area" colspan="3"><p><strong>CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE GESTÃO, ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVENTIVA E CORRETIVA DE FROTA, IMPLANTAÇÃO E OPERAÇÃO DE UM SISTEMA INFORMATIZADO E INTEGRADO COM UTILIZAÇÃO DE CARTÃO MAGNÉTICO, ATRAVÉS DE REDE DE ESTABELECIMENTO CREDENCIADOS PARA ATENDER A FROTA DO MUNICÍPIO DE SANTO ANTÔNIO DO JARDIM, CONFORME ESPECIFICAÇÃO CONSTANTE DO TERMO DE REFERÊNCIA, SOB O REGIME DE MENOR PREÇO.</strong></p></td></tr>
+                                        </tbody>
+                                        <tbody>
+                                            <tr><th class="ds-table__heading" scope="rowgroup" colspan="3">RESUMO</th></tr>
+                                            <tr><td class="ds-table__cell ds-table__cell--description speak-area" colspan="3"><p><strong>CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS DE GESTÃO, ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVENTIVA E CORRETIVA DE FROTA, IMPLANTAÇÃO E OPERAÇÃO DE UM SISTEMA INFORMATIZADO E INTEGRADO COM UTILIZAÇÃO DE CARTÃO MAGNÉTICO, ATRAVÉS DE REDE DE ESTABELECIMENTO CREDENCIADOS PARA ATENDER A FROTA DO MUNICÍPIO DE SANTO ANTÔNIO DO JARDIM, CONFORME ESPECIFICAÇÃO CONSTANTE DO TERMO DE REFERÊNCIA, SOB O REGIME DE MENOR PREÇO.</strong></p></td></tr>
+                                        </tbody>
+                                    </table></div>
+                                </div>
+                        </dd>
+
+                        <dt>
+                            <div class="icon icon-descricao-dados">
+                                <span class="path1"></span>
+                            </div>
+                            <p class="center">Arquivos</p>
+                            <div class="seta-servico"></div>
+                        </dt>
+                        <dd>
+                            <h3>Documentos da Licitação</h3>
+                                                            <div class="ds-table-container ds-table-container--lista"><table class="ds-table ds-table--lista">
+                                    <thead>
+                                        <tr>
+                                            <th scope='col'><strong>Data</strong></th>
+                                            <th scope='col'><strong>Nome do documento</strong></th>
+                                            <th scope='col'><strong>Download</strong></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                                                                    <tr>
+                                                <td>10/10/2022</td>
+                                                <td>CONTRATO ADMINISTRATIVO Nº 632022 - LINK CARD</td>
+                                                <td class="alinha-center"><a class="ds-action-button ds-action-button--download" href="/licitacao/download/541/" title="Download"><span class="ds-action-button__label">BAIXAR</span><span class="ds-action-button__arrow" aria-hidden="true"><svg class="ds-action-button__icon" viewBox="0 0 20 20" focusable="false"><path d="M10 3v13m-5-5 5 5 5-5"/></svg></span></a></td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td>04/10/2022</td>
+                                                <td>HOMOLOGAÇÃO PREGÃO PRESENCIAL Nº 23-2022 - MANUTENÇÃO DE VEICULOS E MÁQUINAS</td>
+                                                <td class="alinha-center"><a class="ds-action-button ds-action-button--download" href="/licitacao/download/536/" title="Download"><span class="ds-action-button__label">BAIXAR</span><span class="ds-action-button__arrow" aria-hidden="true"><svg class="ds-action-button__icon" viewBox="0 0 20 20" focusable="false"><path d="M10 3v13m-5-5 5 5 5-5"/></svg></span></a></td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td>14/09/2022</td>
+                                                <td>EDITAL PREGAO PRESENCIAL Nº 23-2022 - MANUTENCAO DE VEICULOS E MAQUINAS</td>
+                                                <td class="alinha-center"><a class="ds-action-button ds-action-button--download" href="/licitacao/download/514/" title="Download"><span class="ds-action-button__label">BAIXAR</span><span class="ds-action-button__arrow" aria-hidden="true"><svg class="ds-action-button__icon" viewBox="0 0 20 20" focusable="false"><path d="M10 3v13m-5-5 5 5 5-5"/></svg></span></a></td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td>14/09/2022</td>
+                                                <td>AVISO DE LICITAÇÃO - PREGÃO PRESENCIAL Nº 23-2022 - MANUTENCAO DE VEICULOS</td>
+                                                <td class="alinha-center"><a class="ds-action-button ds-action-button--download" href="/licitacao/download/512/" title="Download"><span class="ds-action-button__label">BAIXAR</span><span class="ds-action-button__arrow" aria-hidden="true"><svg class="ds-action-button__icon" viewBox="0 0 20 20" focusable="false"><path d="M10 3v13m-5-5 5 5 5-5"/></svg></span></a></td>
+                                            </tr>
+                                                                            </tbody>
+                                </table></div>
+                                                    </dd>
+
+                        
+                        
+                                                                            </dd>
+                            <dt id="timelineResize">
+                                <div class="icon icon-tramita">
+                                    <span class="path1"></span>
+                                </div>
+                                <p class="center">Movimentação</p>
+                                <div class="seta-servico"></div>
+                            </dt>
+
+                            <dd>
+                                <div class="wraper-time">
+                                    <div class="timeline" style="max-width: 1024px;display: flex; margin: 0 auto;" data-start-index="0">
+                                        <div class="timeline__wrap">
+                                            <div class="timeline__items">
+                                                                                                    <div class="timeline__item">
+                                                        <div class="timeline__content">
+                                                            <h2>23/01/2023 - 02:16</h2>
+                                                            <p>Alterou a situação para Encerrado</p>
+                                                                                                                                                                                                                                            </div>
+                                                        <div class="itens-timeline">
+                                                            <span>
+                                                                                                                                    <i class="fa fa-pencil-square-o" aria-hidden="true"></i>
+                                                                                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </dd>
+                                            </dl>
+                </div>
+                    
+        
+    </div>
+</div>        
+        
+              <section class="layout_v2 evento_v2 line-section_v2"  style="padding-top: 25px">
+                <div class="container-xl"">
+                <div class="line-evento_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                <div class="row">
+                    <div class="container-calendario-evento_v2">
+                        <div class="barra-titulo_v2 flex_v2">
+                            <div class="separa-titulo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                            <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                                <h2>Calendário de eventos</h2>
+                            </div>
+                        </div>
+                        <div id="demoPicker"><pre class="conteudo-hidden_v2">.</pre></div>
+                    </div>
+        
+                    <div class="container-facebook-plugin_v2">
+                    <div class="barra-titulo_v2 flex_v2">
+                        <div class="separa-titulo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                            <h2>Acompanhe-nos</h2>
+                        </div>
+                    </div><div class="alinha-center_v2"><iframe src="https://www.facebook.com/plugins/page.php?href=https://www.facebook.com/profile.php?id=100074331983891/&tabs=timeline&width=340&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="320" height="382" style="border:none;overflow:hidden;width: 100% !important;max-width: 355px !important;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="Página do FaceBook da Prefeitura Municipal de Santo Antônio do Jardim"></iframe>
+                      </div>
+                    </div>
+                  </div>
+              </section>
+            
+            <div class="separa-conteudo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+            <div class="container-parallax_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+          <div class="newsletter-container" style="display: flex;">
+              <div class="newsletter-content">
+                  <div class="newsletter-info">
+                      <h2>Newsletter</h2>
+                      <p>Cadastre-se para receber nossas informações.</p>
+                  </div>
+                    <div class="newsletter-form" id="formNewsletter" data-url="/boletim/newsletter/" data-captcha-url="/boletim/captcha-newsletter/"><input type="hidden" name="csrf" value="cb74454a95973d05485f302517f34dd8-81b275c8320eb3120e463da77ba65ff5"><div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true"><input type="text" name="_hp_c7f2" id="_hp_c7f2" autocomplete="off" tabindex="-1" value=""></div><input type="email" name="email" id="email" placeholder="Digite&#x20;seu&#x20;e-mail" value=""><input type="hidden" name="captchaNewsletter[id]" id="captchaNewsletterIdHidden" value=""><input type="hidden" name="captchaNewsletter[input]" id="captchaNewsletterInputHidden" value="">
+                      <button title="Cadastro de Email" id="btn_cadastro_email" type="submit">Cadastrar</button>
+                  </div>
+                  <div id="mensagemRetorno"></div>
+                  </div>
+          </div>
+          <footer>
+            <section class="layout_v2 rodape_v2">
+              <div class="container-xl rodape-wrapper_v2">
+                <div class="row"> <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important"><div class="logo-rodape_v2">
+                        <a href="/" title="Prefeitura Municipal de Santo Antônio do Jardim">
+                          <img class="img-fluid" src="/admin/globalarq/logo/a3e779df7008531e098cd186f3f5ceb2.png" alt="Prefeitura Municipal de Santo Antônio do Jardim" width="200" style="max-width: 100%;">
+                        </a>
+                        <div class="texto-logo-rodape_v2">
+                          <a href="/" title="Prefeitura Municipal de Santo Antônio do Jardim">
+                            <p class="font-subtitulo-mobile_v2">Prefeitura Municipal de </p>
+                            <strong class="font-titulo-mobile_v2">Santo Antônio do Jardim</strong>
+                          </a>
+                        </div>
+              <div class="inf-paragrafo_v2 text-center"><div class="texto-legal_v2 font-conteudo-mobile_v2"><p>CNPJ: 45.739.091/0001-10</p><p>MUNICÍPIO DE SANTO ANTONIO DO JARDIM</p><p>PREFEITURA MUNICIPAL DE SANTO ANTONIO DO JARDIM</p></div></div></div></div>
+                    <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important">
+                      <div class="row lista-acesso_v2">
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Cidadão</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/23/biblioteca/" rel="" target="_self" title="Biblioteca">
+                                                    <p class="hvr-forward" >Biblioteca</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/24/boletins-meteorologicos/" rel="" target="_self" title="Boletins Defesa Civil">
+                                                    <p class="hvr-forward" >Boletins Defesa Civil</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/bolsa-familia" rel="" target="_self" title="Bolsa Família">
+                                                    <p class="hvr-forward" >Bolsa Família</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/carta-servico/categoria" rel="" target="_self" title="Carta de Serviço">
+                                                    <p class="hvr-forward" >Carta de Serviço</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/concurso" rel="" target="_self" title="Concurso">
+                                                    <p class="hvr-forward" >Concurso</p>
+                                                </a>
+                                            
+                                                <a href="http://portal.contaspublicas.topdata-info.com.br/prefeituras/index.php?municipios=stoantoniojardim" rel="nofollow" target="_blank" title="Contas Públicas">
+                                                    <p class="hvr-forward" >Contas Públicas</p>
+                                                </a>
+                                            
+                                                <a href="https://sajardim.sp.gov.br/dados-abertos" rel="nofollow" target="_blank" title="Dados Abertos">
+                                                    <p class="hvr-forward" >Dados Abertos</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/noticia/3339/denuncia/" rel="" target="_self" title="Defesa Civil">
+                                                    <p class="hvr-forward" >Defesa Civil</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/denuncia-de-descarte" rel="" target="_self" title="Denúcia de Descarte Irregular">
+                                                    <p class="hvr-forward" >Denúcia de Descarte Irregular</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/diario-oficial-eletronico" rel="" target="_self" title="Diário Oficial Eletrônico">
+                                                    <p class="hvr-forward" >Diário Oficial Eletrônico</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/11/documentos-classificados-e-desclassificados" rel="" target="_self" title="Documentos Classificados E Desclassificados">
+                                                    <p class="hvr-forward" >Documentos Classificados E Desclassificados</p>
+                                                </a>
+                                            
+                                                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfA9Vw64XeeMN6hLVA3GTaZnVQneQ9h-708gZ6Gf6Kwt0P0PA/viewform" rel="nofollow" target="_blank" title="Iluminação Pública">
+                                                    <p class="hvr-forward" >Iluminação Pública</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/legislacao" rel="" target="_self" title="Legislação">
+                                                    <p class="hvr-forward" >Legislação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/meio-ambiente" rel="" target="_self" title="Meio Ambiente">
+                                                    <p class="hvr-forward" >Meio Ambiente</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/noticia/categoria" rel="" target="_self" title="Notícias">
+                                                    <p class="hvr-forward" >Notícias</p>
+                                                </a>
+                                            
+                                                <a href="https://sajardim.sp.gov.br/obra" rel="nofollow" target="_blank" title="Obras em Andamento">
+                                                    <p class="hvr-forward" >Obras em Andamento</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/16/ouvidorias/" rel="" target="_self" title="Ouvidorias">
+                                                    <p class="hvr-forward" >Ouvidorias</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/prefeitura/perguntas-frequentes" rel="" target="_self" title="Perguntas Frequentes">
+                                                    <p class="hvr-forward" >Perguntas Frequentes</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/26/pesquisa-satisfacao/" rel="" target="_self" title="Pesquisa de Satisfação">
+                                                    <p class="hvr-forward" >Pesquisa de Satisfação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/portal-educacao" rel="" target="_self" title="Portal da Educação">
+                                                    <p class="hvr-forward" >Portal da Educação</p>
+                                                </a>
+                                            
+                                                <a href="https://sajardim.sp.gov.br/portal-da-transparencia" rel="nofollow" target="_blank" title="Portal da Transparência">
+                                                    <p class="hvr-forward" >Portal da Transparência</p>
+                                                </a>
+                                            
+                                                <a href="https://protocolodigital.conam.com.br/1751" rel="nofollow" target="_blank" title="Protocolo Digital">
+                                                    <p class="hvr-forward" >Protocolo Digital</p>
+                                                </a>
+                                            
+                                                <a href="https://portal.cidadao.conam.com.br/stoantoniojardim" rel="nofollow" target="_blank" title="Serviços On-line">
+                                                    <p class="hvr-forward" >Serviços On-line</p>
+                                                </a>
+                                            
+                                                <a href="https://transparencia.sajardim.sp.gov.br/TDAPortalClient.aspx?417" rel="nofollow" target="_blank" title="Sic">
+                                                    <p class="hvr-forward" >Sic</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/sus" rel="" target="_self" title="Sus">
+                                                    <p class="hvr-forward" >Sus</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/17/troca-de-lampadas/" rel="" target="_self" title="Troca de Lâmpadas">
+                                                    <p class="hvr-forward" >Troca de Lâmpadas</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/vivaleite" rel="" target="_self" title="Vivaleite">
+                                                    <p class="hvr-forward" >Vivaleite</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Empresa</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/3/cadastro-de-fornecedores" rel="" target="_self" title="Cadastro de Fornecedores">
+                                                    <p class="hvr-forward" >Cadastro de Fornecedores</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/diario-oficial-eletronico" rel="" target="_self" title="Diário Oficial Eletrônico">
+                                                    <p class="hvr-forward" >Diário Oficial Eletrônico</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/legislacao" rel="" target="_self" title="Legislação">
+                                                    <p class="hvr-forward" >Legislação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/licitacao" rel="" target="_self" title="Licitação">
+                                                    <p class="hvr-forward" >Licitação</p>
+                                                </a>
+                                            
+                                                <a href="https://santoantoniodojardim.simplissweb.com.br/contrib/Account/Login" rel="nofollow" target="_blank" title="Nota Fiscal Eletrônica">
+                                                    <p class="hvr-forward" >Nota Fiscal Eletrônica</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/noticia/categoria" rel="" target="_self" title="Notícias">
+                                                    <p class="hvr-forward" >Notícias</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/pagina/16/ouvidorias/" rel="" target="_self" title="Ouvidorias">
+                                                    <p class="hvr-forward" >Ouvidorias</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/prefeitura/perguntas-frequentes" rel="" target="_self" title="Perguntas Frequentes">
+                                                    <p class="hvr-forward" >Perguntas Frequentes</p>
+                                                </a>
+                                            
+                                                <a href="https://transparencia.sajardim.sp.gov.br/TDAPortalClient.aspx?417" rel="nofollow" target="_blank" title="Sic">
+                                                    <p class="hvr-forward" >Sic</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Servidor</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="https://novoportal.conam.com.br/rhsantoantoniojardim/login.php" rel="nofollow" target="_blank" title="Holerite Online">
+                                                    <p class="hvr-forward" >Holerite Online</p>
+                                                </a>
+                                            
+                                                <a href="https://www.sajardim.sp.gov.br/webmail" rel="" target="_self" title="Webmail">
+                                                    <p class="hvr-forward" >Webmail</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                      </div>
+                    </div>
+                  
+                  <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important">
+                    <div class="contato-rodape_v2">
+                      <div class="row alinha-rodape-inf_v2">
+                        <div class="col-lg-12 mostra-horario-fixo_v2" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2 marquee_v2 marquee-hidden">
+                            <div class="marquee_text"><p>De Segunda a Sexta das 8:00 às 11h 30min - 13h às 17h</p></div>
+                            <i class="icon_v2 icon-color-contraste icon_v2-horario-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p>Rua Pres. Álvares Florence, 373, Centro<br /><br /><span style="text-align: right; display: block;">CEP: 13997-035</span></p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-endereco-secretaria">
+                              <pre class="conteudo-hidden_v2"></pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p>(19) 3654-1209 / 1630</p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-telefone-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p><a href="mailto:prefeitura@sajardim.sp.gov.br">prefeitura@sajardim.sp.gov.br</a></p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-mail-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <a href="https://sajardim.sp.gov.br/webmail/" rel="nofollow" title="WebMail" target="_blank" class="container-link-rodape_v2 flex_v2"><p>Webmail</p></a>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <a href="/fale-conosco/" class="container-link-rodape_v2 flex_v2"><p>Ver Localização</p></a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rede-social-rodape_v2 text-end_v2">
+                          <p>Siga nas redes sociais:</p>
+                          <div class="text-end_v2"><a href="https://wa.me/5519990019282" rel="nofollow" target="_blank" title="Abrir conversa no WhatsApp" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-whatsapp">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.facebook.com/profile.php?id=100074331983891" rel="nofollow" target="_blank" title="Acessar Facebook" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-facebook">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.youtube.com/channel/UC7KeDG78ERjBqMaT3ohUE8g" rel="nofollow" target="_blank" title="Acessar YouTube" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-youtube">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.facebook.com/profile.php?id=100074331983891" rel="nofollow" target="_blank" title="Acessar Instagram" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-instagram">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-linkedin">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-pinterest">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-snapchat">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-tiktok">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>      
+    </div><div class="conteudo-social_v2">
+                    <a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a><br>
+                    <a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a><br></div><br/><div class="inf-paragrafo_v2 lgpd_bottom">
+                          <div class="texto-legal_v2 font-conteudo-mobile_v2">                            
+                            <p style="width: 100%">Encarregado(a) Geral de Proteção de Dados</p>
+                            <p style="width: 100%">Ana Paula Gessone Munhoz</p>
+                          </div>                            
+                          <a href="/lgpd/" rel="" target="_blank" title="Lei Geral de Proteção de Dados">Lei Geral de Proteção de Dados</a>
+                        </div>
+                        </div></div>
+                  </div>
+                </div>
+        
+                <div id="gototop_v2" class="gototop_v2 hvr-radial-out">
+                  <i class="icon_v2 icon_v2-seta-diario-oficial">
+                    <pre class="conteudo-hidden_v2">.</pre>
+                  </i>
+                </div>
+        
+                <div class="linha-rodape_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                <div class="atualizacao-sistema_v2 center col-md-12 col-lg-12 " style="padding: 0px !important">
+                  <div class="row">
+                    <div class="col-sm-12 col-md-12 col-lg-6">
+                      <p class="font-conteudo-mobile_v2 text-end_v2">
+                        <i class="icon_v2 icon_v2-atualizacao"><label class="conteudo-hidden_v2">.</label></i>
+                        Versão do sistema: 2.0.0 - 27/11/2026
+                      </p>
+                    </div>
+                    <div class="col-sm-12 col-md-12 col-lg-6">
+                      <p class="font-conteudo-mobile_v2 text-start_v2">
+                        <i class="icon_v2 icon_v2-atualizacao2"><label class="conteudo-hidden_v2">.</label></i>
+                        <a href="/atualizacoes-do-portal/page/1/?dataInicial=27%2F11%2F2026&amp;dataFinal=27%2F11%2F2026" title="Atualizações do Portal" style="color: inherit;">Portal atualizado em: 27/11/2026 16:12:50</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="linha-rodape_v2">
+                  <pre class="conteudo-hidden_v2">.</pre>
+                </div>
+                <div class="copyright_v2 col-md-12" style="padding: 0px !important">
+                  <div class="row padding-40_v2"><div class="col-sm-12  col-md-12 col-lg-2 text-start_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                    <div class="col-sm-12  col-md-12 col-lg-8 text-center cidade">
+                      <p class="font-conteudo-mobile_v2">Copyright 2026 - Prefeitura Municipal de <cidade id="cidade">Santo Antônio do Jardim</cidade> - Todos os direitos reservados.</p>
+                    </div>
+                    <div style="margin:40px 20px 0px 0px;"  class="linha-rodape_v2">
+                      <pre class="conteudo-hidden_v2">.</pre>
+                    </div>
+                    <div style="margin:40px 20px 0px 0px;" class="col-12 d-flex justify-content-center align-items-center">
+                        <div class="col-sm-12 col-md-12 col-lg-10 text-center d-flex flex-column align-items-center">
+                            <p class="font-conteudo-mobile_v2">Website Gerenciado por:</p>
+                            <a target="_blank" href="#" rel="nofollow" title="Parceiro credenciado King Page">
+                                <img style="margin-top:5px;" src="/admin/globalarq/logo/parceiro.webp?v=1796056204" width="121" alt="Parceiro credenciado King Page">
+                            </a>
+                        </div>
+                    </div>                 
+                    <div style="margin:40px 20px 0px 0px;" class="col-12 d-flex justify-content-center align-items-center desenvolvidoKingPage">                      
+                    <p class="font-conteudo-mobile_v2">Website Desenvolvido por:&nbsp;&nbsp;</p>  
+                    <a href="https://kingpage.com.br/" rel="nofollow" target="_blank" title="Kingpage: Fábrica de Software"><img src="https://www.sajardim.sp.gov.br/site/imagens/logo-kingpage.png" width="125" height="24" alt="Logo Kingpage: Fábrica de Software" /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </footer>
+          <div class="modal fade" id="modalCaptchaNewsletter" tabindex="-1" role="dialog" aria-labelledby="modalCaptchaNewsletterTitulo" aria-modal="true">
+            <div class="modal-dialog modal-sm" role="document" style="max-width:340px;width:calc(100% - 2rem);margin:1.75rem auto;">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h2 class="modal-title" id="modalCaptchaNewsletterTitulo" style="font-size:1.15rem;">Confirmação de Segurança</h2>
+                </div>
+                <div class="modal-body text-center">
+                  <p>Digite o código da imagem para confirmar seu cadastro.</p>
+                  <img id="imgCaptchaNewsletter" src="" alt="Captcha de segurança" class="img-fluid mb-2" style="max-width:100%;cursor:pointer;" title="Clique para atualizar">
+                  <div id="captchaModalErro" class="alert alert-danger mt-2" style="display:none;"></div>
+                  <input type="text" id="captchaModalInput" class="form-control mt-2" placeholder="Digite o código acima" autocomplete="off" maxlength="10">
+                  <small class="d-block mt-1"><a href="#" id="captchaNewsletterRefresh" style="color:var(--cor-primaria);"><i class="fa fa-refresh"></i> Gerar novo código</a></small>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                  <button type="button" class="btn" id="captchaModalConfirm" style="background-color:var(--cor-primaria);border-color:var(--cor-primaria);">Confirmar Cadastro</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <style>
+              .close{
+                  color: var(--cor-primaria) !important;
+              }
+              #modalCaptchaNewsletter .modal-title {
+                  font-size: 1.15rem !important;
+                  font-weight: 600 !important;
+                  font-family: inherit !important;
+                  letter-spacing: normal !important;
+                  text-transform: none !important;
+              }
+              #modalCaptchaNewsletter .modal-body p,
+              #modalCaptchaNewsletter .modal-body small,
+              #modalCaptchaNewsletter .modal-body a {
+                  font-size: 0.875rem !important;
+                  font-family: inherit !important;
+              }
+              #modalCaptchaNewsletter .modal-body input.form-control {
+                  font-size: 0.875rem !important;
+              }
+              #modalCaptchaNewsletter .btn {
+                  font-size: 0.875rem !important;
+                  font-family: inherit !important;
+              }
+          </style>
+          <div class="modal fade" id="modalGeral" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+						<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+							<div class="modal-content" id="modalGeralContent">
+								<div class="modal-header">
+									<h3 class="modal-title" id="exampleModalLabel"><pre class="conteudo-hidden_v2">.</pre></h3>
+									<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+								</div>
+								<div class="modal-body scroollbar_v2">
+									
+								</div>
+							</div>
+						</div>
+					</div>
+        
+            <script src="/site/js/jquery-v3.3.1.js"></script>
+            <script src="/site2/js/plugins/Marquee/marquee.js"></script>
+            <script src="/site2/js/siteCustom.js?v="></script>
+            <script src="/site2/js/site.js?v=1795796721"></script>
+            <script src="/site2/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+            <script src="/site2/js/enquete.js?v="></script>
+            <script src="/site2/js/plugins/calendario-evento/datepickk.js"></script>
+            <script src="/site2/js/scrollrevealjs.js"></script>
+
+            <script>
+              $(document).on("click", "#modalGeralContent .btn-close", function(){
+                $("#modalGeral").modal("hide");
+              })
+            </script>
+          
+        <div class="message-cookies" data-ds-contraste-auto>
+            <div class="container-termo col-lg-12 col-md-12 col-sm-12">
+                <div class="center col-lg-11 col-md-11 col-sm-11">
+                    <div class="row">
+                        <div class="col-lg-10 col-md-10 col-sm-10">
+                            <p>Prefeitura Municipal de Santo Antônio do Jardim - SP.<br />Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa <strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a></strong> 
+                                                        e <strong><a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a></strong>.</p>
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-sm-2">
+                            <a href="javascript:void(0);" class="accepted-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Aceitar</a>
+                            <a href="javascript:void(0);" class="personalized-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Personalizar</a>
+                            <a href="javascript:void(0);" class="rejected-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Rejeitar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-alerta modal-cookies" id="modalCookiesPersonalizar" tabindex="-1" aria-labelledby="modalCookiesPersonalizarLabel" aria-hidden="true" style="z-index: 9999999;">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content container-alerta center">
+                    <div class="modal-header">
+                        <h2>Personalizar Cookies</h2>
+                        <button type="button" class="close close-modal-cookies" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body scroollbar_v2">
+                        <p class="p-cookies"><strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Clique aqui para ver nossas políticas de cookies</a></strong></p>
+                        <p class="p-cookies">Selecione os tipos de cookies que você deseja permitir:</p>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-necessarios" checked disabled>
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies estritamente necessários (sempre ativos)</strong><br>Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site.</span>
+                        </div>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-desempenho">
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies de desempenho</strong><br>Estes cookies coletam informações sobre como os visitantes usam o site, como quais páginas são mais visitadas e se ocorrem erros. Eles nos ajudam a melhorar o desempenho do site e a entender como os usuários interagem com ele. As informações coletadas são agregadas e anônimas.</span>
+                        </div><br>
+                        <button id="salvar-cookies" class="btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="margin: auto">Salvar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SIMULADORES DE CLICK PARA ACESSIBILIDADE -->
+        <a id="gotobody" class="gotobody" href="#primeira-div" rel="" title="Ir para o Topo" style="display: none"></a>
+        <a id="gotomenu" class="gotomenu" href="#main-menu" rel="" title="Ir para o Topo" style="display: none"></a>
+    </div>
+
+        
+    <script type="text/javascript" src="/site/js/jquery-v3.3.1.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/acessibilidade/jbility.js"></script>
+<script type="text/javascript" src="/site/css/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/site/js/mini-plugins.js"></script>
+<script type="text/javascript" src="/site2/js/menu.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/Marquee/marquee.js"></script>
+<script type="text/javascript" src="/site/js/plugins/calendario/dncalendar.js"></script>
+<script type="text/javascript" src="/site/js/ekko-lightbox.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/menu/jquery.smartmenus.js"></script>
+<script type="text/javascript" src="/site/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+<script type="text/javascript" src="/site/js/icones-decorativos.js?v=1.0"></script>
+<script type="text/javascript" src="/site/js/site.js"></script>
+<script type="text/javascript" src="/site/js/siteCustom.js?v="></script>
+<script type="text/javascript" src="/site/js/plugins/tradutor/tradutor.js"></script>
+<script type="text/javascript" src="/site/js/prev-tempo.js"></script>
+<script type="text/javascript" src="/site/js/enquete.js?v="></script>
+<script type="text/javascript" src="/site/js/boletim.js"></script>    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script type="text/javascript" src="/site/js/plugins/timeline/js/timeline.js?v=1795796715"></script><script type="text/javascript" src="/site/js/licitacao.js?v=1795796711"></script><script type="text/javascript" src="/site/js/mascara.js?v=1795796708"></script><script type="text/javascript" src="/site/js/plugins/mask/mask.js?v=1795796716"></script><script type="text/javascript" src="/site/js/tab-servico.js?v=1795796712"></script><script type="text/javascript" src="/site/js/plugins/grid-tab/gridtab.min.js?v=1787242677"></script>
+    
+    
+    
+    <style>
+                            .modal-alerta .buttonDownloadClickImage {
+                                display: none !important;
+                                pointer-events: none !important;
+                            }
+                        </style>
+                <style>
+                    .modal-header{
+                        display: -ms-flexbox;
+                        display: flex;
+                        -ms-flex-align: start;
+                        align-items: flex-start;
+                        -ms-flex-pack: justify;
+                        justify-content: space-between;
+                        padding: 1rem 1rem;
+                        border-bottom: 1px solid #dee2e6;
+                        border-top-left-radius: .3rem;
+                        border-top-right-radius: .3rem;
+                        width: 100%;
+                    }
+                    .modal-body{
+                        font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+                        position: relative;
+                        -ms-flex: 1 1 auto;
+                        flex: 1 1 auto;
+                        padding: 1rem;
+                        width: 100%;
+                    }
+                    .modal-content{
+                        position: relative;
+                        display: -ms-flexbox;
+                        display: flex;
+                        -ms-flex-direction: column;
+                        flex-direction: column;
+                        width: 100%;
+                        pointer-events: auto;
+                        background-color: #fff;
+                        background-clip: padding-box;
+                        border: 1px solid rgba(0,0,0,.2);
+                        border-radius: .3rem;
+                        outline: 0;
+                    }
+                    .modal-dialog-scrollable .modal-body {
+                        overflow-y: auto;
+                    }
+                    .modal-alerta h2, .modal-alerta p{
+                        font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji" !important;
+                        font-size: 1rem !important;
+                        font-weight: 400 !important;
+                        line-height: 1.5 !important;
+                        color: #212529 !important;
+                        text-align: left !important;
+                        margin-top: 0;
+                        margin-bottom: 1rem;
+                    }
+                    .modal-alerta h2{
+                        font-size: 20px !important;
+                    }
+                    .container-termo{
+                        position: fixed !important;
+                    }
+                    .close{
+                        font-size: 1.5rem !important;
+                        font-weight: 700 !important;
+                        line-height: 1 !important;
+                        padding: 1rem 2rem !important;
+                        color: var(--cor-primaria) !important;
+                        text-shadow: 0 1px 0 #fff !important;
+                        opacity: .5 !important;
+                    }
+                    figure figcaption {
+                        font-size: 16px;
+                    }
+                    span.slider.round{
+                        box-sizing: border-box;
+                        border: none;
+                    }
+                    #salvar-cookies{
+                        display: block !important;
+                    }
+                </style>
+                
+            <script type="text/javascript" src="/site/js/plugins/jquery-qrcode/jquery-qrcode.min.js"></script>
+            <script type="text/javascript" src="/site/js/plugins/jquery-pdf/jspdf.min.js"></script>
+            <script>
+                $(document).ready(function() {
+                    $("#generate").click(function(){
+                        $("#modalQrCode").modal("show")
+                        $("#qrcode_v2").empty();
+                        $("#qrcode_v2").qrcode({
+                        size: 300,
+                        text: window.location.href
+                        })
+                    });
+                    $("#printQrCode").click(async function() {
+                        await new Promise(resolve => setTimeout(resolve, 500));
+                    
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        const { jsPDF } = window.jspdf;
+                        const pdf = new jsPDF();
+                    
+                        const qrCodeSize = 180; 
+                        const pageWidth = pdf.internal.pageSize.getWidth();
+                        const pageHeight = pdf.internal.pageSize.getHeight();
+                        const xPos = (pageWidth - qrCodeSize) / 2;
+                        const yPos = (pageHeight - qrCodeSize) / 2;
+                    
+                        pdf.addImage(qrCodeDataUrl, "PNG", xPos, yPos, qrCodeSize, qrCodeSize);
+                    
+                        var pdfBlob = pdf.output("blob");
+                        var pdfUrl = URL.createObjectURL(pdfBlob);
+                        window.open(pdfUrl, "_blank");
+                    });
+                    $("#downloadQrCode").click(function() {
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        var a = document.createElement("a");
+                        a.href = qrCodeDataUrl;
+                        a.download = "qrcode.png";
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                    });
+                })
+            </script>
+            <style>
+                .body_qrCode {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                }
+                .qrcode_button{
+                    width: 100%;
+                    display: flex;
+                    gap: 1rem;
+                    justify-content: center;
+                    margin-top: 15px;
+                }
+            </style>
+        
+                    <div class="modal animated bounceIn modal-qrCode" id="modalQrCode" tabindex="-1" role="dialog" aria-labelledby="modalQrCodeTitle" style="display: none">
+                        <div class="modal-dialog modal-dialog-centered" role="document">
+                            <div class="modal-content container-qrCode center">
+                                <div class="modal-header">
+                                    <h2>QR Code da página atual</h2>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                                    </button>
+                                </div>
+                                <div class="modal-body body_qrCode">
+                                    <div id="qrcode_v2"></div>
+                                    <div class="qrcode_button">
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="printQrCode">Imprimir</button>
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="downloadQrCode">Baixar QR Code</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>        
+            <div class="tema-efeito-balao" id="tema-efeito-balao" data-tema-efeito="campanha" data-tema-id="13" data-tema-cor="#00A6D0" hidden>
+                <button type="button" class="tema-efeito-balao__abrir" data-toggle="modal" data-target="#tema-efeito-modal" aria-haspopup="dialog">
+                    <span class="tema-efeito-balao__titulo">Novembro Azul</span>
+                    <span class="tema-efeito-balao__seta" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><path d="M4.5 2.5 8 6 4.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+            </div>
+            <div class="modal fade tema-efeito-modal" id="tema-efeito-modal" tabindex="-1" role="dialog" aria-labelledby="tema-efeito-modal-titulo" aria-hidden="true" style="display: none">
+                <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title" id="tema-efeito-modal-titulo">Novembro Azul</h2>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body"><p>Novembro Azul promove conscientização sobre cuidados com a saúde masculina. Durante o mês de novembro, diversos prédios e monumentos históricos se iluminam de azul com o objetivo de chamar a atenção para o movimento global de conscientização em prol da saúde do homem.</p></div>
+                    </div>
+                </div>
+            </div>
+            <script src="/site/js/tema-efeito.js?v=1795796708"></script>
+    <!--modal com informações detalhadas dos temas-->
+        
+     <!--modal com informações detalhadas do porque utilizar o player-->
+     <div class="modal animated bounceInDown" id="informa" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-tema" role="document" style="max-width: 991px">
+                <div class="modal-content container-detalhe-tema">
+                    <div class="modal-header">
+                        <h2 class="modal-title" id="exampleModalCenterTitle">O PROBLEMA</h2>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <span>Muitas pessoas no Brasil ficam à margem da informação por dificuldades de visão ou leitura. Entenda o tamanho do público que sua entidade atinge:</span>
+                        <div class="separa-conteudo"></div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>13%</strong></font><strong>&nbsp;&nbsp;DOS BRASILEIROS SÃO IDOSOS</strong></p>
+                                <p>Pessoas acima de 60 anos tendem a ter dificuldade de consumir informação escrita na internet.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>19%</strong></font><strong>&nbsp;&nbsp;TÊM ALGUMA DEFICIÊNCIA VISUAL</strong></p>
+                                <p>Tais como cegueira, visão subnormal ou dificuldade permanente de enxergar, ainda que usando óculos ou lentes.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>25%</strong></font><strong>&nbsp;&nbsp;SÃO SEMI-ANALFABETOS</strong></p>
+                                <p>1 a cada 4 brasileiros são analfabetos ou analfabetos funcionais (aqueles que têm dificuldades para interpretar um texto).</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>30%</strong></font><strong>&nbsp;&nbsp;APRESENTA VISTA CANSADA</strong></p>
+                                <p>A presbiopia causa desinteresse pela leitura, principalmente em telas de celulares e computadores.</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script type="text/javascript" defer src="/site/js/componentes.js?v=1795796708"></script> <!-- Componentes do Design System Kingpage -->
+</body>
+
+</html>
+

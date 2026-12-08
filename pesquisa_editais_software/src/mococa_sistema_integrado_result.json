@@ -1,0 +1,333 @@
+{
+  "url": "https://www.mococa.sp.gov.br/licitacao/index/categoria/page/1/busca?objeto=sistema+integrado&numero=&departamento=&status=",
+  "links": [
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1329/pcontratacao-de-empresa-especializada-no-fornecimento-de-servicos-e-sistema-integrado-de-processamento-de-autuacoes-de-transito-com-modulos-de-apoio-a-operacao-e-fiscalizacao-do-transito-contemplando-equipamentos-sistemas-e-prestacao-de-servicos-especializadosp/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/506/pregao-presencial-n-0012021-processo-n-0042021-contratacao-de-empresa-especializada-no-fornecimento-de-servicos-e-sistema-integrado-de-processamento-de-autuacoes-de-transito-com-modulos-de-apoio-a-operacao-e-fiscalizacao-do-transito-contemplando-equipamentos-sistemas-e-prestacao-de-ser/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/index/categoria/page/1/busca?objeto=sistema+integrado&numero=&departamento=&status=",
+      "1"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1349/pcontratacao-de-empresa-especializada-na-prestacao-de-servicos-de-desinsetizacao-insetos-rasteiros-e-escorpioes-desratizacao-e-higienizacao-de-reservatorios-de-aguap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1350/pregistro-de-precos-para-aquisicao-futura-e-parcelada-de-materiais-odontologicos-hospitalares-para-atender-as-demandas-da-secretaria-municipal-de-saudep/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1348/pcontratacao-de-empresa-especializada-para-fornecimento-e-instalacao-de-geomembrana-lisa-em-pead-polietileno-de-alta-densidade-espessura-de-200mm-incluindo-soldagem-mao-de-obra-equipamentos-ferramentas-e-insumos-necessarios-a-impermeabilizacao-e-conclusao-do-fechamento-da-terceira-val/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1346/psistema-de-registro-de-precos-cujo-objeto-consiste-na-contratacao-de-empresa-especializada-para-a-prestacao-de-servicos-de-coleta-e-analise-de-exames-laboratoriais-com-todos-os-equipamentos-necessarios-fornecido-pela-contratadap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1166/pspan-stylecolorblackcredenciamento-de-instituicaooes-financeiras-para-prestacao-de-servicos-bancarios-destinados-ao-recolhimento-e-tratamento-de-documentos-de-arrecadacao-de-tributos-e-demais-receitas-municipais-em-conformidade-com-o-anexo-ispanp/",
+      "DETALHES"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/atualizacoes-do-portal/page/1/?dataInicial=27%2F11%2F2026&dataFinal=27%2F11%2F2026",
+      "Portal atualizado em: 27/11/2026 16:55:15"
+    ]
+  ],
+  "forms": [
+    [
+      "form",
+      {
+        "class": "ds-topo__busca frmBuscaCompleta",
+        "method": "get",
+        "action": "#",
+        "role": "search"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "ds-topo__busca-campo busca buscaCompletaTexto",
+        "id": "ds-topo-busca",
+        "type": "text",
+        "placeholder": "Buscar",
+        "autocomplete": "off"
+      }
+    ],
+    [
+      "form",
+      {
+        "class": "frmBuscaCompleta_mobile",
+        "method": "get",
+        "action": "#"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "busca buscaCompletaTexto_mobile",
+        "type": "text",
+        "placeholder": "Pesquisar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca btnBuscaCompleta_mobile",
+        "type": "submit",
+        "value": "Buscar"
+      }
+    ],
+    [
+      "form",
+      {
+        "method": "get",
+        "name": "BuscaLicitacao",
+        "action": "/licitacao/index/categoria/page/1/busca",
+        "class": "ds-form",
+        "id": "BuscaLicitacao"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "csrf",
+        "value": "0e4c9fdce13c103967e152d93cdfbfca-cdd97c004486d5205e1026859d942bd0"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "objeto",
+        "id": "objeto",
+        "placeholder": "Digite aqui o objeto",
+        "class": "form-control",
+        "value": "sistema integrado"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "numero",
+        "id": "numero",
+        "placeholder": "Digite aqui o número",
+        "class": "form-control",
+        "value": ""
+      }
+    ],
+    [
+      "select",
+      {
+        "name": "departamento",
+        "id": "departamentoLicitacao",
+        "class": "form-control"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "",
+        "selected": "selected"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "47"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "48"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "55"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "64"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "58"
+      }
+    ],
+    [
+      "select",
+      {
+        "name": "status",
+        "id": "status",
+        "class": "form-control"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "",
+        "selected": "selected"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "1"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "3"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "4"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "5"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "6"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "7"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "8"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "9"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "10"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "11"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "12"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "13"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "csrf",
+        "value": "ff375018c684808b01dae4c56f7fae91-2311faed6b51c0afa7b816f0492b53ed"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "_hp_c7f2",
+        "id": "_hp_c7f2",
+        "autocomplete": "off",
+        "tabindex": "-1",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "email",
+        "name": "email",
+        "id": "email",
+        "placeholder": "Digite seu e-mail",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[id]",
+        "id": "captchaNewsletterIdHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[input]",
+        "id": "captchaNewsletterInputHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "id": "captchaModalInput",
+        "class": "form-control mt-2",
+        "placeholder": "Digite o código acima",
+        "autocomplete": "off",
+        "maxlength": "10"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-necessarios",
+        "checked": null,
+        "disabled": null
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-desempenho"
+      }
+    ]
+  ],
+  "text": " Licitação - Prefeitura Municipal de Mococa Aumentar Fonte Diminuir Fonte Fonte Normal Contraste Atalhos Alt + Z - Abrir Caixa de Pesquisa Alt + C - Foco no Menu Alt + R - Ir para o Rodapé do Site Alt + B - Ativar Alto Contraste Alt + W - Aumentar Letra Alt + S - Diminuir Letra Alt + Q - Letra Normal Alt + N - Ir para o Conteúdo do Site Alt + L - Abrir Libras Mapa do site Acesso à informação Atendimento Atendimento: De Segunda a Sexta das 9:00 às 17:00 Horas Endereço R. Quinze de Novembro, 360 - Centro Telefone (19) 3094-1600 E-mail gabinete@mococa.sp.gov.br Idioma Português English Español Français Deutsch Italiano Português Facebook Instagram PORTAL DA TRANSPARÊNCIA PLANTA ON-LINE CONECTA CIDADÃO Segu 30/11 Chuva Máx 30 °C Min 21 °C Índice UV 0.0 Terç 01/12 Chuva Máx 30 °C Min 21 °C Índice UV 0.0 Quar 02/12 Chuva Máx 34 °C Min 20 °C Índice UV 0.0 Quin 03/12 Chuva Máx 26 °C Min 22 °C Índice UV 0.0 Idioma Português English Español Français Deutsch Italiano Institucional Galeria de Prefeitos Secretarias Guia da Cidade Turismo Cadastro Cultura Cadastro Artistas Cadastro Espaços Hino de Mococa História do Município Telefones Úteis Serviços 2ª VIA IPTU 2026 Consulta e Abertura de Processos Guia da Cidade Ouvidoria Nota Fiscal Eletrônica Empresa Fácil Serviços ao Contribuinte Serviço de Informação ao Cidadão - SIC Planta On-line COMUNICADOS - SECRETARIA DE FINANÇAS Fiscais de Obras e Postura Carta de Serviço Contas Públicas Critérios de cálculos da Taxa de Obra e ISSQN Licitação Licitação Contratação Direta Transparência Pública Diário Oficial Eletrônico Política Nacional Aldir Blanc (PNAB) Lei Paulo Gustavo Conselho Municipal de Educação Emendas Parlamentares Secretaria de Saúde - Transparência Ações de enfrentamento COVID 19 Legislação Transporte Coletivo TAC e Recomendações do Ministério Público Resíduos, Coleta de Lixo, Arborização Portal da Transparência Reforma Emeb Washington G Carneiro PDTI PLANO DIRETOR TECNOLOGIA DA INFORMAÇÃO LGPD Portal Nacional de Compras Públicas Andamento de Obras Públicas Lista de Demanda da Educação Infantil 2026 Buscar no site PORTAL DA TRANSPARÊNCIA PLANTA ON-LINE CONECTA CIDADÃO Licitações Início Página Atual Consulte as licitações efetuadas pela Prefeitura Municipal, por meio do sistema que proporciona total transparência aos processos de contratação na Administração Pública Municipal. Última atualização: 26/11/2026 às 10:22:10 Documentos Auxiliares PLANO DE CONTRATAÇÃO ANUAL 2026 CONSULTAR MINIMIZAR Data Nome do documento Download 02/03/2026 PCA 2026 BAIXAR Objeto Número Departamento Todos os departamentos Desenvolvimento Social Educação Engenharia e Infraestrutura Urbana Meio Ambiente Saúde Status Todos os status Ativo Suspenso Cancelado Encerrado Revogado Adiado Anulado Deserta Fracassada Reaberta Retificada Homologada LIMPAR FORMULÁRIO BUSCAR Busca de licitações Nº DA LICITAÇÃO Nº DO PROCESSO STATUS OBJETO DATA DA DISPUTA VALOR ESTIMADO DETALHES 10/2026 4667/2026 ENCERRADO Contratação de empresa especializada no fornecimento de serviços e sistema integrado de processamento de autuações de trânsito com módulos de apoio a operação e fiscalização do Trânsito, contemplando equipamentos, sistemas e prestação de serviços especializados 29/05/2026 09:30:00 R$ 343.795,99 DETALHES 1/2021 4/2021 ENCERRADO Pregão Presencial n.º 001/2021 - Processo n.º 004/2021 - -Contratação de empresa especializada no fornecimento de serviços e sistema integrado de processamento de autuações de trânsito com módulos de apoio a operação e fiscalização do Trânsito contemplando equipamentos sistemas e prestação de ser... 01/03/2021 00:00:00 Não definido DETALHES 1 Página 1 de 1 Ultimas licitações ativas cadastradas Nº DA LICITAÇÃO Nº DO PROCESSO MODALIDADE STATUS OBJETO DATA DA DISPUTA VALOR ESTIMADO DETALHES 25/2026 9628/2026 Pregão Eletrônico ATIVO Contratação de empresa especializada na prestação de serviços de desinsetização (insetos rasteiros e escorpiões), desratização e higienização de reservatórios de água. 14/12/2026 09:30:00 R$ 200.685,77 DETALHES 22/2026 9424/2026 Pregão Eletrônico ATIVO Registro de preços para aquisição futura e parcelada de Materiais Odontológicos-Hospitalares para atender as demandas da Secretaria Municipal de Saúde. 10/12/2026 09:30:00 R$ 524.892,13 DETALHES 27/2026 11701/2026 Pregão Eletrônico ATIVO Contratação de Empresa Especializada para Fornecimento e Instalação de Geomembrana Lisa em PEAD ( Polietileno de Alta Densidade ), espessura de 2,00mm, incluindo soldagem, mão de obra, equipamentos, ferramentas e insumos necessários à impermeabilização e conclusão do fechamento da terceira val... 04/12/2026 09:30:00 R$ 477.632,00 DETALHES 24/2026 11655/2026 Pregão Eletrônico ATIVO Sistema de Registro de Preços, cujo objeto consiste na contratação de empresa especializada para a prestação de serviços de coleta e análise de exames laboratoriais com todos os equipamentos necessários fornecido pela contratada 12/11/2026 09:00:00 R$ 2.405.366,03 DETALHES 5/2023 14041/2023 CREDENCIAMENTO/CHAMAMENTO (Inexigibilidade) ATIVO Credenciamento de instituição(ões) financeira(s) para prestação de serviços bancários destinados ao recolhimento e tratamento de documentos de arrecadação de tributos e demais receitas municipais, em conformidade com o ANEXO I. 10/11/2023 14:00:00 Não definido DETALHES Licitações por modalidade Carta Convite 35 Concorrência Pública 71 Dispensa de licitação 36 Edital de Credenciamento 5 Inexigibilidade 21 Leilão 4 Pregão Eletrônico 237 Pregão Presencial 415 Tomada de Preços 56 Termos de Colaboração/Fomento 30 Chamamento Público (Organização Social) 13 Chamamento Público (Organização da Sociedade Civil - OSC) 54 Dispensa de licitação - 14.133/2021 6 Chamada Pública (PNAE/FNDE - Agricultura familiar)) 6 CREDENCIAMENTO/CHAMAMENTO (Inexigibilidade) 2 Calendário de Eventos Acompanhe-nos Unidades Fiscais Fique por dentro dos índices - ver todas Nenhuma unidade fiscal cadastrada no momento! Newsletter Cadastre-se para receber nossas informações. Cadastrar Prefeitura Municipal de Mococa CNPJ: 44.763.928/0001-01 Razão Social: MUNICÍPIO DE MOCOCA Nome Fantasia: PREFEITURA MUNICIPAL DE MOCOCA CADASTRO CULTURA Cadastro de Artistas / Espaços Culturais Serviços Contratos Diário Oficial Eletrônico Licitação Nota Fiscal Eletrônica Ouvidoria Portal da Transparência Serviço de Informação ao Cidadão Turismo Servidor Acesse seu Holerite Gerenciamento de protocolos Ponto eletrônico Portal Consignet Termo de Adesão Cartão Alimentação Webmail Horário de atendimento: De Segunda a Sexta das 9:00 às 17:00 Horas Endereço: R. Quinze de Novembro, 360 - Centro · Mococa - SP, CEP 13730-020 Telefone: (19) 3094-1600 E-mail: gabinete@mococa.sp.gov.br Siga nas redes sociais Facebook Instagram Ver Localização Webmail Termos e condições gerais de uso Políticas de cookies Lei Geral de Proteção de Dados Ir para o topo Versão do sistema: 2.0.0 - 27/11/2026 Portal atualizado em: 27/11/2026 16:55:15 Copyright 2026 - Prefeitura Municipal de Mococa - Todos os direitos reservados. Website desenvolvido por: Confirmação de Segurança Digite o código da imagem para confirmar seu cadastro. Gerar novo código CANCELAR CONFIRMAR CADASTRO Prefeitura Municipal de Mococa - SP. Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa Políticas de cookies e Termos e condições gerais de uso . Aceitar Personalizar Rejeitar Personalizar Cookies × Clique aqui para ver nossas políticas de cookies Selecione os tipos de cookies que você deseja permitir: Cookies estritamente necessários (sempre ativos) Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site. Cookies de desempenho Estes cookies coletam informações sobre como os visitantes usam o site, como quais páginas são mais visitadas e se ocorrem erros. Eles nos ajudam a melhorar o desempenho do site e a entender como os usuários interagem com ele. As informações coletadas são agregadas e anônimas. Salvar QR Code da página atual Imprimir Baixar QR Code Novembro Azul Novembro Azul × Novembro Azul promove conscientização sobre cuidados com a saúde masculina. Durante o mês de novembro, diversos prédios e monumentos históricos se iluminam de azul com o objetivo de chamar a atenção para o movimento global de conscientização em prol da saúde do homem. O PROBLEMA Muitas pessoas no Brasil ficam à margem da informação por dificuldades de visão ou leitura. Entenda o tamanho do público que sua entidade atinge: 13% DOS BRASILEIROS SÃO IDOSOS Pessoas acima de 60 anos tendem a ter dificuldade de consumir informação escrita na internet. 19% TÊM ALGUMA DEFICIÊNCIA VISUAL Tais como cegueira, visão subnormal ou dificuldade permanente de enxergar, ainda que usando óculos ou lentes. 25% SÃO SEMI-ANALFABETOS 1 a cada 4 brasileiros são analfabetos ou analfabetos funcionais (aqueles que têm dificuldades para interpretar um texto). 30% APRESENTA VISTA CANSADA A presbiopia causa desinteresse pela leitura, principalmente em telas de celulares e computadores. "
+}

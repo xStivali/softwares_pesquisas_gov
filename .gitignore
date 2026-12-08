@@ -1,0 +1,15 @@
+# Arquivos que ficam só no computador local (não vão para o repositório público).
+# Pacotes duplicados: o conteúdo já está nas pastas do projeto.
+Atlas_Docker_Compose.zip
+pesquisa_editais_software/editais_baixados.zip
+pesquisa_editais_software/src/Editais_Software_Regiao_2021-2026_Documentos.zip
+# Páginas brutas baixadas durante a pesquisa; algumas contêm chaves de API de terceiros
+# embutidas nos sites das prefeituras, que o GitHub bloqueia em repositórios públicos.
+pesquisa_editais_software/src/*_probe.txt
+pesquisa_editais_software/src/caconde_js_excertos.txt
+pesquisa_editais_software/fontes/36c86a08457031f5347e1962.txt
+pesquisa_editais_software/fontes/45dc4041b8197bd933e6d68f.txt
+pesquisa_editais_software/fontes/8236207d7e4253d030e65340.txt
+pesquisa_editais_software/fontes/9981b4724449e42fa9b6ad0f.txt
+pesquisa_editais_software/fontes/b10b439a7380cd7eb9dd270e.txt
+pesquisa_editais_software/fontes/c6a648587089f1d71d6cc1e9.txt

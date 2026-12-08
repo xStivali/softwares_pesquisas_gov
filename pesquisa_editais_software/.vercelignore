@@ -1,0 +1,27 @@
+# Só o necessário para a Vercel (limite de envio do plano gratuito).
+.env
+.env.*
+!.env.example
+.preview
+.test-data
+data
+public
+node_modules
+test
+fontes
+__pycache__
+**/__pycache__
+*.pyc
+*.zip
+Dockerfile
+compose.yaml
+.dockerignore
+validar_pagina.mjs
+atualizar_dados.mjs
+assets/dados.js
+src/*
+!src/listagem_consolidada.json
+!src/municipios-br.json
+!src/seed-documents.json
+!src/Listagem_Editais_Software_Regiao_2021-2026.xlsx
+!src/Relatorio_Editais_Software_Regiao_2021-2026.md

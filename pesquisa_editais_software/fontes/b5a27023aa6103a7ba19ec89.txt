@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-ds-tema class="ds-scrollbar">
+
+<head>
+    <meta charset="UTF-8">
+        
+        
+    <meta name="theme-color" content="#053961">
+
+    <title>Licitação - Prestação de serviços de gerenciamento do abastecimento de combustíveis em veículos por postos cr... - Prefeitura  de Vargem Grande do Sul</title>
+                            <meta name="description" content="Licitação da Prefeitura  de Vargem Grande do Sul - Prestação de serviços de gerenciamento do abastecimento de combustíveis em veículos por postos cr..." />
+                            <meta name="keywords" content="Prestação de serviços de gerenciamento do abastecimento de combustíveis em veículos por postos cr..., licitacao, prefeitura, municipal, vargem grande do sul, cidade" />
+                <meta property="og:url" content="http://www.vgsul.sp.gov.br/licitacao/detalhe/871/prestacao-de-servicos-de-gerenciamento-do-abastecimento-de-combustiveis-em-veiculos-por-postos-credenciados-por-meio-da-implantacao-e-operacao-de-um-sistema-informatizado-e-integrado-com-utilizacao-de-cartao-de-pagamento-magnetico-ou-microprocessado-e-disponibilizacao-de-rede-credenciada-de-pos/" />
+                <meta property="og:image" content="https://www.vgsul.sp.gov.br/admin/globalarq/logo/04c646d1b3d305a3c12a66825ce2b28b.png" />
+                <meta property="og:title" content="Prefeitura de Vargem Grande do Sul" />
+                <meta property="og:description" content="Prefeitura de Vargem Grande do Sul" />
+                <meta property="og:site_name" content="Prefeitura de Vargem Grande do Sul" />
+                <meta property="og:type" content="website" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/site/js/plugins/grid-tab/gridtab.css?v=1795796674"><link rel="stylesheet" type="text/css" href="/site/js/plugins/timeline/css/timeline.min.css?v=1787242677">    <!-- Le styles -->
+    <link href="/admin/icones/familia/style.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/bootstrap-4.3.1/css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/normalize.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/cssCustom.css?v=" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/css_v2.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/tradutor/tradutor.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/font/icomoon_v2/style.css?v=1795796675" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/mini-plugins.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/animate.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/ekko-lightbox.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/calendario/dncalendar-skin.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/font/fontawesome/font-awesome.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/js/plugins/menu/sm-core-css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/js/plugins/menu/sm-clean.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.carousel.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.theme.default.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/speech.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/acessibilidade/jbility.css?v=1795796674" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/boletim-informativo/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/admin/globalarq/logo/favicon.webp" rel="shortcut icon" type="image/vnd.microsoft.icon">
+<link href="/site/css/componentes.css?v=1795796672" media="screen" rel="stylesheet" type="text/css">    
+          <script>
+          var _paq = window._paq = window._paq || [];
+          /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+              var u="https://analytics.kingpage.com.br/";
+              _paq.push(['setTrackerUrl', u+'matomo.php']);
+              _paq.push(['setSiteId', '198']);
+              var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+              g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+          })();
+      </script>
+            <link rel="stylesheet" type="text/css" href="/site/css/tema-efeito.css?v=1795796671"></head>
+
+<style>
+     :root {
+        --tamanho-fonte-cidade: 20px;
+                    --cor-primaria: #053961;
+            --cor-secundaria: #064676;
+            --cor-icon: #053961;
+                /*Design System: componentes ds- seguem a cor da prefeitura*/
+        --ds-tema-cor: #053961; --ds-tema-cor-texto: #ffffff; --ds-tema-cor-clara: #064676; --ds-tema-cor-faixa: color-mix(in srgb, #053961 50%, #064676);    }
+        /*Layout 2: a regra do Design System que alinha a coluna .center col-xl-10 das internas ao topo do layout 1
+      (componentes.css) desalinhava o conteúdo do topo e do rodapé do layout 2 (.container-xl, até 1280 px).
+      Aqui a coluna volta à largura de antes do redesign; o padding continua o de cada view.*/
+    html:root .container-conteudo:not(.ds-home .container-conteudo) > .center[class*="col-xl-10"] {
+        box-sizing: border-box;
+        width: min(1280px, 100%);
+    }
+        
+    .img-logo {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/04c646d1b3d305a3c12a66825ce2b28b.png);
+        background-size: 100% 100%;
+    }
+
+    .img-logo-rodape {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/42d72d3ff70890d79c8394de37f86103.png);
+        background-size: 100% 100%;
+        margin-bottom: 10px;
+    }
+
+    .btn-menu-mobile {
+        background: url('../../../../admin/globalarq/logo/04c646d1b3d305a3c12a66825ce2b28b.png') no-repeat;
+        background-size: 50px auto;
+    }
+
+    .caixa-dialogo {
+        background: linear-gradient(rgba(255, 255, 255, .9), rgba(255, 255, 255, .9)), url('../../admin/globalarq/logo/04c646d1b3d305a3c12a66825ce2b28b.png') space;
+    }
+</style>
+
+<body>    
+    <!--barra lateral de acessibilidade-->
+    
+            <div class="container-btn-lateral_v2 enquete-left_v2">
+            <div id="generate" class="qr-code_v2 btn-lateral_v2 btn-qr-code_v2" title="QR Code">
+                <i class="fa fa-qrcode qr-code_v2-icon"></i>
+            </div><button type="button" class="btn-lateral_v2 btn-tema_v2" aria-label="Novembro&#x20;Azul: soltar a animação" aria-controls="tema-efeito-balao" aria-expanded="false" data-tema-efeito-botao><span class="btn-tema_v2-superficie"><svg class="btn-tema_v2-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 22.5 13.7 10.2C15.6 6.9 15 1.8 12 1.8S8.4 6.9 10.3 10.2L17.5 22.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/></svg></span></button> <div class="btn-lateral_v2 botao_push_acessibilidade_v2 fixa-lado-topo_v2">
+                <i class="icon_v2 icon_v2-acessibilidade-atalho">
+                <pre class="conteudo-hidden_v2">.</pre>
+                </i>
+            </div> </div>
+            <!-- INICIO VLIBRAS -->
+            <div vw class="enabled" id="vlibras_open" data-vlibras-position="R">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                    <div class="vw-plugin-top-wrapper"></div>
+                </div>
+            </div>
+            <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+            <script>
+                new window.VLibras.Widget({
+                    rootPath: "https://vlibras.gov.br/app",
+                    position: (document.querySelector("div[vw]") && document.querySelector("div[vw]").getAttribute("data-vlibras-position")) || "R"
+                });
+            </script>
+            <!-- FIM VLIBRAS -->
+            <section class="layout_v2 on_v2 on-topo_v2">
+                <div class="acessibilidade_v2 acessibilidade_topo_v2">
+                    <div class="titulo-acessibilidade_v2 flex_v2">
+                        <button type="button" id="acessibilidade_fechar_v2" class="fecha-acessibilidade_v2">
+                        <i class="icon_v2 icon_v2-acessibilidade-fechar" aria-hidden="true">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </button>
+                        <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                        <p>Acessibilidade</p>
+                        </div>
+                    </div>
+                    <div id="increaseFont_v2" class="acessibilidade_div_v2 flex_v2 alinha-acess-left_v2" title="Aumentar Fonte">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Aumentar Fonte</span>
+                        <div class="img-acessibilidade_v2 aumenta-texto_v2">
+                        <i class="icon_v2 icon_v2-acessibilidade-aumentar-fonte">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="decreaseFont_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Diminuir Fonte</span>
+                        <div class="img-acessibilidade_v2 diminui-texto_v2" title="Diminuir Fonte">
+                        <i class="icon_v2 icon_v2-acessibilidade-diminuir-fonte">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="resetaFont_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Fonte Normal</span>
+                        <div class="img-acessibilidade_v2 reseta-texto_v2" title="Fonte Normal">
+                        <i class="icon_v2 icon_v2-acessibilidade-texto-normal">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="contrast_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Alto Contraste</span>
+                        <div class="img-acessibilidade_v2 contraste_v2" title="Alto Contraste">
+                        <i class="icon_v2 icon_v2-acessibilidade-contraste">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+
+                    <div class="mostra-balao_v2 mostra-atalho_v2" rel="" title="Teclas de Atalho">
+                        <div class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Atalhos</span>
+                        <div class="img-acessibilidade_v2 libras_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-atalho">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                        <div class="caixa-balao_v2 caixa-atalho_v2">
+                        <div class="balao_v2">
+                            <p><a id="altZ_v2" title="Abrir Caixa de Pesquisa">Alt + Z - Abrir Caixa de Pesquisa</a></p>
+                            <p><a id="altC_v2" title="Foco no Menu">Alt + C - Foco no Menu</a></p>
+                            <p><a id="altR_v2" title="Ir para o Rodapé do Site">Alt + R - Ir para o Rodapé do Site</a></p>
+                            <p><a id="altB_v2" title="Ativar Alto Contraste">Alt + B - Ativar Alto Contraste</a></p>
+                            <p><a id="altW_v2" title="Aumentar Letra">Alt + W - Aumentar Letra</a></p>
+                            <p><a id="altS_v2" title="Diminuir Letra">Alt + S - Diminuir Letra</a></p>
+                            <p><a id="altQ_v2" title="Letra Normal">Alt + Q - Letra Normal</a></p>
+                            <p><a id="altN_v2" title="Ir para o Conteúdo do Site">Alt + N - Ir para o Conteúdo do Site</a></p>
+                            <p class="mostra-libra_v2"><a id="altL_v2" title="Abrir Libras">Alt + L - Abrir Libras</a></p>
+                        </div>
+                        </div>
+                    </div>
+                    <a class="" rel="" href="/mapa-site/" title="Mapa do Site">
+                        <div class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Mapa do Site</span>
+                        <div class="img-acessibilidade_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-mapa-do-site">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                    </a><a target="_blank" href="" rel="nofollow" title="Acesso à informação">
+                        <div class="acessibilidade_div_v2 flex_v2 alinha-acess-right_v2" >
+                        <span class="texto-acessibilidade_v2" unselectable="on">Acesso à informação</span>
+                        <div class="img-acessibilidade_v2 acesso-informacao_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-acesso-a-informacao">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            
+        
+    <div class="container-all">
+        
+                <link rel="stylesheet" href="/site2/css/hover-min.css">
+                <link rel="stylesheet" href="/site2/js/plugins/acessibilidade/jbility.css">
+                <link rel="stylesheet" href="/site2/js/plugins/calendario-evento/datepickk.css">
+                <link rel="stylesheet" href="/site2/css/font/icomoon_v2/style.css?v=1795796675">
+                <link rel="stylesheet" href="/site2/js/plugins/owlcarousel/owl.theme.default.min.css">
+                <link rel="stylesheet" href="/site2/js/plugins/owlcarousel/owl.carousel.min.css">
+                <link rel="stylesheet" href="/site2/css/font/open-sans/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/poppins/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/kulim-park/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/gotham-rounded/stylesheet.css">                
+                <link rel="stylesheet" href="/site2/css/font/catamaran-cufonfonts-webfont/style.css">
+                <link rel="stylesheet" href="/site2/css/normalize.css">
+                <link rel="stylesheet" href="/site2/css/css-mobile_v2.css">   
+                <link rel="stylesheet" href="/site2/css/cssCustom.css?v=">  
+            
+            <header>
+                <section class="layout_v2 barra-topo_v2">
+                <div class="container-xl col-md-12 col-lg-12 col-xl-12">
+                    <div class="row">
+                    <div class="topo-atendimento_v2 alinha-left_v2 col marquee-topo_v2">
+                        <div class="marquee-topo_text"><p>Segunda à Sexta, das 08h às 12h e das 13h30 às 17h30</p></div>
+                    </div>
+                    
+                        <style>
+                            @media only screen and (max-width:1240px){
+                                .linguagem_button_v2 {
+                                    width: 40px;
+                                    min-width: 40px
+                                }
+                                .linguagem_button_v2 span {
+                                    display:none;
+                                }
+                            }
+                            @media only screen and (max-width:991px){
+                                .container_linguagem_v2 {
+                                    display: inline-flex !important;
+                                    margin-left: 0px !important;
+                                }
+                                .linguagem_button_v2 span {
+                                    display: inline-flex;
+                                }
+                            }
+                        </style>
+                    
+                        <style>
+                            .container_linguagem_v2 {
+                                margin-left: 35px;
+                            }
+                        </style>
+                        <div class="topo-acessibilidade_v2 col">
+                        <div class="btn-busca_v2 busca-desktop_v2">
+                            <div class="desktop_v2 nav-busca_v2">
+                                <div class="search-box_v2 search-desktop_v2">
+                                    <form class="frmBuscaCompleta_v2" method="get" action="">
+                                    <fieldset>
+                                        <legend>Buscar conteúdo</legend>
+                                        <label for="buscaCompleta_v2">Buscar: </label>
+                                        <input class="col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2" type="text" id="buscaCompleta_v2" name="buscaCompleta_v2" placeholder="Buscar" title="Buscar">
+                                        <input class="enviar_busca_v2 btnBuscaCompleta" type="submit" id="btnBuscaCompleta_v2" name="btnBuscaCompleta_v2" value="&#xe912" title="Buscar" aria-label="Buscar">
+                                    </fieldset>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div id="google_translate_element"></div>
+                    <div class="topo-atendimento_v2 top-right_v2  col">
+                        <div class="container_linguagem_v2">
+                            <button class="linguagem_button_v2" aria-label="Selecionar idioma" title="Selecionar idioma">
+                                <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                <span translate="no">Português</span>
+                            </button>
+                            <div class="linguagem_content_v2 animate__fadeIn">
+                                <div class="linguagem_titulo_v2"><p>Idioma</p></div>
+                                <button class="linguagem_card_v2" id="pt">
+                                    <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                    <p translate="no" style="display: none">Português</p>
+                                    <span class="linguagem_selecionada_v2">Português</span>
+                                </button>
+                                <button class="linguagem_card_v2" id="en">
+                                    <img src="/site/imagens/linguagem/estados-unidos.png" alt="" />
+                                    <p>English</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="es">
+                                    <img src="/site/imagens/linguagem/espanha.png" alt="" />
+                                    <p>Español</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="fr">
+                                    <img src="/site/imagens/linguagem/franca.png" alt="" />
+                                    <p>Français</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="de">
+                                    <img src="/site/imagens/linguagem/alemanha.png" alt="" />
+                                    <p>Deutsch</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="it">
+                                    <img src="/site/imagens/linguagem/italia.png" alt="" />
+                                    <p>Italiano</p>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-end_v2 alinha-right_v2" style="display: flex;flex: 1 1 0%;">
+                                <a href="https://www.facebook.com/PrefeituradeVargemGdedoSul" rel="nofollow" target="_blank" title="Acessar Facebook" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-facebook">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.youtube.com/PrefeituraVargemGrandedoSul" rel="nofollow" target="_blank" title="Acessar YouTube" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-youtube">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.instagram.com/prefeituravgsul/" rel="nofollow" target="_blank" title="Acessar Instagram" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-instagram">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-linkedin">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-pinterest">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-snapchat">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-tiktok">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </section>
+
+                <nav>
+                <section class="layout_v2 container-menu_v2 container-xl">
+                    <div class="clima_v2 flex_v2"><div class="info-topo_v2 flex_v2">
+                        <div class="orgao_v2 flex_v2 alinha-left_v2">
+                        <a href="https://www.vgsul.sp.gov.br/">
+                            <img src="/admin/globalarq/logo/04c646d1b3d305a3c12a66825ce2b28b.png" alt="Prefeitura  de Vargem Grande do Sul" class="alinha-left_v2">
+                        </a>
+                        <div>
+                            <a href="https://www.vgsul.sp.gov.br/">
+                            <h1>
+                                Prefeitura  de
+                            </h1>
+                            <strong>Vargem Grande do Sul</strong>
+                            </a>
+                        </div>
+                        </div>
+                        </div>
+                            
+            <div class="layout_v2 container-link-topo_v2 col">
+                <div class="row link-rapido_v2">
+                <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://sistemas.vgsul.sp.gov.br/portal" rel="nofollow" target="_blank" title="Portal Cidadão" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Portal Cidadão</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://sistemas.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-tributos-municipais-gux084" rel="nofollow" target="_blank" title="Certidões e Tributos" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Certidões e Tributos</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://sistemas.sae.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-saneamento-t1ruh9" rel="nofollow" target="_blank" title="Fatura de Água" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Fatura de Água</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                </div>
+            </div>
+        
+                            <div class="infoma-clima_v2 flex_v2 alinha-right_v2">
+                    <div class="background-clima_v2">
+                        <div class="layout_v2 icon-clima_v2 alinha-left_v2">
+                            <div class="tempo_v2" style="background:url(/site/imagens/prev-tempo/clima.png) -2px 2px no-repeat;background-size: 440px;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="background-clima-2_v2">
+                        <div class="layout_v2 texto-clima_v2 alinha-left_v2 text-end_v2">
+                            <p>Clima hoje</p>
+                            <span class="min_v2 alinha-left_v2">20°</span>
+                            <span class="max_v2 alinha-right_v2">28°</span>
+                        </div>
+                    </div>
+                </div>
+        
+                    </div><div class="container-xl col text-xl-center">
+                        <div class="link_v2 menu-fixo-habilitado">
+                        <div class="menu col-12 alinha-centro_v2" style="padding: 0 !important">
+                            <nav id="main-nav_v2" class="greedy_v2"><div class="btn-menu-mobile_v2">
+                                <a href="https://www.vgsul.sp.gov.br/" rel="" title="Prefeitura  de Vargem Grande do Sul">
+                                    <img src="/admin/globalarq/logo/04c646d1b3d305a3c12a66825ce2b28b.png" alt="Prefeitura  de Vargem Grande do Sul" class="alinha-left_v2">
+                                </a>
+                                <a href="https://www.vgsul.sp.gov.br/" rel="" title="Prefeitura  de Vargem Grande do Sul" class="alinha-centro_v2 orgao-mobile_v2">
+                                    <p class="font-subtitulo-mobile_v2">Prefeitura </p><span class="font-titulo-mobile_v2">Vargem Grande do Sul</span>
+                                </a><div id="toggle_v2">
+                                <div class="one_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                <div class="two_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                <div class="three_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </div>
+                            <ul id="main-menu" class="sm sm-clean left links">
+                                <li class="grupo-menu box-shadow"><a href=/ target=_self rel="">A Cidade</a><ul><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/cidade target=_self rel="">História</a></li><li class="box-shadow sub-link"><a href=/cidade/hino target=_self rel="">Hino</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/6/pontos-turisticos target=_self rel="">Pontos Turísticos</a></li><li class="box-shadow sub-link"><a href=/cidade/simbolo target=_self rel="">Símbolos Municipais</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/35/mapa-da-cidade target=_self rel="">Mapa da Cidade</a></li><li class="box-shadow sub-link"><a href=https://script.google.com/macros/s/AKfycbz5PEtQR92ZecgkjK2vvBD_h_FrMR_XzBhIwLgb-jHP_3Icamour4NA9uDaAsf0wwM/exec target=_self rel="">Buscar CEP</a></li></ul></li><li class="grupo-menu box-shadow"><a href=/ target=_self rel="">Prefeitura</a><ul><li class="box-shadow sub-link"><a href=/prefeitura target=_self rel="">Galeria de Prefeitos</a></li><li class="box-shadow sub-link"><a href=/prefeitura/departamento target=_self rel="">Departamentos</a></li><li class="box-shadow sub-link"><a href=/prefeitura/organograma target=_self rel="">Organograma</a></li></ul></li><li class="box-shadow"><a href=https://www.vgsul.sp.gov.br/portal-da-transparencia target=_self rel="">Transparência</a></li><li class="grupo-menu box-shadow"><a href=/ target=_self rel="">Entre em Contato</a><ul><li class="box-shadow sub-link"><a href=https://sistemas.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-ouvidoria-ke8yzd target=_blank rel="nofollow">Solicitação/Reclamação (Ouvidoria/Sic)</a></li><li class="box-shadow sub-link"><a href=/prefeitura/telefones target=_self rel="">Telefones Principais</a></li></ul></li><li class="grupo-menu box-shadow"><a href='#' target=_self rel="">Cidadão</a><ul><li class="box-shadow sub-link"><a href=/bolsa-familia target=_self rel="">Bolsa Família</a></li><li class="box-shadow sub-link"><a href=/carta-servico/categoria target=_self rel="">Carta de Serviço</a></li><li class="box-shadow sub-link"><a href=https://script.google.com/macros/s/AKfycbzffG59kpp470Mi7Lnexcm8I3Prpv--DcaYBX1RlW4RVh49qFwks-RMI9JtO62NdYCXNQ/exec target=_self rel="">Cemitério</a></li><li class="box-shadow sub-link"><a href=https://sistemas.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-protocolos-go1n42 target=_blank rel="nofollow">Consulta de Protocolos</a></li><li class="box-shadow sub-link"><a href=https://radar.serpro.gov.br/main.html#/cidadao target=_blank rel="nofollow">Consulta Multas de Trânsito </a></li><li class="box-shadow sub-link"><a href=https://geovgsul.maps.arcgis.com/apps/webappviewer/index.html?id=db88fdb5a6e64c328ef158b5e0734dc3 target=_self rel="">Georreferenciamento</a></li><li class="box-shadow sub-link"><a href=/junta-militar target=_self rel="">Junta Militar</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/carta-servico/6/servicos-do-tributario/ target=_self rel="">Serviços do Tributário</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/18/servico-voluntario target=_self rel="">Serviço Voluntário</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/37/sei-cidades/ target=_blank rel="nofollow">Sei Cidades</a></li><li class="box-shadow sub-link"><a href=/prefeitura/perguntas-frequentes target=_self rel="">Perguntas Frequentes</a></li><li class="box-shadow sub-link"><a href=https://sistemas.vgsul.sp.gov.br/portalcidadao/ target=_self rel="">Portal do Cidadão</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/troca-de-lampada target=_self rel="">Troca de Lâmpadas</a></li></ul></li><li class="grupo-menu box-shadow"><a href='#' target=_self rel="">Empresa</a><ul><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/39/abertura-de-empresa target=_self rel="">Serviços para Empresas</a></li><li class="box-shadow sub-link"><a href=https://sistemas.vgsul.sp.gov.br/portal/feature/servicos/(inline:item/servicos-consulta-de-fornecedores-4d7qno) target=_blank rel="nofollow">Consulta de Pagamento Fornecedores</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/38/sebrae target=_self rel="">SEBRAE</a></li></ul></li><li class="box-shadow"><a href=https://sae.vgsul.sp.gov.br/ target=_self rel="">Água e Esgoto</a></li><li class="grupo-menu box-shadow"><a href=/ target=_self rel="">Servidor</a><ul><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/webmail/?_task=mail&_mbox=INBOX target=_blank rel="nofollow">Webmail</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/8/folha-de-pagamento target=_self rel="">Folha de Pagamento</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/9/formularios target=_self rel="">Formulários</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/10/leis-e-decretos target=_self rel="">Leis e Decretos Servidores Públicos</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/11/manuais-e-procedimentos target=_self rel="">Manuais e Procedimentos</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/12/processo-interno target=_self rel="">Processo Interno</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/13/sistemas target=_self rel="">Sistemas</a></li><li class="box-shadow sub-link"><a href=https://www.vgsul.sp.gov.br/pagina/33/ti target=_self rel="">TI</a></li></ul></li><li class="box-shadow"><a href=https://www.vgsul.sp.gov.br/pagina/38/sebrae/ target=_self rel=""></a></li>
+                            </ul>
+                            <button aria-label="Mais itens do menu" title="Mais itens do menu">
+                                <div id="toggle-btn_v2">
+                                    <i class="icon_v2 icon_v2-seta-leia-mais"><pre class="conteudo-hidden_v2">.</pre></i>
+                                </div>
+                            </button>
+                            <ul class="hidden-links hidden row"></ul>
+                            </nav>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="linguagem_busca_mobile">
+                    <div class="container_linguagem_v2" style="display: none;">
+                        <button class="linguagem_button_v2" aria-label="Selecionar idioma" title="Selecionar idioma">
+                            <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                        </button>
+                        <div class="linguagem_content_v2 animate__fadeIn">
+                            <div class="linguagem_titulo_v2"><p>Idioma</p></div>
+                            <button class="linguagem_card_v2" id="pt">
+                                <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                <span class="linguagem_selecionada_v2">Português</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="en">
+                                <img src="/site/imagens/linguagem/estados-unidos.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">English</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="es">
+                                <img src="/site/imagens/linguagem/espanha.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Español</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="fr">
+                                <img src="/site/imagens/linguagem/franca.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Français</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="de">
+                                <img src="/site/imagens/linguagem/alemanha.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Deutsch</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="it">
+                                <img src="/site/imagens/linguagem/italia.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Italiano</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="search-box_v2 busca-mobile_v2 hvr-sweep-to-left">
+                        <form class="frmBuscaCompleta_v2" method="get" action="#">
+                        <fieldset>
+                            <legend>Buscar conteúdo</legend>
+                            <label for="buscaCompletaMobile_v2">Buscar: </label>
+                            <input class="col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2" type="text" id="buscaCompletaMobile_v2" name="buscaCompletaMobile_v2" placeholder="Buscar" title="Buscar">
+                            <input class="enviar_busca_v2 btnBuscaCompleta_v2" type="submit" id="btnBuscaCompleta_v2Mobile" name="btnBuscaCompleta_v2" value="&#xe912" title="Buscar" aria-label="Buscar">
+                        </fieldset>
+                        </form>
+                    </div>
+                    </div>
+                    <div class="link-rapido-mobile">
+            <div class="layout_v2 container-link-topo_v2 col">
+                <div class="row link-rapido_v2">
+                <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://sistemas.vgsul.sp.gov.br/portal" rel="nofollow" target="_blank" title="Portal Cidadão" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Portal Cidadão</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://sistemas.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-tributos-municipais-gux084" rel="nofollow" target="_blank" title="Certidões e Tributos" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Certidões e Tributos</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://sistemas.sae.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-saneamento-t1ruh9" rel="nofollow" target="_blank" title="Fatura de Água" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Fatura de Água</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                </div>
+            </div>
+        </div>
+                </section>
+                </nav>
+            </header>
+        
+        <div class="container-conteudo background-cinza padding-padrao">
+    <div class="container-titulo">
+        <h2><span>Licitação</span></h2>
+    </div>
+
+    <div class="center col-md-12 col-lg-12 col-xl-10">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Início</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao">Licitação</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao/categoria/21/pregao-eletronico/">Pregão Eletrônico</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Página Atual</li>
+            </ol>
+        </nav>
+
+        
+        <div class="separa-conteudo"></div>
+        
+                                    <div class="container-filtro padding-15 col-md-12 col-lg-12 col-xl-12 alinha-justify">
+                    <h3>Deseja se cadastrar para ver os processos licitatórios?</h3><br />
+                    <strong>Vantagens</strong>
+                    <ul>
+                        <li>- Você fica sabendo rapidamente caso aconteça alguma modificação no edital.</li>
+                        <li>- Poderá receber notificações futuras sobre abertura de processo licitatório.</li>
+                        <li>- Ajuda o município a preparar o espaço onde ocorrerá a licitação com base no número de participantes cadastrados.</li>
+                    </ul>
+                    <p>Respeitamos sempre a sua liberdade de escolha, com ênfase na transparência pública.</p><br />
+                    <strong>O que deseja fazer então?</strong>
+                    <div class="ds-botoes-grupo">
+                        <a class="ds-action-button ds-action-button--link" href="/licitacao/continua-cadastro-usuario-licitacao/"><span class="ds-action-button__label">FAZER OU ENTRAR COM MEU CADASTRO</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></a>
+                        <a class="ds-action-button ds-action-button--link" href="/licitacao/continua-licitacao/"><span class="ds-action-button__label">CONTINUAR PARA LICITAÇÃO</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></a>
+                    </div>
+                </div>
+                                
+        
+    </div>
+</div>        
+        
+              <section class="layout_v2 evento_v2 line-section_v2"  style="padding-top: 25px">
+                <div class="container-xl"">
+                <div class="line-evento_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                <div class="row">
+                    <div class="container-calendario-evento_v2">
+                        <div class="barra-titulo_v2 flex_v2">
+                            <div class="separa-titulo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                            <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                                <h2>Calendário de eventos</h2>
+                            </div>
+                        </div>
+                        <div id="demoPicker"><pre class="conteudo-hidden_v2">.</pre></div>
+                    </div>
+        
+                    <div class="container-facebook-plugin_v2">
+                    <div class="barra-titulo_v2 flex_v2">
+                        <div class="separa-titulo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                            <h2>Acompanhe-nos</h2>
+                        </div>
+                    </div><div class="alinha-center_v2"><iframe src="https://www.facebook.com/plugins/page.php?href=https://www.facebook.com/PrefeituradeVargemGdedoSul/&tabs=timeline&width=340&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="320" height="382" style="border:none;overflow:hidden;width: 100% !important;max-width: 355px !important;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="Página do FaceBook da Prefeitura  de Vargem Grande do Sul"></iframe>
+                      </div>
+                    </div>
+                  </div>
+              </section>
+            
+            <div class="separa-conteudo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+            <div class="container-parallax_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+          <div class="newsletter-container" style="display: flex;">
+              <div class="newsletter-content">
+                  <div class="newsletter-info">
+                      <h2>Newsletter</h2>
+                      <p>Cadastre-se para receber nossas informações.</p>
+                  </div>
+                    <div class="newsletter-form" id="formNewsletter" data-url="/boletim/newsletter/" data-captcha-url="/boletim/captcha-newsletter/"><input type="hidden" name="csrf" value="42f59ee0d77f7ab0ea779e7198726065-e27a0f141898a0f00d4a40a364a6de14"><div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true"><input type="text" name="_hp_c7f2" id="_hp_c7f2" autocomplete="off" tabindex="-1" value=""></div><input type="email" name="email" id="email" placeholder="Digite&#x20;seu&#x20;e-mail" value=""><input type="hidden" name="captchaNewsletter[id]" id="captchaNewsletterIdHidden" value=""><input type="hidden" name="captchaNewsletter[input]" id="captchaNewsletterInputHidden" value="">
+                      <button title="Cadastro de Email" id="btn_cadastro_email" type="submit">Cadastrar</button>
+                  </div>
+                  <div id="mensagemRetorno"></div>
+                  </div>
+          </div>
+          <footer>
+            <section class="layout_v2 rodape_v2">
+              <div class="container-xl rodape-wrapper_v2">
+                <div class="row"> <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important"><div class="logo-rodape_v2">
+                        <a href="/" title="Prefeitura  de Vargem Grande do Sul">
+                          <img class="img-fluid" src="/admin/globalarq/logo/42d72d3ff70890d79c8394de37f86103.png" alt="Prefeitura  de Vargem Grande do Sul" width="200" style="max-width: 100%;">
+                        </a>
+                        <div class="texto-logo-rodape_v2">
+                          <a href="/" title="Prefeitura  de Vargem Grande do Sul">
+                            <p class="font-subtitulo-mobile_v2">Prefeitura  de </p>
+                            <strong class="font-titulo-mobile_v2">Vargem Grande do Sul</strong>
+                          </a>
+                        </div>
+              <div class="inf-paragrafo_v2 text-center"><div class="texto-legal_v2 font-conteudo-mobile_v2"><p>CNPJ: 46.248.837/0001-55</p><p>Vargem Grande do Sul</p></div></div></div></div>
+                    <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important">
+                      <div class="row lista-acesso_v2">
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Serviços e Informações</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="https://portaldatransparencia.gov.br/beneficios/novo-bolsa-familia?de=01/06/2024&ate=30/06/2024&ordenarPor=beneficiario&direcao=asc" rel="nofollow" target="_blank" title="Bolsa Família">
+                                                    <p class="hvr-forward" >Bolsa Família</p>
+                                                </a>
+                                            
+                                                <a href="https://sistemas.vgsul.sp.gov.br/portal/feature/servicos?folder=servicos-tributos-municipais-gux084" rel="nofollow" target="_blank" title="Certidões e Segunda Via de Tributos Municipais">
+                                                    <p class="hvr-forward" >Certidões e Segunda Via de Tributos Municipais</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/concurso" rel="" target="_self" title="Concursos e Processos Seletivos">
+                                                    <p class="hvr-forward" >Concursos e Processos Seletivos</p>
+                                                </a>
+                                            
+                                                <a href="https://radar.serpro.gov.br/main.html#/cidadao" rel="nofollow" target="_blank" title="Consulta de Multas de Trânsito">
+                                                    <p class="hvr-forward" >Consulta de Multas de Trânsito</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/pagina/27/consultas-publicas" rel="" target="_self" title="Consultas Públicas">
+                                                    <p class="hvr-forward" >Consultas Públicas</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/pagina/25/diario-oficial" rel="" target="_self" title="Diário Oficial">
+                                                    <p class="hvr-forward" >Diário Oficial</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/pagina/4/editais-de-convocacao" rel="" target="_self" title="Editais de Convocação">
+                                                    <p class="hvr-forward" >Editais de Convocação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/pagina/15/fiscalizacao-de-obras" rel="" target="_self" title="Fiscalização de Obras">
+                                                    <p class="hvr-forward" >Fiscalização de Obras</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/public/admin/globalarq/uploads/files/Manual%20Fornecedor.pdf" rel="" target="_self" title="Fornecedores">
+                                                    <p class="hvr-forward" >Fornecedores</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/pagina/5/portal-da-transparencia-fupreben" rel="" target="_self" title="FUPREBEN">
+                                                    <p class="hvr-forward" >FUPREBEN</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/legislacao" rel="" target="_self" title="Legislação">
+                                                    <p class="hvr-forward" >Legislação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/licitacao" rel="" target="_self" title="Licitação">
+                                                    <p class="hvr-forward" >Licitação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/pagina/35/mapa-da-cidade" rel="" target="_self" title="Mapa da Cidade">
+                                                    <p class="hvr-forward" >Mapa da Cidade</p>
+                                                </a>
+                                            
+                                                <a href="https://vargemgrandedosul.simplissweb.com.br/contrib/Account/Login" rel="nofollow" target="_blank" title="Nota Fiscal Eletrônica">
+                                                    <p class="hvr-forward" >Nota Fiscal Eletrônica</p>
+                                                </a>
+                                            
+                                                <a href="https://vgsul.sp.gov.br/prefeitura/perguntas-frequentes" rel="nofollow" target="_blank" title="Perguntas Frequentes">
+                                                    <p class="hvr-forward" >Perguntas Frequentes</p>
+                                                </a>
+                                            
+                                                <a href="https://sistemas.vgsul.sp.gov.br/portalcidadao/#075f539f0b7223f116d2c85c4ce1b1752fccb0db1fd92284312b33310fb199ef6050e9373e0f36365cbb7737a0e49e582e657146a648fd13734b1e4257ce26784038c1e951f7b9d45a9533bb5ae039796f7ff47d31979ce5" rel="nofollow" target="_blank" title="Portal da Transparência em Tempo Real">
+                                                    <p class="hvr-forward" >Portal da Transparência em Tempo Real</p>
+                                                </a>
+                                            
+                                                <a href="https://processos-radar.serpro.gov.br/cidadao/home" rel="nofollow" target="_blank" title="Protocolar Processos de Defesa e Recursos de Trânsito">
+                                                    <p class="hvr-forward" >Protocolar Processos de Defesa e Recursos de Trânsito</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/carta-servico/6/servicos-do-tributario/" rel="" target="_self" title="Serviços do Tributário">
+                                                    <p class="hvr-forward" >Serviços do Tributário</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/carta-servico/1/departamento-de-obras/" rel="" target="_self" title="Serviços e Informações Departamento de Obras">
+                                                    <p class="hvr-forward" >Serviços e Informações Departamento de Obras</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/prefeitura/detalhe-departamento/2/seguranca-e-transito/" rel="" target="_self" title="Solicitação de Credencial para Estacionamento em Vagas Especiais">
+                                                    <p class="hvr-forward" >Solicitação de Credencial para Estacionamento em Vagas Especiais</p>
+                                                </a>
+                                            
+                                                <a href="https://www.vgsul.sp.gov.br/troca-de-lampada" rel="" target="_self" title="Troca de Lâmpadas">
+                                                    <p class="hvr-forward" >Troca de Lâmpadas</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                      </div>
+                    </div>
+                  
+                  <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important">
+                    <div class="contato-rodape_v2">
+                      <div class="row alinha-rodape-inf_v2">
+                        <div class="col-lg-12 mostra-horario-fixo_v2" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2 marquee_v2 marquee-hidden">
+                            <div class="marquee_text"><p>Segunda à Sexta, das 08h às 12h e das 13h30 às 17h30</p></div>
+                            <i class="icon_v2 icon-color-contraste icon_v2-horario-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p>Praça Washington Luiz nº 643, Centro<br /><br /><span style="text-align: right; display: block;">CEP: 13880-035</span></p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-endereco-secretaria">
+                              <pre class="conteudo-hidden_v2"></pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p>(19) 3641-9000 </p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-telefone-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p><a href="mailto:grupo.comunicacao@vgsul.sp.gov.br">grupo.comunicacao@vgsul.sp.gov.br</a></p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-mail-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <a href="https://www.vgsul.sp.gov.br/webmail/?_task=mail&_mbox=INBOX" rel="nofollow" title="WebMail" target="_blank" class="container-link-rodape_v2 flex_v2"><p>Webmail</p></a>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <a href="/fale-conosco/" class="container-link-rodape_v2 flex_v2"><p>Ver Localização</p></a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rede-social-rodape_v2 text-end_v2">
+                          <p>Siga nas redes sociais:</p>
+                          <div class="text-end_v2"><a href="https://www.facebook.com/PrefeituradeVargemGdedoSul" rel="nofollow" target="_blank" title="Acessar Facebook" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-facebook">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.youtube.com/PrefeituraVargemGrandedoSul" rel="nofollow" target="_blank" title="Acessar YouTube" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-youtube">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.instagram.com/prefeituravgsul/" rel="nofollow" target="_blank" title="Acessar Instagram" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-instagram">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-linkedin">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-pinterest">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-snapchat">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-tiktok">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>      
+    </div><div class="conteudo-social_v2">
+                    <a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a><br>
+                    <a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a><br></div><br/><div class="inf-paragrafo_v2 text-center lgpd_bottom">
+          <a href="/lgpd/" rel="" target="_blank" title="Lei Geral de Proteção de Dados">Lei Geral de Proteção de Dados</a>
+          </div>
+      </div></div>
+                  </div>
+                </div>
+        
+                <div id="gototop_v2" class="gototop_v2 hvr-radial-out">
+                  <i class="icon_v2 icon_v2-seta-diario-oficial">
+                    <pre class="conteudo-hidden_v2">.</pre>
+                  </i>
+                </div>
+        
+                <div class="linha-rodape_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                <div class="atualizacao-sistema_v2 center col-md-12 col-lg-12 " style="padding: 0px !important">
+                  <div class="row">
+                    <div class="col-sm-12 col-md-12 col-lg-6">
+                      <p class="font-conteudo-mobile_v2 text-end_v2">
+                        <i class="icon_v2 icon_v2-atualizacao"><label class="conteudo-hidden_v2">.</label></i>
+                        Versão do sistema: 2.0.0 - 27/11/2026
+                      </p>
+                    </div>
+                    <div class="col-sm-12 col-md-12 col-lg-6">
+                      <p class="font-conteudo-mobile_v2 text-start_v2">
+                        <i class="icon_v2 icon_v2-atualizacao2"><label class="conteudo-hidden_v2">.</label></i>
+                        <a href="/atualizacoes-do-portal/page/1/?dataInicial=30%2F11%2F2026&amp;dataFinal=30%2F11%2F2026" title="Atualizações do Portal" style="color: inherit;">Portal atualizado em: 30/11/2026 11:19:14</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="linha-rodape_v2">
+                  <pre class="conteudo-hidden_v2">.</pre>
+                </div>
+                <div class="copyright_v2 col-md-12" style="padding: 0px !important">
+                  <div class="row padding-40_v2"><div class="col-sm-12  col-md-12 col-lg-2 text-start_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                    <div class="col-sm-12  col-md-12 col-lg-8 text-center cidade">
+                      <p class="font-conteudo-mobile_v2">Copyright 2026 - Prefeitura  de <cidade id="cidade">Vargem Grande do Sul</cidade> - Todos os direitos reservados.</p>
+                    </div>
+                    <div class="col-sm-12  col-md-12 col-lg-2 kingpage_v2 desenvolvidoKingPage">
+                      <a href="https://kingpage.com.br/" rel="nofollow" target="_blank" title="Kingpage: Fábrica de Software"><img src="https://www.vgsul.sp.gov.br/site/imagens/logo-kingpage.png" width="125" height="24" alt="Logo Kingpage: Fábrica de Software" /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </footer>
+          <div class="modal fade" id="modalCaptchaNewsletter" tabindex="-1" role="dialog" aria-labelledby="modalCaptchaNewsletterTitulo" aria-modal="true">
+            <div class="modal-dialog modal-sm" role="document" style="max-width:340px;width:calc(100% - 2rem);margin:1.75rem auto;">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h2 class="modal-title" id="modalCaptchaNewsletterTitulo" style="font-size:1.15rem;">Confirmação de Segurança</h2>
+                </div>
+                <div class="modal-body text-center">
+                  <p>Digite o código da imagem para confirmar seu cadastro.</p>
+                  <img id="imgCaptchaNewsletter" src="" alt="Captcha de segurança" class="img-fluid mb-2" style="max-width:100%;cursor:pointer;" title="Clique para atualizar">
+                  <div id="captchaModalErro" class="alert alert-danger mt-2" style="display:none;"></div>
+                  <input type="text" id="captchaModalInput" class="form-control mt-2" placeholder="Digite o código acima" autocomplete="off" maxlength="10">
+                  <small class="d-block mt-1"><a href="#" id="captchaNewsletterRefresh" style="color:var(--cor-primaria);"><i class="fa fa-refresh"></i> Gerar novo código</a></small>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                  <button type="button" class="btn" id="captchaModalConfirm" style="background-color:var(--cor-primaria);border-color:var(--cor-primaria);">Confirmar Cadastro</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <style>
+              .close{
+                  color: var(--cor-primaria) !important;
+              }
+              #modalCaptchaNewsletter .modal-title {
+                  font-size: 1.15rem !important;
+                  font-weight: 600 !important;
+                  font-family: inherit !important;
+                  letter-spacing: normal !important;
+                  text-transform: none !important;
+              }
+              #modalCaptchaNewsletter .modal-body p,
+              #modalCaptchaNewsletter .modal-body small,
+              #modalCaptchaNewsletter .modal-body a {
+                  font-size: 0.875rem !important;
+                  font-family: inherit !important;
+              }
+              #modalCaptchaNewsletter .modal-body input.form-control {
+                  font-size: 0.875rem !important;
+              }
+              #modalCaptchaNewsletter .btn {
+                  font-size: 0.875rem !important;
+                  font-family: inherit !important;
+              }
+          </style>
+          <div class="modal fade" id="modalGeral" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+						<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+							<div class="modal-content" id="modalGeralContent">
+								<div class="modal-header">
+									<h3 class="modal-title" id="exampleModalLabel"><pre class="conteudo-hidden_v2">.</pre></h3>
+									<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+								</div>
+								<div class="modal-body scroollbar_v2">
+									
+								</div>
+							</div>
+						</div>
+					</div>
+        
+            <script src="/site/js/jquery-v3.3.1.js"></script>
+            <script src="/site2/js/plugins/Marquee/marquee.js"></script>
+            <script src="/site2/js/siteCustom.js?v="></script>
+            <script src="/site2/js/site.js?v=1795796721"></script>
+            <script src="/site2/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+            <script src="/site2/js/enquete.js?v="></script>
+            <script src="/site2/js/plugins/calendario-evento/datepickk.js"></script>
+            <script src="/site2/js/scrollrevealjs.js"></script>
+
+            <script>
+              $(document).on("click", "#modalGeralContent .btn-close", function(){
+                $("#modalGeral").modal("hide");
+              })
+            </script>
+          
+        <div class="message-cookies" data-ds-contraste-auto>
+            <div class="container-termo col-lg-12 col-md-12 col-sm-12">
+                <div class="center col-lg-11 col-md-11 col-sm-11">
+                    <div class="row">
+                        <div class="col-lg-10 col-md-10 col-sm-10">
+                            <p>Prefeitura  de Vargem Grande do Sul - SP.<br />Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa <strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a></strong> 
+                                                        e <strong><a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a></strong>.</p>
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-sm-2">
+                            <a href="javascript:void(0);" class="accepted-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Aceitar</a>
+                            <a href="javascript:void(0);" class="personalized-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Personalizar</a>
+                            <a href="javascript:void(0);" class="rejected-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Rejeitar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-alerta modal-cookies" id="modalCookiesPersonalizar" tabindex="-1" aria-labelledby="modalCookiesPersonalizarLabel" aria-hidden="true" style="z-index: 9999999;">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content container-alerta center">
+                    <div class="modal-header">
+                        <h2>Personalizar Cookies</h2>
+                        <button type="button" class="close close-modal-cookies" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body scroollbar_v2">
+                        <p class="p-cookies"><strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Clique aqui para ver nossas políticas de cookies</a></strong></p>
+                        <p class="p-cookies">Selecione os tipos de cookies que você deseja permitir:</p>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-necessarios" checked disabled>
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies estritamente necessários (sempre ativos)</strong><br>Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site.</span>
+                        </div>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-desempenho">
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies de desempenho</strong><br>Estes cookies coletam informações sobre como os visitantes usam o site, como quais páginas são mais visitadas e se ocorrem erros. Eles nos ajudam a melhorar o desempenho do site e a entender como os usuários interagem com ele. As informações coletadas são agregadas e anônimas.</span>
+                        </div><br>
+                        <button id="salvar-cookies" class="btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="margin: auto">Salvar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SIMULADORES DE CLICK PARA ACESSIBILIDADE -->
+        <a id="gotobody" class="gotobody" href="#primeira-div" rel="" title="Ir para o Topo" style="display: none"></a>
+        <a id="gotomenu" class="gotomenu" href="#main-menu" rel="" title="Ir para o Topo" style="display: none"></a>
+    </div>
+
+        
+    <script type="text/javascript" src="/site/js/jquery-v3.3.1.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/acessibilidade/jbility.js"></script>
+<script type="text/javascript" src="/site/css/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/site/js/mini-plugins.js"></script>
+<script type="text/javascript" src="/site2/js/menu.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/Marquee/marquee.js"></script>
+<script type="text/javascript" src="/site/js/plugins/calendario/dncalendar.js"></script>
+<script type="text/javascript" src="/site/js/ekko-lightbox.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/menu/jquery.smartmenus.js"></script>
+<script type="text/javascript" src="/site/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+<script type="text/javascript" src="/site/js/icones-decorativos.js?v=1.0"></script>
+<script type="text/javascript" src="/site/js/site.js"></script>
+<script type="text/javascript" src="/site/js/siteCustom.js?v="></script>
+<script type="text/javascript" src="/site/js/plugins/tradutor/tradutor.js"></script>
+<script type="text/javascript" src="/site/js/prev-tempo.js"></script>
+<script type="text/javascript" src="/site/js/enquete.js?v="></script>
+<script type="text/javascript" src="/site/js/boletim.js"></script>    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script type="text/javascript" src="/site/js/plugins/timeline/js/timeline.js?v=1795796715"></script><script type="text/javascript" src="/site/js/licitacao.js?v=1795796711"></script><script type="text/javascript" src="/site/js/mascara.js?v=1795796708"></script><script type="text/javascript" src="/site/js/plugins/mask/mask.js?v=1795796716"></script><script type="text/javascript" src="/site/js/tab-servico.js?v=1795796712"></script><script type="text/javascript" src="/site/js/plugins/grid-tab/gridtab.min.js?v=1787242677"></script>
+    
+    
+    
+    <style>
+                            .modal-alerta .buttonDownloadClickImage {
+                                display: none !important;
+                                pointer-events: none !important;
+                            }
+                        </style>
+                <style>
+                    .modal-header{
+                        display: -ms-flexbox;
+                        display: flex;
+                        -ms-flex-align: start;
+                        align-items: flex-start;
+                        -ms-flex-pack: justify;
+                        justify-content: space-between;
+                        padding: 1rem 1rem;
+                        border-bottom: 1px solid #dee2e6;
+                        border-top-left-radius: .3rem;
+                        border-top-right-radius: .3rem;
+                        width: 100%;
+                    }
+                    .modal-body{
+                        font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+                        position: relative;
+                        -ms-flex: 1 1 auto;
+                        flex: 1 1 auto;
+                        padding: 1rem;
+                        width: 100%;
+                    }
+                    .modal-content{
+                        position: relative;
+                        display: -ms-flexbox;
+                        display: flex;
+                        -ms-flex-direction: column;
+                        flex-direction: column;
+                        width: 100%;
+                        pointer-events: auto;
+                        background-color: #fff;
+                        background-clip: padding-box;
+                        border: 1px solid rgba(0,0,0,.2);
+                        border-radius: .3rem;
+                        outline: 0;
+                    }
+                    .modal-dialog-scrollable .modal-body {
+                        overflow-y: auto;
+                    }
+                    .modal-alerta h2, .modal-alerta p{
+                        font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji" !important;
+                        font-size: 1rem !important;
+                        font-weight: 400 !important;
+                        line-height: 1.5 !important;
+                        color: #212529 !important;
+                        text-align: left !important;
+                        margin-top: 0;
+                        margin-bottom: 1rem;
+                    }
+                    .modal-alerta h2{
+                        font-size: 20px !important;
+                    }
+                    .container-termo{
+                        position: fixed !important;
+                    }
+                    .close{
+                        font-size: 1.5rem !important;
+                        font-weight: 700 !important;
+                        line-height: 1 !important;
+                        padding: 1rem 2rem !important;
+                        color: var(--cor-primaria) !important;
+                        text-shadow: 0 1px 0 #fff !important;
+                        opacity: .5 !important;
+                    }
+                    figure figcaption {
+                        font-size: 16px;
+                    }
+                    span.slider.round{
+                        box-sizing: border-box;
+                        border: none;
+                    }
+                    #salvar-cookies{
+                        display: block !important;
+                    }
+                </style>
+                
+            <script type="text/javascript" src="/site/js/plugins/jquery-qrcode/jquery-qrcode.min.js"></script>
+            <script type="text/javascript" src="/site/js/plugins/jquery-pdf/jspdf.min.js"></script>
+            <script>
+                $(document).ready(function() {
+                    $("#generate").click(function(){
+                        $("#modalQrCode").modal("show")
+                        $("#qrcode_v2").empty();
+                        $("#qrcode_v2").qrcode({
+                        size: 300,
+                        text: window.location.href
+                        })
+                    });
+                    $("#printQrCode").click(async function() {
+                        await new Promise(resolve => setTimeout(resolve, 500));
+                    
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        const { jsPDF } = window.jspdf;
+                        const pdf = new jsPDF();
+                    
+                        const qrCodeSize = 180; 
+                        const pageWidth = pdf.internal.pageSize.getWidth();
+                        const pageHeight = pdf.internal.pageSize.getHeight();
+                        const xPos = (pageWidth - qrCodeSize) / 2;
+                        const yPos = (pageHeight - qrCodeSize) / 2;
+                    
+                        pdf.addImage(qrCodeDataUrl, "PNG", xPos, yPos, qrCodeSize, qrCodeSize);
+                    
+                        var pdfBlob = pdf.output("blob");
+                        var pdfUrl = URL.createObjectURL(pdfBlob);
+                        window.open(pdfUrl, "_blank");
+                    });
+                    $("#downloadQrCode").click(function() {
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        var a = document.createElement("a");
+                        a.href = qrCodeDataUrl;
+                        a.download = "qrcode.png";
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                    });
+                })
+            </script>
+            <style>
+                .body_qrCode {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                }
+                .qrcode_button{
+                    width: 100%;
+                    display: flex;
+                    gap: 1rem;
+                    justify-content: center;
+                    margin-top: 15px;
+                }
+            </style>
+        
+                    <div class="modal animated bounceIn modal-qrCode" id="modalQrCode" tabindex="-1" role="dialog" aria-labelledby="modalQrCodeTitle" style="display: none">
+                        <div class="modal-dialog modal-dialog-centered" role="document">
+                            <div class="modal-content container-qrCode center">
+                                <div class="modal-header">
+                                    <h2>QR Code da página atual</h2>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                                    </button>
+                                </div>
+                                <div class="modal-body body_qrCode">
+                                    <div id="qrcode_v2"></div>
+                                    <div class="qrcode_button">
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="printQrCode">Imprimir</button>
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="downloadQrCode">Baixar QR Code</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>        
+            <div class="tema-efeito-balao" id="tema-efeito-balao" data-tema-efeito="campanha" data-tema-id="13" data-tema-cor="#00A6D0" hidden>
+                <button type="button" class="tema-efeito-balao__abrir" data-toggle="modal" data-target="#tema-efeito-modal" aria-haspopup="dialog">
+                    <span class="tema-efeito-balao__titulo">Novembro Azul</span>
+                    <span class="tema-efeito-balao__seta" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><path d="M4.5 2.5 8 6 4.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+            </div>
+            <div class="modal fade tema-efeito-modal" id="tema-efeito-modal" tabindex="-1" role="dialog" aria-labelledby="tema-efeito-modal-titulo" aria-hidden="true" style="display: none">
+                <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title" id="tema-efeito-modal-titulo">Novembro Azul</h2>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body"><p>Novembro Azul promove conscientização sobre cuidados com a saúde masculina. Durante o mês de novembro, diversos prédios e monumentos históricos se iluminam de azul com o objetivo de chamar a atenção para o movimento global de conscientização em prol da saúde do homem.</p></div>
+                    </div>
+                </div>
+            </div>
+            <script src="/site/js/tema-efeito.js?v=1795796708"></script>
+    <!--modal com informações detalhadas dos temas-->
+        
+     <!--modal com informações detalhadas do porque utilizar o player-->
+     <div class="modal animated bounceInDown" id="informa" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-tema" role="document" style="max-width: 991px">
+                <div class="modal-content container-detalhe-tema">
+                    <div class="modal-header">
+                        <h2 class="modal-title" id="exampleModalCenterTitle">O PROBLEMA</h2>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <span>Muitas pessoas no Brasil ficam à margem da informação por dificuldades de visão ou leitura. Entenda o tamanho do público que sua entidade atinge:</span>
+                        <div class="separa-conteudo"></div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>13%</strong></font><strong>&nbsp;&nbsp;DOS BRASILEIROS SÃO IDOSOS</strong></p>
+                                <p>Pessoas acima de 60 anos tendem a ter dificuldade de consumir informação escrita na internet.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>19%</strong></font><strong>&nbsp;&nbsp;TÊM ALGUMA DEFICIÊNCIA VISUAL</strong></p>
+                                <p>Tais como cegueira, visão subnormal ou dificuldade permanente de enxergar, ainda que usando óculos ou lentes.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>25%</strong></font><strong>&nbsp;&nbsp;SÃO SEMI-ANALFABETOS</strong></p>
+                                <p>1 a cada 4 brasileiros são analfabetos ou analfabetos funcionais (aqueles que têm dificuldades para interpretar um texto).</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>30%</strong></font><strong>&nbsp;&nbsp;APRESENTA VISTA CANSADA</strong></p>
+                                <p>A presbiopia causa desinteresse pela leitura, principalmente em telas de celulares e computadores.</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script type="text/javascript" defer src="/site/js/componentes.js?v=1795796708"></script> <!-- Componentes do Design System Kingpage -->
+</body>
+
+</html>
+

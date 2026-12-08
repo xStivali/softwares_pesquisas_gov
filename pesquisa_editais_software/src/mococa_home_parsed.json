@@ -1,0 +1,693 @@
+{
+  "url": "https://www.mococa.sp.gov.br/",
+  "forms": [
+    [
+      "form",
+      {
+        "class": "ds-topo__busca frmBuscaCompleta",
+        "method": "get",
+        "action": "#",
+        "role": "search"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "ds-topo__busca-campo busca buscaCompletaTexto",
+        "id": "ds-topo-busca",
+        "type": "text",
+        "placeholder": "Buscar",
+        "autocomplete": "off"
+      }
+    ],
+    [
+      "form",
+      {
+        "class": "frmBuscaCompleta_mobile",
+        "method": "get",
+        "action": "#"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "busca buscaCompletaTexto_mobile",
+        "type": "text",
+        "placeholder": "Pesquisar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca btnBuscaCompleta_mobile",
+        "type": "submit",
+        "value": "Buscar"
+      }
+    ],
+    [
+      "input",
+      {
+        "id": "buscaAcesso",
+        "type": "text",
+        "placeholder": "Buscar Serviço..."
+      }
+    ],
+    [
+      "select",
+      {
+        "id": "link-concurso",
+        "class": "custom-select"
+      }
+    ],
+    [
+      "option",
+      {
+        "selected": null,
+        "value": ""
+      }
+    ],
+    [
+      "select",
+      {
+        "id": "link-licitacao",
+        "class": "custom-select"
+      }
+    ],
+    [
+      "option",
+      {
+        "selected": null,
+        "value": ""
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/13/carta-convite/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/29/chamada-publica-pnaefnde-agricultura-familiar/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/27/chamamento-publico-organizacao-da-sociedade-civil-osc/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/26/chamamento-publico-organizacao-social/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/15/concorrencia-publica/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/30/credenciamentochamamento-inexigibilidade/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/17/dispensa-de-licitacao/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/28/dispensa-de-licitacao-141332021/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/18/edital-de-credenciamento/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/19/inexigibilidade/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/20/leilao/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/21/pregao-eletronico/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/22/pregao-presencial/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/24/termos-de-colaboracaofomento-/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/licitacao/categoria/23/tomada-de-precos/"
+      }
+    ],
+    [
+      "select",
+      {
+        "id": "link-conta",
+        "class": "custom-select"
+      }
+    ],
+    [
+      "option",
+      {
+        "selected": null,
+        "value": ""
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/58/anexo-de-metas-fiscais/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/59/anexo-de-riscos-fiscais/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/37/aplicacao-de-recursos-publicos-na-saude-/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/21/aplicacao-dos-recursos-proprios-em-ensino/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/38/atas-e-pareceres-de-audiencias-publicas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/33/atos-oficiais-o-tribunal-de-contas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/42/audiencias-publicas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/50/audiencias-publicas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/64/audiencias-publicas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/1/balancetes/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/25/balancos/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/51/carta-de-servicos/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/31/comparativo-de-receitas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/34/compras-diretas-e-convenios/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/65/conselho-de-usuarios/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/35/contratacao-de-pessoal/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/39/controle-interno/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/43/educacao/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/52/glossario-ppa/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/28/ldo-lei-das-diretrizes-orcamentarias/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/60/lei-ouvidoria/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/53/leis/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/55/livro-tombo/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/29/loa-lei-orcamentaria-anual/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/56/medicamentos-fornecidos-pelo-sus-/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/46/metas-fiscais/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/40/ouvidoria/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/26/parecer-do-tribunal-de-contas/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/15/pecas-de-planejamento/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/57/programa-finalistico-ppa-2025-a-2025/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/49/projetos-e-acoes-de-governo/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/66/refis/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/27/relatorio-de-gestao-fiscal/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/2/relatorio-resumido-da-execucao-orcamentaria/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/63/renuncia-de-receita/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/14/repasses-ao-terceiro-setor/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/48/rgf/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/45/riscos-fiscais/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/47/rreo/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/44/saude/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/41/siafic/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/36/total-de-receitas-recebidas-estado-e-uniao/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/conta-publica/categoria/30/transferencias/"
+      }
+    ],
+    [
+      "select",
+      {
+        "id": "link-legislacao",
+        "class": "custom-select"
+      }
+    ],
+    [
+      "option",
+      {
+        "selected": null,
+        "value": ""
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/legislacao/categoria/5/decretos-municipais/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/legislacao/categoria/6/leis-complementares/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/legislacao/categoria/12/leis-municipais/"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "/legislacao/categoria/9/portarias/"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "csrf",
+        "value": "2dcbe24c8d1bcc97adc7c6f1fe44a598-e948cecf584a2e9402a338b411719045"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "_hp_c7f2",
+        "id": "_hp_c7f2",
+        "autocomplete": "off",
+        "tabindex": "-1",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "email",
+        "name": "email",
+        "id": "email",
+        "placeholder": "Digite seu e-mail",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[id]",
+        "id": "captchaNewsletterIdHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[input]",
+        "id": "captchaNewsletterInputHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "id": "captchaModalInput",
+        "class": "form-control mt-2",
+        "placeholder": "Digite o código acima",
+        "autocomplete": "off",
+        "maxlength": "10"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-necessarios",
+        "checked": null,
+        "disabled": null
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-desempenho"
+      }
+    ]
+  ],
+  "links": [
+    [
+      "https://mococa-po.mitraonline.com.br/#/solicitar-servico-login",
+      "PLANTA ON-LINE"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/pagina/31/femuc-2026-regulamento",
+      "CONECTA CIDADÃO"
+    ],
+    [
+      "https://portal.cidadao.conam.com.br/mococa/2via_iptu_soap.php",
+      "2ª VIA IPTU 2026"
+    ],
+    [
+      "https://mococa-po.mitraonline.com.br/#/solicitar-servico-login",
+      "Planta On-line"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/",
+      "Licitação"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://pncp.gov.br/app/pca/44763928000101/2026/1",
+      "Portal Nacional de Compras Públicas"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/pagina/46/lista-de-demanda-da-educacao-infantil-2026",
+      "Lista de Demanda da Educação Infantil 2026"
+    ],
+    [
+      "https://mococa-po.mitraonline.com.br/#/solicitar-servico-login",
+      "PLANTA ON-LINE"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/pagina/31/femuc-2026-regulamento",
+      "CONECTA CIDADÃO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1349/pcontratacao-de-empresa-especializada-na-prestacao-de-servicos-de-desinsetizacao-insetos-rasteiros-e-escorpioes-desratizacao-e-higienizacao-de-reservatorios-de-aguap",
+      "Licitação Modalidade: Pregão Eletrônico - 25/2026 Data da Disputa/Horário 27/11/2026 09:00:00 Objeto: Contratação de empresa especializada na prestação de serviços de desinsetização (insetos rasteiro... Status: ATIVO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1350/pregistro-de-precos-para-aquisicao-futura-e-parcelada-de-materiais-odontologicos-hospitalares-para-atender-as-demandas-da-secretaria-municipal-de-saudep",
+      "Licitação Modalidade: Pregão Eletrônico - 22/2026 Data da Disputa/Horário 27/11/2026 09:00:00 Objeto: Registro de preços para aquisição futura e parcelada de Materiais Odontológicos-Hospitalares para... Status: ATIVO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1348/pcontratacao-de-empresa-especializada-para-fornecimento-e-instalacao-de-geomembrana-lisa-em-pead-polietileno-de-alta-densidade-espessura-de-200mm-incluindo-soldagem-mao-de-obra-equipamentos-ferramentas-e-insumos-necessarios-a-impermeabilizacao-e-conclusao-do-fechamento-da-terceira-val",
+      "Licitação Modalidade: Pregão Eletrônico - 27/2026 Data da Disputa/Horário 18/11/2026 09:00:00 Objeto: Contratação de Empresa Especializada para Fornecimento e Instalação de Geomembrana Lisa em PEAD (... Status: ATIVO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1347/pspan-stylebackground-colorrgb249249249colorrgb515151aquisicao-de-generos-alimenticios-da-agricultura-familiar-e-do-empreendedor-familiar-rural-para-o-atendimento-ao-programa-nacional-de-alimentacao-escolar-pnaespanp",
+      "Licitação Modalidade: Chamada Pública (PNAE/FNDE - Agricultura familiar)) - 1/2026 Data da Disputa/Horário 28/10/2026 08:00:00 Objeto: Aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural para o... Status: SUSPENSO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1346/psistema-de-registro-de-precos-cujo-objeto-consiste-na-contratacao-de-empresa-especializada-para-a-prestacao-de-servicos-de-coleta-e-analise-de-exames-laboratoriais-com-todos-os-equipamentos-necessarios-fornecido-pela-contratadap",
+      "Licitação Modalidade: Pregão Eletrônico - 24/2026 Data da Disputa/Horário 26/10/2026 08:00:00 Objeto: Sistema de Registro de Preços, cujo objeto consiste na contratação de empresa especializada para ... Status: ATIVO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1345/pcontratacao-de-empresa-especializada-para-prestacao-de-servicos-de-coleta-manual-e-mecanizada-e-transporte-dos-residuos-solidos-domiciliares-gerados-no-municipio-de-mococa-ate-a-destinacao-final-abrangendo-areas-urbanas-rurais-e-distritos-incluindo-o-fornecimento-de-mao-de-obra-veiculos-e",
+      "Licitação Modalidade: Pregão Eletrônico - 26/2026 Data da Disputa/Horário 26/10/2026 08:00:00 Objeto: Contratação de empresa especializada para prestação de serviços de coleta manual e mecanizada e t... Status: SUSPENSO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao/detalhe/1344/pcontratacao-de-empresa-especializada-para-execucao-dos-servicos-de-recapeamento-asfaltico-em-diversas-vias-publicas-do-municipio-de-mococastrongstrongspan-stylecolorblack-ispanncluindo-o-fornecimento-de-materiais-e-insumos-necessarios-mao-de-obra-equipamentos-e-transportep",
+      "Licitação Modalidade: Concorrência Pública - 4/2026 Data da Disputa/Horário 07/10/2026 08:00:00 Objeto: Contratação de empresa especializada para execução dos serviços de recapeamento asfáltico em dive... Status: ENCERRADO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/legislacao/detalhe/2018/pdecretop",
+      "Legislação Modalidade: Decretos Municipais Nº/Ano: 6825/2026 Ementa: Decreto Situação: ATIVO"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/35/galeria-de-fotos-vista-aerea-/",
+      "Galeria de Fotos - Vista Aérea 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/34/galeria-de-fotos-sum-1986/",
+      "Galeria de Fotos - SUM 1986 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/33/galeria-de-fotos-mococa-pelos-mocoquenses/",
+      "Galeria de Fotos - Mococa pelos Mocoquenses 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/32/galeria-de-fotos-inauguracao-piscina-olimpica/",
+      "Galeria de Fotos - Inauguração Piscina Olímpica 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/31/galeria-de-fotos-fotos-recentes/",
+      "Galeria de Fotos - Fotos recentes 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/30/galeria-de-fotos-fotos-historicas/",
+      "Galeria de Fotos - Fotos históricas 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/album-de-fotos/foto/35/galeria-de-fotos-vista-aerea-/",
+      "Galeria de Fotos - Vista Aérea 09 de Agosto de 2021"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/noticia/11383/9-festival-de-orquideas-de-mococa-vem-ai/",
+      "9º FESTIVAL DE ORQUÍDEAS DE MOCOCA VEM AÍ! 27 de Novembro de 2026"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/noticia/11382/vem-ai-o-trem-da-alegria-em-mococa/",
+      "VEM AÍ O TREM DA ALEGRIA EM MOCOCA! 27 de Novembro de 2026"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/noticia/11381/oportunidade-inscricoes-para-recenseador-do-ibge-foram-prorrogadas/",
+      "OPORTUNIDADE! INSCRIÇÕES PARA RECENSEADOR DO IBGE FORAM PRORROGADAS 26 de Novembro de 2026"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/noticia/11380/mococa-quer-ouvir-voce-participe-da-pesquisa-sobre-o-turismo-na-cidade/",
+      "MOCOCA QUER OUVIR VOCÊ! PARTICIPE DA PESQUISA SOBRE O TURISMO NA CI... 26 de Novembro de 2026"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/noticia/11379/projeto-guri-nas-escolas-musica-aprendizado-e-cultura/",
+      "PROJETO GURI NAS ESCOLAS: MÚSICA, APRENDIZADO E CULTURA! 26 de Novembro de 2026"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/noticia/11378/visita-institucional-e-planejamento-de-melhorias-no-tiro-de-guerra-02-022/",
+      "VISITA INSTITUCIONAL E PLANEJAMENTO DE MELHORIAS NO TIRO DE GUERRA ... 26 de Novembro de 2026"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.mococa.sp.gov.br/atualizacoes-do-portal/page/1/?dataInicial=27%2F11%2F2026&dataFinal=27%2F11%2F2026",
+      "Portal atualizado em: 27/11/2026 16:55:15"
+    ]
+  ],
+  "text": " Prefeitura Municipal de Mococa Aumentar Fonte Diminuir Fonte Fonte Normal Contraste Atalhos Alt + Z - Abrir Caixa de Pesquisa Alt + C - Foco no Menu Alt + R - Ir para o Rodapé do Site Alt + B - Ativar Alto Contraste Alt + W - Aumentar Letra Alt + S - Diminuir Letra Alt + Q - Letra Normal Alt + N - Ir para o Conteúdo do Site Alt + L - Abrir Libras Mapa do site Acesso à informação Atendimento Atendimento: De Segunda a Sexta das 9:00 às 17:00 Horas Endereço R. Quinze de Novembro, 360 - Centro Telefone (19) 3094-1600 E-mail gabinete@mococa.sp.gov.br Idioma Português English Español Français Deutsch Italiano Português Facebook Instagram PORTAL DA TRANSPARÊNCIA PLANTA ON-LINE CONECTA CIDADÃO Segu 30/11 Chuva Máx 30 °C Min 21 °C Índice UV 0.0 Terç 01/12 Chuva Máx 30 °C Min 21 °C Índice UV 0.0 Quar 02/12 Chuva Máx 34 °C Min 20 °C Índice UV 0.0 Quin 03/12 Chuva Máx 26 °C Min 22 °C Índice UV 0.0 Idioma Português English Español Français Deutsch Italiano Institucional Galeria de Prefeitos Secretarias Guia da Cidade Turismo Cadastro Cultura Cadastro Artistas Cadastro Espaços Hino de Mococa História do Município Telefones Úteis Serviços 2ª VIA IPTU 2026 Consulta e Abertura de Processos Guia da Cidade Ouvidoria Nota Fiscal Eletrônica Empresa Fácil Serviços ao Contribuinte Serviço de Informação ao Cidadão - SIC Planta On-line COMUNICADOS - SECRETARIA DE FINANÇAS Fiscais de Obras e Postura Carta de Serviço Contas Públicas Critérios de cálculos da Taxa de Obra e ISSQN Licitação Licitação Contratação Direta Transparência Pública Diário Oficial Eletrônico Política Nacional Aldir Blanc (PNAB) Lei Paulo Gustavo Conselho Municipal de Educação Emendas Parlamentares Secretaria de Saúde - Transparência Ações de enfrentamento COVID 19 Legislação Transporte Coletivo TAC e Recomendações do Ministério Público Resíduos, Coleta de Lixo, Arborização Portal da Transparência Reforma Emeb Washington G Carneiro PDTI PLANO DIRETOR TECNOLOGIA DA INFORMAÇÃO LGPD Portal Nacional de Compras Públicas Andamento de Obras Públicas Lista de Demanda da Educação Infantil 2026 Buscar no site PORTAL DA TRANSPARÊNCIA PLANTA ON-LINE CONECTA CIDADÃO COMUNICADO – ASSISTÊNCIA FARMACÊUTICA 26 de Outubro de 2026 Saúde COMUNICADO – ASSISTÊNCIA FARMACÊUTICA Confira a matéria completa no link anexado LER MAIS . CAMPANHA ACEIRO PROTEGE VIDAS! 22 de Julho de 2026 CAMPANHA ACEIRO PROTEGE VIDAS! A Prefeitura Municipal de Mococa, por meio da Secretaria Municipal de Meio Ambiente, Agricultura e Agronegócios, reforça a importância da prevenção às queimadas durante o período de estiagem.Fazer o aceiro é uma medida essencial para reduzir o r LER MAIS . ATENÇÃO, POPULAÇÃO! A OUVIDORIA DA PREFEITURA ESTÁ COM NOVO NÚMERO DE WHATSAPP 16 de Julho de 2026 ATENÇÃO, POPULAÇÃO! A OUVIDORIA DA PREFEITURA ESTÁ COM NOVO NÚMERO DE WHATSAPP A Prefeitura Municipal de Mococa informa que a Ouvidoria está atendendo em um novo número de WhatsApp:(19) 99893-4154Por meio da Ouvidoria, os cidadãos podem registrar solicitações, reclamações, denúncias, sugestões, elogios e acompanhar LER MAIS . COMUNICADO – ASSISTÊNCIA FARMACÊUTICA Confira a matéria completa no link anexado COMUNICADO – ASSISTÊNCIA FARMACÊUTICA VEJA MAIS CAMPANHA ACEIRO PROTEGE VIDAS! A Prefeitura Municipal de Mococa, por meio da Secretaria Municipal de Meio Ambiente, Agricultura e Agronegócios, reforça a importância da prevenção às queimadas durante o período de estiagem.Fazer o aceiro é uma medida essencial para reduzir o r CAMPANHA ACEIRO PROTEGE VIDAS! VEJA MAIS ATENÇÃO, POPULAÇÃO! A OUVIDORIA DA PREFEITURA ESTÁ COM NOVO NÚMERO DE WHATSAPP A Prefeitura Municipal de Mococa informa que a Ouvidoria está atendendo em um novo número de WhatsApp:(19) 99893-4154Por meio da Ouvidoria, os cidadãos podem registrar solicitações, reclamações, denúncias, sugestões, elogios e acompanhar ATENÇÃO, POPULAÇÃO! A OUVIDORIA DA PREFEITURA ESTÁ COM NOVO NÚMERO DE WHATSAPP VEJA MAIS Acesso Rápido Publicações Oficiais Licitação Modalidade: Pregão Eletrônico - 25/2026 Data da Disputa/Horário 27/11/2026 09:00:00 Objeto: Contratação de empresa especializada na prestação de serviços de desinsetização (insetos rasteiro... Status: ATIVO Licitação Modalidade: Pregão Eletrônico - 22/2026 Data da Disputa/Horário 27/11/2026 09:00:00 Objeto: Registro de preços para aquisição futura e parcelada de Materiais Odontológicos-Hospitalares para... Status: ATIVO Licitação Modalidade: Pregão Eletrônico - 27/2026 Data da Disputa/Horário 18/11/2026 09:00:00 Objeto: Contratação de Empresa Especializada para Fornecimento e Instalação de Geomembrana Lisa em PEAD (... Status: ATIVO Licitação Modalidade: Chamada Pública (PNAE/FNDE - Agricultura familiar)) - 1/2026 Data da Disputa/Horário 28/10/2026 08:00:00 Objeto: Aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural para o... Status: SUSPENSO Licitação Modalidade: Pregão Eletrônico - 24/2026 Data da Disputa/Horário 26/10/2026 08:00:00 Objeto: Sistema de Registro de Preços, cujo objeto consiste na contratação de empresa especializada para ... Status: ATIVO Licitação Modalidade: Pregão Eletrônico - 26/2026 Data da Disputa/Horário 26/10/2026 08:00:00 Objeto: Contratação de empresa especializada para prestação de serviços de coleta manual e mecanizada e t... Status: SUSPENSO Licitação Modalidade: Concorrência Pública - 4/2026 Data da Disputa/Horário 07/10/2026 08:00:00 Objeto: Contratação de empresa especializada para execução dos serviços de recapeamento asfáltico em dive... Status: ENCERRADO Legislação Modalidade: Decretos Municipais Nº/Ano: 6825/2026 Ementa: Decreto Situação: ATIVO Legislação Modalidade: Leis Municipais Nº/Ano: 4771/2020 Ementa: Lei n 4771-2019.pdf Situação: ATIVO Legislação Modalidade: Decretos Municipais Nº/Ano: 5399/2020 Ementa: Decreto 5.399 Situação: ATIVO Legislação Modalidade: Decretos Municipais Nº/Ano: 5400/2020 Ementa: Decreto 5.400 Situação: ATIVO Legislação Modalidade: Decretos Municipais Nº/Ano: 5405/2020 Ementa: Decreto 5.405 Situação: ATIVO Legislação Modalidade: Decretos Municipais Nº/Ano: 5406/2020 Ementa: Decreto 5.406 Situação: ATIVO Legislação Modalidade: Decretos Municipais Nº/Ano: 5409/2020 Ementa: Decreto 5.409 Situação: ATIVO Galeria Multimídia Audiência Pública para Avaliação das Metas Fiscais - 3º Quadrimestre de 2023 - Mococa Vídeo Fotos Audiência Pública para Avaliação das Metas Fiscais - 3º Quadrimestre de 2023 - Mococa 14 de Março de 2024 Audiência Pública da Saúde - 3º Quadrimestre de 2023 - Mococa 14 de Março de 2024 Audiência Pública Saúde - Mococa 2023 18 de Dezembro de 2023 PRESTAÇÃO DE CONTAS AÇÕES 2021-2023 08 de Novembro de 2023 Audiência Públicas das Metas Fiscais do 2 Quadrimestre de 2023 10 de Outubro de 2023 AUDIÊNCIA PÚBLICA PRECATÓRIOS EM MOCOCA 14 de Setembro de 2023 Galeria de Fotos - Vista Aérea 09 de Agosto de 2021 Galeria de Fotos - SUM 1986 09 de Agosto de 2021 Galeria de Fotos - Mococa pelos Mocoquenses 09 de Agosto de 2021 Galeria de Fotos - Inauguração Piscina Olímpica 09 de Agosto de 2021 Galeria de Fotos - Fotos recentes 09 de Agosto de 2021 Galeria de Fotos - Fotos históricas 09 de Agosto de 2021 Todos os vídeos · Todos os álbuns Galeria de Fotos - Vista Aérea 09 de Agosto de 2021 Busca Rápida Concursos Escolha a Categoria Buscar Licitações Escolha a Categoria Carta Convite Chamada Pública (PNAE/FNDE... Chamamento Público (Organiz... Chamamento Público (Organiz... Concorrência Pública CREDENCIAMENTO/CHAMAMENTO (... Dispensa de licitação Dispensa de licitação - 14.... Edital de Credenciamento Inexigibilidade Leilão Pregão Eletrônico Pregão Presencial Termos de Colaboração/Fomen... Tomada de Preços Buscar Contas Públicas Escolha a Categoria Anexo de metas Fiscais Anexo de riscos Fiscais Aplicação de Recursos Públi... Aplicação dos Recursos Próp... Atas e Pareceres de Audiênc... Atos oficiais o Tribunal de... Audiências Públicas Audiências Públicas Audiências Públicas Balancetes Balanços Carta de Serviços Comparativo de Receitas Compras Diretas e Convênios Conselho de usuários Contratação de pessoal Controle Interno Educação Glossário PPA LDO - Lei das Diretrizes Or... Lei Ouvidoria Leis Livro Tombo LOA - Lei Orçamentária Anual Medicamentos Fornecidos Pel... Metas Fiscais Ouvidoria Parecer do Tribunal de Contas Peças de Planejamento Programa Finalístico PPA 20... Projetos E Ações De Governo Refis Relatório de Gestão Fiscal Relatório Resumido da Execu... Renuncia de Receita Repasses ao Terceiro Setor RGF Riscos Fiscais RREO Saúde Siafic Total de Receitas Recebidas... Transferências Buscar Leis e Decretos Escolha a Categoria Decretos Municipais Leis Complementares Leis Municipais Portarias Buscar Diário Oficial Novembro 2026 DOM SEG TER QUA QUI SEX SÁB 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 1 2 3 4 5 Postagens Recentes VER MAIS 93 Edição Nº 1923 27 de Novembro de 2026 DOWNLOAD LER ONLINE 114 Edição Nº 1922 26 de Novembro de 2026 DOWNLOAD LER ONLINE 125 Edição Nº 1921 25 de Novembro de 2026 DOWNLOAD LER ONLINE 145 Edição Nº 1920 24 de Novembro de 2026 DOWNLOAD LER ONLINE 139 Edição Nº 1919 23 de Novembro de 2026 DOWNLOAD LER ONLINE 154 Edição Nº 1918 19 de Novembro de 2026 DOWNLOAD LER ONLINE Secretarias SECRETARIA DE TECNOLOGIA DA INFORMAÇÃO E COMUNI... Responsável: KENNED PÉRICLES RIBEIRO Endereço: Rua Xv de Novembro 360 Horário de Funcionamento: 12:00 ás 18:00 E-mail: tic@mococa.sp.gov.br Telefone: (19) 3094-1589 LER MAIS Fundo Social de Solidariedade Responsável: Ana Paula Barison Endereço: Praça Marechal Deodoro, 44, Centro Horário de Funcionamento: Segunda-feira à sexta-feira, das 11h às 17h E-mail: fundosocialmococasp@gmail.com Celular: Não declarado LER MAIS Conselho de Acomp. e Controle Social do FUNDEB Responsável: Aliãn Naara Paina Monteiro Endereço: Praça Madre Caprini nº 87 (Sala dos Consel... Horário de Funcionamento: Reuniões Agendadas E-mail: cacsfundeb23@mococa.sp.gov.br Telefone: (19) 3094-1528 LER MAIS Guarda Civil Municipal (GCM) Responsável: Eliseu Miranda Endereço: Capitão José Gomes, 390, Centro Horário de Funcionamento: 24 horas pelo telefone 153 E-mail: guarda.municipal@mococa.sp.gov.br Telefone: (19) 3094-1575 LER MAIS Procon (Setor da Unidade de Defesa e Proteção d... Responsável: Maria Alice Terra Endereço: Praça Madre Caprini, 87, Vila Mariana Horário de Funcionamento: De segunda à quinta-feira, das 9h às 15h E-mail: procon.mococa@mococa.sp.gov.br Telefone: (19) 3094-1502 LER MAIS Unidade de Controle Interno Responsável: Tiago Costa Lipi Endereço: Rua XV de Novembro, 360, Centro Horário de Funcionamento: Segunda-feira à sexta-feira, das 9h às 17h E-mail: uci@mococa.sp.gov.br Telefone: (19) 3094-1600 LER MAIS Secretaria de Administração Pública Secretário(a): Jeferson Puciarelli Geraldo Endereço: Rua XV de Novembro, 360, Centro Horário de Funcionamento: Segunda-feira à sexta-feira, das 07h30 às ... E-mail: administrativo@mococa.sp.gov.br Celular: (19) 30941-600 LER MAIS Secretaria de Agricultura e Agronegócios Secretário(a): Milena Xavier Mello Endereço: Rua Capitão José Gomes, 288, Centro Horário de Funcionamento: Segunda-feira a sexta-feira, das 7h às 16h E-mail: agricultura@mococa.sp.gov.br Telefone: (19) 3094-1569 LER MAIS Secretaria de Comunicação Secretário(a): Patrícia Fernanda Pereira Endereço: Rua Coronel Diogo Horário de Funcionamento: Segunda-feira à sexta-feira, das 9h às 17h E-mail: imprensa@mococa.sp.gov.br Telefone: (19) 3094-1505 LER MAIS Secretaria de Cultura e Turismo Secretário(a): Maria Aparecida Cilli Endereço: Rua Muniz Barreto, 54, Centro Horário de Funcionamento: Segunda-feira à sexta-feira, das 8h às 17h E-mail: cultura@mococa.sp.gov.br Telefone: (19) 3094-1484 LER MAIS Secretaria de Desenvolvimento Econômico da Indústria, Comérci... Secretário(a): Francisco José Taliberti Endereço: Rua XV de Novembro, 360, Centro Horário de Funcionamento: Segunda-feira à sexta-feira, das 09h às 17h E-mail: gestao.desenvolvimento@mococa.sp.gov.br Telefone: (19) 3094-2063 LER MAIS Secretaria de Desenvolvimento "
+}

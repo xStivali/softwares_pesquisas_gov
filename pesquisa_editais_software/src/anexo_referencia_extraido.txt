@@ -1,0 +1,231 @@
+PAGINA 1
+MEMORIAL TÉCNICO PARA COTAÇÃO DE PARCEIRO • SOFTWARE DE GESTÃO PÚBLICA (SAAS)
+Especificação Técnica de Requisitos — Edital nº 61/2026
+Pregão Eletrônico nº 46/2026 • Município de Miguelópolis/SP (Prefeitura, Câmara Municipal e IPSPMM)
+1. ESCOPO GERAL E ARQUITETURA DA SOLUÇÃO
+Modelo de Fornecimento: Licenciamento de uso de Sistema Informatizado Integrado de Gestão
+Pública em modelo Software as a Service (SaaS), 100% acessível via navegadores web modernos
+(Google Chrome, Mozilla Firefox, Microsoft Edge ou equivalentes), com interface responsiva e sem
+necessidade de servidor local.
+Prazo de Execução Contratual: 60 (sessenta) meses de prestação continuada, englobando
+licenciamento, hospedagem em nuvem, suporte técnico e manutenção corretiva, adaptativa e
+evolutiva.
+Entes Atendidos Simultaneamente (Multi-entidade / Consolidação): Atendimento integrado à
+Prefeitura Municipal de Miguelópolis/SP, à Câmara Municipal de Miguelópolis/SP e ao Instituto
+de Previdência dos Servidores Públicos do Município de Miguelópolis (IPSPMM).
+Unicidade de Banco de Dados: Base de dados única e integrada entre todos os 16 módulos e entre
+os três entes contratantes, com cadastros compartilhados, sem redigitação e sem geração de arquivos
+intermediários manuais.
+Conformidade Legal e Normativa: Atendimento integral ao Decreto Federal nº 10.540/2020
+(SIAFIC), Lei nº 13.709/2018 (LGPD), Lei nº 12.527/2011 (LAI), LC nº 101/2000 (LRF), LC nº
+131/2009, Lei nº 14.133/2021 (Nova Lei de Licitações), Lei nº 14.129/2021 (Governo Digital),
+PCASP/MCASP, NBCASP e leiautes vigentes do Tribunal de Contas do Estado de São Paulo (TCE-
+SP / sistema AUDESP).
+Relatórios e Exportação: Visualização em tela, impressão e exportação nos formatos PDF, DOC,
+XLS, XML e TXT, contando com gerador de relatórios customizáveis pelo próprio usuário.
+2. MÓDULOS FUNCIONAIS EXIGIDOS (16 ITENS)
+O parceiro técnico deverá compor o orçamento considerando a entrega integrada dos 16 itens abaixo
+discriminados, observando os respectivos órgãos usuários de cada módulo:
+Item Módulo / Sistema Órgãos Usuários Principais Funcionalidades e Integrações
+Obrigatórias
+01 Contabilidade Pública,
+AUDESP, Planejamento e
+Tesouraria (SIAFIC)
+Prefeitura, Câmara
+e IPSPMM
+Arquitetura SIAFIC; execução
+orçamentária/financeira; plano de contas
+PCASP/MCASP; gestão de convênios, consórcios,
+precatórios e emendas parlamentares; consolidação
+de unidades gestoras; RREO/RGF; balanços da Lei
+4.320/64; elaboração de PPA/LDO/LOA; conciliação
+bancária automática e borderô eletrônico; envio ao
+AUDESP (Fases IV e V), SIOPE, SIOPS, SINCO,
+MANAD e SPED (ECD/ECF).
+Especificação Técnica para Cotação • Edital nº 61/2026 — Prefeitura Municipal de Miguelópolis/SP Página 1 de 5
+
+PAGINA 2
+Item Módulo / Sistema Órgãos Usuários Principais Funcionalidades e Integrações
+Obrigatórias
+02 Estoque, Compras,
+Licitação e Pregão
+Eletrônico
+Prefeitura, Câmara
+e IPSPMM
+Gestão multi-almoxarifado (código de barras, curva
+ABC, custo médio); fluxo completo de compras e
+licitações (Lei 14.133/2021, PCA, importação XML
+NF-e, pesquisa de preços); portal próprio de Pregão
+Eletrônico (sala de disputa aberto/fechado,
+exportação nativa ao PNCP, tratamento ME/EPP da
+LC 123/2006) e transmissão ao AUDESP.
+03 Patrimônio e
+Administração de Frotas
+Prefeitura, Câmara
+e IPSPMM
+Controle físico/financeiro de bens; depreciação,
+amortização e reavaliação automáticas (NBCASP);
+etiquetas de código de barras; gestão completa de
+veículos/máquinas, motoristas, IPVA/licenciamento,
+multas, manutenção preventiva, pneus e controle de
+abastecimento.
+04 Transparência Ativa e
+Passiva
+Prefeitura, Câmara
+e IPSPMM
+Portal da Transparência em tempo real (LC
+131/2009 e LRF) integrado nativamente aos
+módulos de contabilidade, compras e RH
+(HTML/PDF); módulo de acesso à informação (e-
+SIC / Lei 12.527/2011) com estatísticas públicas.
+05 Gestão do Terceiro Setor Prefeitura Ciclo completo das parcerias com OSCs (Lei
+13.019/2014 - MROSC): cadastro e bloqueio de
+entidades irregulares, chamamento público, termos
+de colaboração/fomento, cronograma de repasses,
+prestação de contas, glosas e código de ajuste
+AUDESP.
+06 Recursos Humanos e
+Folha de Pagamento
+Prefeitura e
+Câmara
+Estrutura multiempresa (ativos, inativos e
+pensionistas); cálculo de folha, 13º, férias, rescisões,
+provisões, margem consignável e simulação de
+aposentadoria; eSocial, AUDESP Fase III, RAIS,
+DIRF, SEFIP, SIOPE, SIRC/Sisobi; módulos
+integrados de Ponto Eletrônico, Contracheque Web,
+PPP e Concurso Público.
+07 Gestão de Receitas e
+Módulo Web Tributário
+Prefeitura Cadastro único de contribuintes (imobiliário,
+mobiliário, rural e água/esgoto); conta corrente
+fiscal; IPTU (Planta Genérica de Valores), ITBI
+(acesso a cartórios), ISSQN, Simples Nacional
+(PGDAS-D/PGMEI/DEFIS), Dívida Ativa/CDA,
+REFIS/parcelamentos; guias FEBRABAN, PIX com
+conciliação automática e notificações por
+SMS/WhatsApp.
+Especificação Técnica para Cotação • Edital nº 61/2026 — Prefeitura Municipal de Miguelópolis/SP Página 2 de 5
+
+PAGINA 3
+Item Módulo / Sistema Órgãos Usuários Principais Funcionalidades e Integrações
+Obrigatórias
+08 Módulos Tributários
+Complementares
+Prefeitura ISS Eletrônico (NFS-e no padrão nacional com
+certificado A1/A3 e integração via webservice);
+Fiscalização e Posturas; Valor Adicionado Fiscal
+(VAF/DIPAM); integração com Junta Comercial
+(abertura/baixa de empresas); Recadastramento
+Imobiliário mobile (tablets); Saneamento
+(leitura/faturamento água e esgoto, SNIS); Controle
+de Cemitério; Portal de Autoatendimento ao Cidadão
+(web e totem touchscreen).
+09 Gestão da Saúde Pública Prefeitura Prontuário Eletrônico (SOAP), biometria, Cartão
+SUS, integração nativa/bidirecional com e-SUS
+AB/PEC e SCNES; regulação (SADT), painel de
+chamadas com nome social; Farmácia
+(rastreabilidade por lote/validade, Qualifar-SUS,
+BNDASAF, controlados); Hospital (internação/leitos);
+Laboratório e Radiologia (interfaceamento); Banco
+de Sangue, Zoonoses e Vigilância Sanitária
+(SIVISA); faturamento SUS/convênios (BPAMAG,
+SISAIH01, TISS, CIHA) e app Android online/offline
+para ACS.
+10 Assistência Social Prefeitura Gestão socioassistencial integrada ao CadÚnico
+Web; prontuário familiar, concessão e bloqueio de
+benefícios/programas, registro sigiloso de violações
+de direitos, visitas domiciliares e gestão de
+subvenções.
+11 Secretaria e Protocolo Prefeitura, Câmara
+e IPSPMM
+Tramitação física e digital de processos/protocolos
+entre setores, editor de atos oficiais (leis, decretos,
+ofícios), digitalização com indexação, controle de
+temporalidade documental e prazos.
+12 Controle Interno Prefeitura, Câmara
+e IPSPMM
+Auditorias e questionários parametrizáveis por
+unidade, cruzamento automático de dados
+(contabilidade, RH e receitas), acompanhamento de
+limites da LRF e relatórios aos Tribunais de Contas.
+13 Ensino Prefeitura Gestão escolar unificada (matrículas, turmas, notas,
+frequência, histórico escolar); merenda e transporte
+escolar; controle de acesso por reconhecimento
+facial integrado à chamada; portal web para
+professores/alunos e integração bidirecional com
+EDUCACENSO/INEP.
+Especificação Técnica para Cotação • Edital nº 61/2026 — Prefeitura Municipal de Miguelópolis/SP Página 3 de 5
+
+PAGINA 4
+Item Módulo / Sistema Órgãos Usuários Principais Funcionalidades e Integrações
+Obrigatórias
+14 Gestão Municipal
+(Painéis Gerenciais / BI)
+Prefeitura Dashboards executivos e indicadores consolidados
+em tempo real (com drill-down) cobrindo
+Contabilidade (limites constitucionais Saúde,
+Educação/FUNDEB, Pessoal, Duodécimo),
+Compras, Frotas, RH, Tributário, Saúde, Educação,
+Assistência Social e Ouvidoria.
+15 Gestão de Comunicação,
+Documentos e
+Processos (SCDP)
+Prefeitura, Câmara
+e IPSPMM
+Plataforma "papel zero" (Lei 14.129/2021)
+responsiva (web + app móvel): Memorando, Circular,
+Ouvidoria Digital (com modo anônimo), Protocolo
+Eletrônico, e-SIC e Ofício Eletrônico; busca com
+OCR; assinatura digital ICP-Brasil (CAdES/PAdES
+A1/A3 em lote e mobile, sem Java) e assinatura
+eletrônica nativa X.509.
+16 Implantação, Migração,
+Treinamento,
+Hospedagem e Suporte
+Todos os órgãos Levantamento de requisitos, parametrização,
+conversão/migração integral das bases históricas
+atuais, capacitação de usuários, hospedagem IaaS
+no Brasil, suporte técnico e manutenção continuada.
+3. REQUISITOS DE INFRAESTRUTURA, SEGURANÇA E NÍVEL DE SERVIÇO
+(SLA)
+Hospedagem em Nuvem (IaaS): Data center localizado obrigatoriamente em território nacional, com
+virtualização, alta disponibilidade, escalabilidade sob demanda, redundância elétrica e de
+climatização, segurança física e monitoramento NOC/SOC 24x7x365.
+Conectividade e Backup: Links redundantes, no mínimo 1 endereço IP público fixo, backup diário
+automatizado de aplicações e bancos de dados, testes periódicos de restauração e RTO (tempo
+máximo de restauração em produção) de até 6 horas.
+Segurança da Informação e LGPD: Criptografia de dados em trânsito e em repouso, firewall, sistema
+de prevenção de intrusão (IPS), controle de acesso granular (por órgão, unidade, perfil, tela e
+operação), trilha de auditoria (logs completos de inclusão, alteração e exclusão) e designação formal
+de Encarregado de Dados (DPO).
+Disponibilidade (SLA): Mínimo de 99,5% ao mês (excluídas janelas de manutenção programada
+previamente comunicadas), sob pena de glosa proporcional na fatura mensal e multa contratual.
+Suporte Técnico: Atendimento em português (Brasil) via chat, helpdesk (canal único com abertura
+individualizada por órgão/módulo/severidade e relatório mensal de TMR/TMS), telefone e e-mail em
+horário comercial, além de atualizações legais obrigatórias ilimitadas (TCE-SP, Receita Federal, STN,
+SUS, eSocial).
+Especificação Técnica para Cotação • Edital nº 61/2026 — Prefeitura Municipal de Miguelópolis/SP Página 4 de 5
+
+PAGINA 5
+4. CRONOGRAMA DE IMPLANTAÇÃO, ACEITAÇÃO (POC) E FATURAMENTO
+Prova de Conceito (POC) Eliminatória: O licitante vencedor da etapa de lances será convocado para
+demonstração prática presencial na sede da Prefeitura de Miguelópolis/SP (prevista para 09/12/2026,
+às 13h30), seguindo roteiro objetivo binário (atende / não atende) sobre fluxos críticos (integração
+contabilidade-compras sem redigitação, geração de layout AUDESP, cálculo e fechamento de folha
+com crédito bancário, lançamento/baixa de IPTU/ISS e tramitação de protocolo eletrônico com
+assinatura digital). Falhas não essenciais poderão ser saneadas em até 2 dias úteis.
+Plano de Implantação: Entrega em até 10 dias úteis após a assinatura do contrato, detalhando
+mapeamento de processos, cronograma de migração de dados por módulo/ente e calendário de
+treinamento.
+Prazo Máximo de Implantação e Go-Live: Máximo de 90 dias corridos para conclusão integral da
+migração, parametrização, treinamento e entrada em operação assistida (go-live), assegurando
+margem de 60 dias antes do encerramento do contrato vigente.
+ORIENTAÇÃO PARA COMPOSIÇÃO DO ORÇAMENTO DO PARCEIRO TÉCNICO
+Para fins de precificação, o parceiro deverá discriminar os custos em dois grupos: (a) Parcela Única (Item
+16 — Implantação, Migração e Treinamento), paga após a conclusão do go-live e validação técnica; e (b)
+Parcelas Mensais Recorrentes (Itens 1 a 15 — Licenciamento SaaS, Hospedagem IaaS, Suporte e
+Manutenção) para o horizonte de 60 meses, considerando que serão formalizados 3 contratos individuais
+(Prefeitura, Câmara e IPSPMM) com rateio igualitário por módulo entre os órgãos usuários indicados na
+Seção 2.
+Especificação Técnica para Cotação • Edital nº 61/2026 — Prefeitura Municipal de Miguelópolis/SP Página 5 de 5

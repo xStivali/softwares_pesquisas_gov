@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+data/
+.preview/
+.test-data/
+node_modules/
+**/__pycache__/
+*.pyc
+public/
+.vercel

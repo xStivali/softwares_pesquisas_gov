@@ -1,0 +1,5 @@
+(() => {
+  const form=document.getElementById('login-form'),error=document.getElementById('login-error'),button=document.getElementById('login-submit');
+  document.getElementById('toggle-password').addEventListener('click',event=>{const input=document.getElementById('password');input.type=input.type==='password' ? 'text' : 'password';event.currentTarget.textContent=input.type==='password' ? 'Mostrar' : 'Ocultar';event.currentTarget.setAttribute('aria-label',input.type==='password' ? 'Mostrar senha' : 'Ocultar senha');});
+  form.addEventListener('submit',async event=>{event.preventDefault();error.hidden=true;button.disabled=true;button.textContent='Entrando…';try{const response=await fetch('/api/auth/login',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:form.username.value,password:form.password.value})});const data=await response.json();if(!response.ok)throw new Error(data.error || 'Não foi possível entrar.');location.replace('/');}catch(problem){error.textContent=problem.message;error.hidden=false;button.disabled=false;button.innerHTML='Entrar no Atlas <span>↗</span>';}});
+})();

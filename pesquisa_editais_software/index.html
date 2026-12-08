@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Explore editais de software público em São João da Boa Vista e região. Um mapa de conexões entre cidades, sistemas e oportunidades.">
+  <title>Atlas — Editais de software público</title>
+  <link rel="stylesheet" href="assets/atlas.css">
+  <link rel="stylesheet" href="assets/system.css">
+  <link rel="stylesheet" href="assets/brazil-map.css">
+  <link rel="stylesheet" href="assets/workspace.css">
+  <link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script defer src="assets/api.js"></script>
+  <script defer src="assets/brazil-map.js"></script>
+  <script defer src="assets/atlas.js"></script>
+  <script defer src="assets/system.js"></script>
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6ZM9 3v15M15 6v15"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8l-5-5ZM14 3v5h5M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m11 7-5 9m7-9 5 9M7 18h10"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a href="#inicio" class="brand" aria-label="Atlas, início">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span class="brand-name">atlas<span>.</span></span>
+      <span class="brand-caption">software público<br>São João & região</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a class="nav-link active" href="#explorar">Explorar o mapa</a>
+      <button class="nav-link" id="nav-list" type="button">Ver editais</button>
+      <button class="nav-link" data-open-sources type="button">Sobre a pesquisa</button>
+      <button class="nav-link" id="nav-sources" type="button">Atualizações</button>
+    </nav>
+    <div class="header-actions"><button class="button button-primary" id="nav-upload" type="button"><svg class="icon"><use href="#i-plus"/></svg> Enviar edital</button><button class="text-button" id="logout" type="button">Sair</button></div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ACERVO DA EQUIPE · SP / MG</p>
+        <h1 id="hero-title">Editais de tecnologia</h1>
+        <p class="hero-description">Software e serviços de TI em São João da Boa Vista e região.</p>
+      </div>
+      <div class="hero-summary">
+        <div class="summary-heading"><span>UM TERRITÓRIO DE POSSIBILIDADES</span><svg class="icon"><use href="#i-up-right"/></svg></div>
+        <div class="metrics">
+          <div><strong id="metric-editals">38</strong><span>editais encontrados</span></div>
+          <div><strong id="metric-cities">09</strong><span>cidades conectadas</span></div>
+          <div><strong id="metric-types">20</strong><span>tipos de software</span></div>
+        </div>
+        <p class="summary-period" id="summary-period">Acervo compartilhado da equipe <span>↗</span></p>
+      </div>
+    </section>
+
+    <section class="featured" aria-label="Edital em destaque">
+      <div class="featured-icon"><svg class="icon"><use href="#i-file"/></svg></div>
+      <div class="featured-copy"><p class="eyebrow">DESTAQUE DA PESQUISA</p><h2>São João da Boa Vista <span>·</span> gestão legislativa e documental</h2></div>
+      <div class="featured-deadline"><span>Prazo informado no edital</span><strong>03 dez 2026 <span>· 08h</span></strong></div>
+      <button class="featured-button" id="featured-open" type="button">Explorar edital <svg class="icon"><use href="#i-arrow"/></svg></button>
+    </section>
+
+    <section class="workspace" id="explorar" aria-label="Explorador de editais">
+      <div class="workspace-topbar">
+        <div class="view-switch" role="group" aria-label="Modo de visualização">
+          <button class="view-button active" id="view-map" type="button" aria-pressed="true"><svg class="icon"><use href="#i-map"/></svg> Mapa do Brasil</button>
+          <button class="view-button" id="view-list" type="button" aria-pressed="false"><svg class="icon"><use href="#i-list"/></svg> Lista de editais</button>
+          <button class="view-button" id="view-uploads" type="button" aria-pressed="false"><svg class="icon"><use href="#i-plus"/></svg> Envios</button>
+        </div>
+        <div class="workspace-meta" id="workspace-meta"><span class="status-dot"></span> ACERVO COMPARTILHADO</div>
+        <button class="mobile-filter-button button button-outline" id="mobile-filters" type="button" aria-expanded="false"><svg class="icon"><use href="#i-filter"/></svg> Filtros</button>
+      </div>
+      <div class="workspace-body" id="workspace-body">
+        <aside class="filters" id="filters" aria-label="Filtros do mapa">
+          <div class="filter-heading"><h2>Explore o território</h2><button id="reset-filters" class="text-button" type="button">Limpar</button></div>
+          <label class="search-box" for="search"><svg class="icon"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Busque uma conexão…" autocomplete="off"><kbd>/</kbd></label>
+          <fieldset class="filter-group"><legend>REGIÃO</legend><div id="region-filters" class="region-options"></div></fieldset>
+          <div class="filter-group"><label for="city-filter" class="filter-label">CIDADE</label><div class="select-wrap"><select id="city-filter"><option value="">Todas as cidades</option></select><svg class="icon"><use href="#i-chevron"/></svg></div></div>
+          <div class="filter-group"><label for="category-filter" class="filter-label">TIPO DE SOFTWARE</label><div class="select-wrap"><select id="category-filter"><option value="">Todos os tipos</option></select><svg class="icon"><use href="#i-chevron"/></svg></div></div>
+          <div class="filter-group"><label for="status-filter" class="filter-label">SITUAÇÃO</label><div class="select-wrap"><select id="status-filter"><option value="">Todas as situações</option><option value="open">Aceitando propostas</option><option value="closed">Encerrados / resultado publicado</option><option value="suspended">Suspensos / cancelados</option><option value="future">Recebimento futuro</option><option value="unknown">A confirmar</option></select><svg class="icon"><use href="#i-chevron"/></svg></div></div>
+          <fieldset class="filter-group"><legend>ANO DA REFERÊNCIA</legend><div class="year-options" id="year-filters"></div></fieldset>
+          <div class="filter-group switches">
+            <label class="switch-row" for="only-editals"><span>Apenas editais<small>Exclui avisos e contratações diretas</small></span><input id="only-editals" type="checkbox" checked><span class="switch-track" aria-hidden="true"></span></label>
+            <label class="switch-row" for="only-pdfs"><span>Com documento salvo<small>PDF disponível no acervo local</small></span><input id="only-pdfs" type="checkbox"><span class="switch-track" aria-hidden="true"></span></label>
+          </div>
+          <div class="filter-footer"><svg class="icon"><use href="#i-info"/></svg><p>Um acervo para explorar.<br>A cobertura dos anos mais antigos é parcial.</p><button class="text-button" data-open-sources type="button">Conhecer as fontes <span>↗</span></button></div>
+        </aside>
+
+        <div class="explorer-stage">
+          <div class="stage-heading"><div><span class="eyebrow" id="stage-eyebrow">TODAS AS REGIÕES</span><h2 id="stage-title">O mapa das demandas</h2></div><span class="result-count" id="result-count" aria-live="polite">38 editais</span></div>
+          <div id="map-view" class="map-view geographic-map">
+            <div class="graph-toolbar"><div class="layout-switch" role="group" aria-label="Abrangência do mapa"><button class="active" id="layout-city" type="button" aria-pressed="true">Brasil</button><button id="layout-type" type="button" aria-pressed="false">Região do acervo</button></div><span class="graph-hint">Arraste para navegar · clique nas cidades</span></div>
+            <div class="graph-container" id="graph-container">
+              <svg id="graph" role="group" aria-label="Mapa interativo do Brasil, estados e cidades com editais"></svg>
+              <span class="map-scope" id="map-scope">BRASIL</span>
+              <div class="graph-tooltip" id="graph-tooltip" role="tooltip" hidden></div>
+              <div class="graph-empty" id="graph-empty" hidden><svg class="icon"><use href="#i-search"/></svg><h3>Nenhuma conexão por aqui</h3><p>Experimente outro termo ou ajuste os filtros.</p><button class="button button-outline" id="empty-reset" type="button">Limpar filtros</button></div>
+              <div class="graph-controls" role="group" aria-label="Controles do mapa"><button id="zoom-in" type="button" aria-label="Aproximar"><svg class="icon"><use href="#i-plus"/></svg></button><button id="zoom-out" type="button" aria-label="Afastar"><svg class="icon"><use href="#i-minus"/></svg></button><span></span><button id="zoom-fit" type="button" aria-label="Enquadrar mapa"><svg class="icon"><use href="#i-fit"/></svg></button></div>
+              <div class="graph-signature"><span class="map-scale" id="map-scale"></span></div>
+            </div>
+            <div class="graph-bottom"><div class="graph-legend"><span><i class="legend-state"></i>Estado com editais</span><span><i class="legend-city"></i>Cidade</span><span><i class="legend-cluster"></i>Cidades próximas</span></div><button class="text-button" id="show-labels" type="button" aria-pressed="true">Ocultar cidades</button></div>
+            <p class="map-directory-heading">CIDADES NESTE FILTRO · CLIQUE PARA VER OS EDITAIS</p><div class="map-city-directory" id="map-city-directory"></div>
+            <div class="map-credits"><span>Base: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · <a href="https://servicodados.ibge.gov.br/api/docs/malhas?versao=3" target="_blank" rel="noopener">IBGE</a> · <a href="https://github.com/kelvins/municipios-brasileiros" target="_blank" rel="noopener">Coordenadas municipais</a></span><span>Os marcadores indicam a localização da cidade.</span></div>
+          </div>
+          <div id="list-view" class="list-view" hidden><div class="list-intro"><div class="list-controls" role="group" aria-label="Filtros e ordenação dos editais"><label for="list-city-filter">Cidade<select id="list-city-filter"><option value="">Todas as cidades</option></select></label><label for="list-category-filter">Tipo de software<select id="list-category-filter"><option value="">Todos os tipos</option></select></label><label for="sort-records">Ordenar <select id="sort-records"><option value="recent">Mais recentes</option><option value="city">Cidade</option><option value="value">Maior valor estimado</option></select></label></div></div><div id="record-list"></div><div class="list-empty" id="list-empty" hidden><h3>Nenhum edital encontrado</h3><p>Ajuste os filtros para explorar outras conexões.</p></div></div>
+        </div>
+
+        <aside class="inspector" id="inspector" aria-label="Detalhes da seleção"><div id="inspector-content"></div></aside>
+      </div>
+      <section class="uploads-view" id="uploads-view" hidden aria-labelledby="uploads-title"><div class="uploads-heading"><div><span class="eyebrow">ACERVO COMPARTILHADO</span><h2 id="uploads-title">Um novo edital. Novas conexões.</h2><p>Envie o PDF. O Atlas identifica a cidade e os softwares, e encaminha para revisão quando necessário.</p></div><button class="button button-outline" id="refresh-uploads" type="button">Atualizar envios</button></div><div class="upload-dropzone" id="upload-dropzone" role="button" tabindex="0" aria-label="Selecionar ou arrastar editais em PDF"><svg class="icon"><use href="#i-file"/></svg><h3>Arraste seus editais para cá</h3><p>ou clique para selecionar PDFs de até 50 MB</p><span>Leitura local · reconhecimento automático · inclusão no mapa</span><input id="upload-files" type="file" accept="application/pdf,.pdf" multiple hidden></div><div class="upload-live" id="upload-live" aria-live="polite"></div><div class="upload-history-heading"><h3>Últimos envios da equipe</h3><p>Documentos compartilhados, em análise ou aguardando revisão.</p></div><div class="upload-history" id="upload-history"></div></section>
+      <div class="workspace-footer"><span id="footer-cities"><svg class="icon"><use href="#i-pin"/></svg> São João da Boa Vista e cidades do entorno</span><span id="footer-counts">Acervo compartilhado</span></div>
+    </section>
+
+    <section class="explore-note"><div><span class="eyebrow">DA CONEXÃO À POSSIBILIDADE</span><h2>Um sistema inteiro.<br>Ou o seu próximo módulo.</h2></div><p>Gestão pública, saúde, educação, documentos e muito mais. Use o acervo para entender os requisitos recorrentes e descobrir quais demandas combinam com a sua solução.</p><button class="button button-outline" id="explore-software" type="button">Explorar por software <svg class="icon"><use href="#i-arrow"/></svg></button></section>
+  </main>
+
+  <footer class="site-footer"><a href="#inicio" class="footer-brand">atlas<span>.</span></a><p>Uma leitura das demandas de software público da região.</p><button class="text-button" data-open-sources type="button">Fontes e metodologia <svg class="icon"><use href="#i-up-right"/></svg></button></footer>
+
+  <dialog id="sources-dialog" class="sources-dialog" aria-labelledby="sources-title"><div class="dialog-heading"><span class="eyebrow">SOBRE ESTE ACERVO</span><button id="close-sources" class="icon-button" type="button" aria-label="Fechar fontes"><svg class="icon"><use href="#i-close"/></svg></button></div><h2 id="sources-title">Dados reais.<br>Contexto transparente.</h2><p>Pesquisa inicial consultada em <strong>30 de novembro de 2026</strong>, com recorte de <strong>30/11/2021 a 30/11/2026</strong>.</p><div class="source-item"><span>01</span><div><h3>Fontes oficiais</h3><p>Registros e anexos do PNCP, arquivos das prefeituras e câmaras municipais. Cada registro mantém o link de origem e o documento disponível.</p></div></div><div class="source-item"><span>02</span><div><h3>Cobertura histórica parcial</h3><p>O levantamento não é exaustivo. Os arquivos de 2021–2022 têm cobertura desigual. As datas de referência podem ser de publicação no PNCP ou de cadastro municipal, posteriores ao edital original.</p></div></div><div class="source-item"><span>03</span><div><h3>Situação, prazos e atualização</h3><p>O Atlas consulta o PNCP e os processos municipais cadastrados na frequência configurada. Veja a última consulta e as falhas em Atualizações. Prazos identificados em PDFs e situações não confirmadas ficam sinalizados; confira avisos e retificações antes de enviar proposta.</p></div></div><div class="source-item"><span>04</span><div><h3>Regiões e tipos de software</h3><p>As cidades são agrupadas visualmente por UF. Novos municípios e módulos identificados nos envios entram no mapa. Os tipos de software resumem os objetos encontrados; o texto oficial permanece nos detalhes de cada registro.</p></div></div><a class="button button-primary" href="src/Relatorio_Editais_Software_Regiao_2021-2026.md" target="_blank" rel="noopener">Abrir relatório da pesquisa <svg class="icon"><use href="#i-up-right"/></svg></a></dialog>
+  <dialog id="review-dialog" class="review-dialog" aria-labelledby="review-title"><div class="dialog-heading"><span class="eyebrow" id="review-eyebrow">REVISÃO DO DOCUMENTO</span><button class="icon-button" data-close-dialog="review-dialog" type="button" aria-label="Fechar revisão"><svg class="icon"><use href="#i-close"/></svg></button></div><h2 id="review-title">Confira as conexões.</h2><p id="review-description">Confirme os dados identificados antes de incluir o edital no mapa.</p><a id="review-pdf" class="text-button" target="_blank" rel="noopener">Abrir PDF enviado ↗</a><form id="review-form"><div class="review-grid"><label>Identificação do edital<input name="numero" required maxlength="200"></label><label>Processo<input name="processo" maxlength="100"></label><label>Cidade<input name="municipio" list="municipalities" required maxlength="100" autocomplete="off"></label><label>UF<select name="uf" required></select></label><label>Órgão<input name="orgao" maxlength="300"></label><label>Tipo de documento<select name="tipo"><option>Edital</option><option>Contratação direta / aviso</option><option>Escopo a confirmar</option></select></label><label>Publicação (se conhecida)<input name="publicacao" type="date"></label><label>Limite de envio de propostas<input name="prazo" type="datetime-local"></label><label>Situação<select name="manual_status"><option value="auto">Calcular pelos dados disponíveis</option><option value="aberto">Aberto — informado pela equipe</option><option value="encerrado">Encerrado</option><option value="suspenso">Suspenso</option><option value="cancelado">Cancelado / revogado</option><option value="homologado">Resultado publicado</option></select></label><label>Valor estimado (R$)<input name="valor_estimado" type="number" min="0" step="0.01"></label></div><label class="wide-label">Objeto / resumo do edital<textarea name="objeto" required minlength="20" maxlength="14000" rows="5"></textarea></label><label class="wide-label">Fonte oficial (opcional)<input name="url" type="url" placeholder="https://…" maxlength="2048"></label><div class="review-categories"><label for="primary-category">Tipo principal de software<select name="categoria" id="primary-category" required></select></label><p>Outros módulos ou tipos exigidos</p><div id="category-checkboxes"></div><label class="wide-label">Outra categoria (opcional)<input name="extra_category" maxlength="100" placeholder="Ex.: integração de sistemas"></label></div><div id="review-warnings" class="review-warnings"></div><p class="form-error" id="review-error" role="alert" hidden></p><div class="dialog-actions"><button class="button button-outline" type="button" data-close-dialog="review-dialog">Voltar</button><button class="button button-primary" id="save-review" type="submit">Salvar e incluir no mapa <span>↗</span></button></div></form><datalist id="municipalities"></datalist></dialog>
+  <dialog id="sync-dialog" class="sync-dialog" aria-labelledby="sync-title"><div class="dialog-heading"><span class="eyebrow">FONTES & ATUALIZAÇÕES</span><button class="icon-button" data-close-dialog="sync-dialog" type="button" aria-label="Fechar atualizações"><svg class="icon"><use href="#i-close"/></svg></button></div><h2 id="sync-title">O acervo acompanha<br>as novas demandas.</h2><p>Consulta periódica de licitações de software e tecnologia nas cidades monitoradas.</p><div id="source-status-cards"></div><form id="sync-settings"><label class="sync-checkbox"><input type="checkbox" name="auto_sync">Atualizar automaticamente</label><label>Intervalo de consulta<select name="interval_minutes"><option value="60">A cada hora</option><option value="180">A cada 3 horas</option><option value="360">A cada 6 horas</option><option value="720">A cada 12 horas</option><option value="1440">Diariamente</option></select></label><label>Cidades monitoradas<select id="monitored-cities" name="cities" multiple size="6"></select><small>Ctrl ou ⌘ para selecionar mais de uma cidade.</small></label><button class="button button-outline" type="submit">Salvar configuração</button></form><div class="sync-run"><button class="button button-primary" id="sync-now" type="button">Atualizar agora <span>↗</span></button><p id="sync-progress" aria-live="polite"></p></div><div id="sync-errors"></div><p class="detail-footnote">Uma falha de consulta mantém os registros existentes. Prazos e situações sem confirmação ficam identificados no acervo.</p></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript><p class="noscript-message">Ative o JavaScript para acessar o acervo compartilhado.</p></noscript>
+</body>
+</html>

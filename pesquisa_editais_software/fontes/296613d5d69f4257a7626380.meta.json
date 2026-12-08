@@ -1,0 +1,7 @@
+{
+  "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303",
+  "url_final": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303",
+  "status": 200,
+  "consultado": "2026-11-30",
+  "content_type": "application/json"
+}

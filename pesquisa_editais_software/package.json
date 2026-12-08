@@ -1,0 +1,23 @@
+{
+  "name": "atlas-editais",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test --test-concurrency=1 test/api.test.mjs",
+    "test:browser": "node validar_pagina.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@vercel/blob": "^2.9.0",
+    "@vercel/functions": "^3.12.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-ds-tema class="ds-scrollbar">
+
+<head>
+    <meta charset="UTF-8">
+        
+        
+    <meta name="theme-color" content="#004f9e">
+
+    <title>Licitação - CONTRATAÇÃO DE EMPRESA PARA LOCAÇÃO DE SOFTWARE PARA FISCALIZAÇÃO DE TRÂNSITO COM EQUIPAMENTO DE ... - Prefeitura Municipal  de Águas da Prata</title>
+                            <meta name="description" content="Licitação da Prefeitura Municipal  de Águas da Prata - CONTRATAÇÃO DE EMPRESA PARA LOCAÇÃO DE SOFTWARE PARA FISCALIZAÇÃO DE TRÂNSITO COM EQUIPAMENTO DE ..." />
+                            <meta name="keywords" content="CONTRATAÇÃO DE EMPRESA PARA LOCAÇÃO DE SOFTWARE PARA FISCALIZAÇÃO DE TRÂNSITO COM EQUIPAMENTO DE ..., licitacao, prefeitura, municipal, Águas da prata, cidade" />
+                <meta property="og:url" content="http://www.aguasdaprata.sp.gov.br/licitacao/detalhe/638/pcontratacao-de-empresa-para-locacao-de-software-para-fiscalizacao-de-transito-com-equipamento-de-talonario-eletronico-homologado-pelo-detran-contendo-impressora-portatil-suporte-tecnico-chip-de-dados-e-suprimentos-para-o-demutran-departamento-de-transito-de-aguas-da-pratap/" />
+                <meta property="og:image" content="https://www.aguasdaprata.sp.gov.br/admin/globalarq/logo/8855ad35453b20ebef852f47ef3fb188.png" />
+                <meta property="og:title" content="Prefeitura Municipal de Águas da Prata" />
+                <meta property="og:description" content="Prefeitura Municipal de Águas da Prata" />
+                <meta property="og:site_name" content="Prefeitura Municipal de Águas da Prata" />
+                <meta property="og:type" content="website" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/site/js/plugins/grid-tab/gridtab.css?v=1795796674"><link rel="stylesheet" type="text/css" href="/site/js/plugins/timeline/css/timeline.min.css?v=1787242677">    <!-- Le styles -->
+    <link href="/admin/icones/familia/style.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/bootstrap-4.3.1/css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/normalize.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/cssCustom.css?v=" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/css_v2.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/tradutor/tradutor.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/font/icomoon_v2/style.css?v=1795796675" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/mini-plugins.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/animate.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/ekko-lightbox.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/calendario/dncalendar-skin.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/font/fontawesome/font-awesome.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/js/plugins/menu/sm-core-css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/js/plugins/menu/sm-clean.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.carousel.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.theme.default.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/speech.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/acessibilidade/jbility.css?v=1795796674" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/boletim-informativo/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/admin/globalarq/logo/favicon.webp" rel="shortcut icon" type="image/vnd.microsoft.icon">
+<link href="/site/css/componentes.css?v=1795796672" media="screen" rel="stylesheet" type="text/css">    
+          <script>
+          var _paq = window._paq = window._paq || [];
+          /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+              var u="https://analytics.kingpage.com.br/";
+              _paq.push(['setTrackerUrl', u+'matomo.php']);
+              _paq.push(['setSiteId', '296']);
+              var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+              g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+          })();
+      </script>
+            <link rel="stylesheet" type="text/css" href="/site/css/tema-efeito.css?v=1795796671"></head>
+
+<style>
+     :root {
+        --tamanho-fonte-cidade: 40px;
+                    --cor-primaria: #004f9e;
+            --cor-secundaria: #136abc;
+            --cor-icon: #004f9e;
+                /*Design System: componentes ds- seguem a cor da prefeitura*/
+        --ds-tema-cor: #004f9e; --ds-tema-cor-texto: #ffffff; --ds-tema-cor-clara: #136abc; --ds-tema-cor-faixa: color-mix(in srgb, #004f9e 50%, #136abc);    }
+        /*Layout 2: a regra do Design System que alinha a coluna .center col-xl-10 das internas ao topo do layout 1
+      (componentes.css) desalinhava o conteúdo do topo e do rodapé do layout 2 (.container-xl, até 1280 px).
+      Aqui a coluna volta à largura de antes do redesign; o padding continua o de cada view.*/
+    html:root .container-conteudo:not(.ds-home .container-conteudo) > .center[class*="col-xl-10"] {
+        box-sizing: border-box;
+        width: min(1280px, 100%);
+    }
+        
+    .img-logo {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/8855ad35453b20ebef852f47ef3fb188.png);
+        background-size: 100% 100%;
+    }
+
+    .img-logo-rodape {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/ab3e44c757b60f1f92c308975740971d.png);
+        background-size: 100% 100%;
+        margin-bottom: 10px;
+    }
+
+    .btn-menu-mobile {
+        background: url('../../../../admin/globalarq/logo/8855ad35453b20ebef852f47ef3fb188.png') no-repeat;
+        background-size: 50px auto;
+    }
+
+    .caixa-dialogo {
+        background: linear-gradient(rgba(255, 255, 255, .9), rgba(255, 255, 255, .9)), url('../../admin/globalarq/logo/8855ad35453b20ebef852f47ef3fb188.png') space;
+    }
+</style>
+
+<body>    
+    <!--barra lateral de acessibilidade-->
+    
+            <div class="container-btn-lateral_v2 enquete-left_v2">
+            <div id="generate" class="qr-code_v2 btn-lateral_v2 btn-qr-code_v2" title="QR Code">
+                <i class="fa fa-qrcode qr-code_v2-icon"></i>
+            </div><button type="button" class="btn-lateral_v2 btn-tema_v2" aria-label="Novembro&#x20;Azul: soltar a animação" aria-controls="tema-efeito-balao" aria-expanded="false" data-tema-efeito-botao><span class="btn-tema_v2-superficie"><svg class="btn-tema_v2-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 22.5 13.7 10.2C15.6 6.9 15 1.8 12 1.8S8.4 6.9 10.3 10.2L17.5 22.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/></svg></span></button> <div class="btn-lateral_v2 botao_push_acessibilidade_v2 fixa-lado-topo_v2">
+                <i class="icon_v2 icon_v2-acessibilidade-atalho">
+                <pre class="conteudo-hidden_v2">.</pre>
+                </i>
+            </div> </div>
+            <!-- INICIO VLIBRAS -->
+            <div vw class="enabled" id="vlibras_open" data-vlibras-position="R">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                    <div class="vw-plugin-top-wrapper"></div>
+                </div>
+            </div>
+            <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+            <script>
+                new window.VLibras.Widget({
+                    rootPath: "https://vlibras.gov.br/app",
+                    position: (document.querySelector("div[vw]") && document.querySelector("div[vw]").getAttribute("data-vlibras-position")) || "R"
+                });
+            </script>
+            <!-- FIM VLIBRAS -->
+            <section class="layout_v2 on_v2 on-topo_v2">
+                <div class="acessibilidade_v2 acessibilidade_topo_v2">
+                    <div class="titulo-acessibilidade_v2 flex_v2">
+                        <button type="button" id="acessibilidade_fechar_v2" class="fecha-acessibilidade_v2">
+                        <i class="icon_v2 icon_v2-acessibilidade-fechar" aria-hidden="true">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </button>
+                        <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                        <p>Acessibilidade</p>
+                        </div>
+                    </div>
+                    <div id="increaseFont_v2" class="acessibilidade_div_v2 flex_v2 alinha-acess-left_v2" title="Aumentar Fonte">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Aumentar Fonte</span>
+                        <div class="img-acessibilidade_v2 aumenta-texto_v2">
+                        <i class="icon_v2 icon_v2-acessibilidade-aumentar-fonte">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="decreaseFont_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Diminuir Fonte</span>
+                        <div class="img-acessibilidade_v2 diminui-texto_v2" title="Diminuir Fonte">
+                        <i class="icon_v2 icon_v2-acessibilidade-diminuir-fonte">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="resetaFont_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Fonte Normal</span>
+                        <div class="img-acessibilidade_v2 reseta-texto_v2" title="Fonte Normal">
+                        <i class="icon_v2 icon_v2-acessibilidade-texto-normal">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+                    <div id="contrast_v2" class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Alto Contraste</span>
+                        <div class="img-acessibilidade_v2 contraste_v2" title="Alto Contraste">
+                        <i class="icon_v2 icon_v2-acessibilidade-contraste">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                        </i>
+                        </div>
+                    </div>
+
+                    <div class="mostra-balao_v2 mostra-atalho_v2" rel="" title="Teclas de Atalho">
+                        <div class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Atalhos</span>
+                        <div class="img-acessibilidade_v2 libras_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-atalho">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                        <div class="caixa-balao_v2 caixa-atalho_v2">
+                        <div class="balao_v2">
+                            <p><a id="altZ_v2" title="Abrir Caixa de Pesquisa">Alt + Z - Abrir Caixa de Pesquisa</a></p>
+                            <p><a id="altC_v2" title="Foco no Menu">Alt + C - Foco no Menu</a></p>
+                            <p><a id="altR_v2" title="Ir para o Rodapé do Site">Alt + R - Ir para o Rodapé do Site</a></p>
+                            <p><a id="altB_v2" title="Ativar Alto Contraste">Alt + B - Ativar Alto Contraste</a></p>
+                            <p><a id="altW_v2" title="Aumentar Letra">Alt + W - Aumentar Letra</a></p>
+                            <p><a id="altS_v2" title="Diminuir Letra">Alt + S - Diminuir Letra</a></p>
+                            <p><a id="altQ_v2" title="Letra Normal">Alt + Q - Letra Normal</a></p>
+                            <p><a id="altN_v2" title="Ir para o Conteúdo do Site">Alt + N - Ir para o Conteúdo do Site</a></p>
+                            <p class="mostra-libra_v2"><a id="altL_v2" title="Abrir Libras">Alt + L - Abrir Libras</a></p>
+                        </div>
+                        </div>
+                    </div>
+                    <a class="" rel="" href="/mapa-site/" title="Mapa do Site">
+                        <div class="acessibilidade_div_v2 flex_v2">
+                        <span class="texto-acessibilidade_v2" unselectable="on">Mapa do Site</span>
+                        <div class="img-acessibilidade_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-mapa-do-site">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                    </a><a target="_blank" href="" rel="nofollow" title="Acesso à informação">
+                        <div class="acessibilidade_div_v2 flex_v2 alinha-acess-right_v2" >
+                        <span class="texto-acessibilidade_v2" unselectable="on">Acesso à informação</span>
+                        <div class="img-acessibilidade_v2 acesso-informacao_v2">
+                            <i class="icon_v2 icon_v2-acessibilidade-acesso-a-informacao">
+                            <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                        </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            
+        
+    <div class="container-all">
+        
+                <link rel="stylesheet" href="/site2/css/hover-min.css">
+                <link rel="stylesheet" href="/site2/js/plugins/acessibilidade/jbility.css">
+                <link rel="stylesheet" href="/site2/js/plugins/calendario-evento/datepickk.css">
+                <link rel="stylesheet" href="/site2/css/font/icomoon_v2/style.css?v=1795796675">
+                <link rel="stylesheet" href="/site2/js/plugins/owlcarousel/owl.theme.default.min.css">
+                <link rel="stylesheet" href="/site2/js/plugins/owlcarousel/owl.carousel.min.css">
+                <link rel="stylesheet" href="/site2/css/font/open-sans/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/poppins/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/kulim-park/stylesheet.css">
+                <link rel="stylesheet" href="/site2/css/font/gotham-rounded/stylesheet.css">                
+                <link rel="stylesheet" href="/site2/css/font/catamaran-cufonfonts-webfont/style.css">
+                <link rel="stylesheet" href="/site2/css/normalize.css">
+                <link rel="stylesheet" href="/site2/css/css-mobile_v2.css">   
+                <link rel="stylesheet" href="/site2/css/cssCustom.css?v=">  
+            
+            <header>
+                <section class="layout_v2 barra-topo_v2">
+                <div class="container-xl col-md-12 col-lg-12 col-xl-12">
+                    <div class="row">
+                    <div class="topo-atendimento_v2 alinha-left_v2 col marquee-topo_v2">
+                        <div class="marquee-topo_text"><p>Segunda à Sexta-feira, das 8h às 17h.</p></div>
+                    </div>
+                    
+                        <style>
+                            @media only screen and (max-width:1240px){
+                                .linguagem_button_v2 {
+                                    width: 40px;
+                                    min-width: 40px
+                                }
+                                .linguagem_button_v2 span {
+                                    display:none;
+                                }
+                            }
+                            @media only screen and (max-width:991px){
+                                .container_linguagem_v2 {
+                                    display: inline-flex !important;
+                                    margin-left: 0px !important;
+                                }
+                                .linguagem_button_v2 span {
+                                    display: inline-flex;
+                                }
+                            }
+                        </style>
+                    
+                        <style>
+                            .container_linguagem_v2 {
+                                margin-left: 35px;
+                            }
+                        </style>
+                        <div class="topo-acessibilidade_v2 col">
+                        <div class="btn-busca_v2 busca-desktop_v2">
+                            <div class="desktop_v2 nav-busca_v2">
+                                <div class="search-box_v2 search-desktop_v2">
+                                    <form class="frmBuscaCompleta_v2" method="get" action="">
+                                    <fieldset>
+                                        <legend>Buscar conteúdo</legend>
+                                        <label for="buscaCompleta_v2">Buscar: </label>
+                                        <input class="col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2" type="text" id="buscaCompleta_v2" name="buscaCompleta_v2" placeholder="Buscar" title="Buscar">
+                                        <input class="enviar_busca_v2 btnBuscaCompleta" type="submit" id="btnBuscaCompleta_v2" name="btnBuscaCompleta_v2" value="&#xe912" title="Buscar" aria-label="Buscar">
+                                    </fieldset>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                    <div id="google_translate_element"></div>
+                    <div class="topo-atendimento_v2 top-right_v2  col">
+                        <div class="container_linguagem_v2">
+                            <button class="linguagem_button_v2" aria-label="Selecionar idioma" title="Selecionar idioma">
+                                <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                <span translate="no">Português</span>
+                            </button>
+                            <div class="linguagem_content_v2 animate__fadeIn">
+                                <div class="linguagem_titulo_v2"><p>Idioma</p></div>
+                                <button class="linguagem_card_v2" id="pt">
+                                    <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                    <p translate="no" style="display: none">Português</p>
+                                    <span class="linguagem_selecionada_v2">Português</span>
+                                </button>
+                                <button class="linguagem_card_v2" id="en">
+                                    <img src="/site/imagens/linguagem/estados-unidos.png" alt="" />
+                                    <p>English</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="es">
+                                    <img src="/site/imagens/linguagem/espanha.png" alt="" />
+                                    <p>Español</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="fr">
+                                    <img src="/site/imagens/linguagem/franca.png" alt="" />
+                                    <p>Français</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="de">
+                                    <img src="/site/imagens/linguagem/alemanha.png" alt="" />
+                                    <p>Deutsch</p>
+                                </button>
+                                <button class="linguagem_card_v2" id="it">
+                                    <img src="/site/imagens/linguagem/italia.png" alt="" />
+                                    <p>Italiano</p>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-end_v2 alinha-right_v2" style="display: flex;flex: 1 1 0%;">
+                                <a href="https://www.facebook.com/61590753262177" rel="nofollow" target="_blank" title="Acessar Facebook" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-facebook">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.youtube.com/@prefaguasdaprata" rel="nofollow" target="_blank" title="Acessar YouTube" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-youtube">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="https://www.instagram.com/prefaguasdaprata/" rel="nofollow" target="_blank" title="Acessar Instagram" class="icon-rede-social_v2">
+                                    <i class="icon_v2-social-instagram">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-linkedin">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-pinterest">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-snapchat">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+                                    <i class="icon_v2-social-tiktok">
+                                    <pre class="conteudo-hidden_v2">.</pre>
+                                    </i>
+                                </a>
+                                
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </section>
+
+                <nav>
+                <section class="layout_v2 container-menu_v2 container-xl">
+                    <div class="clima_v2 flex_v2"><div class="info-topo_v2 flex_v2">
+                        <div class="orgao_v2 flex_v2 alinha-left_v2">
+                        <a href="https://www.aguasdaprata.sp.gov.br/">
+                            <img src="/admin/globalarq/logo/8855ad35453b20ebef852f47ef3fb188.png" alt="Prefeitura Municipal  de Águas da Prata" class="alinha-left_v2">
+                        </a>
+                        <div>
+                            <a href="https://www.aguasdaprata.sp.gov.br/">
+                            <h1>
+                                Prefeitura Municipal  de
+                            </h1>
+                            <strong>Águas da Prata</strong>
+                            </a>
+                        </div>
+                        </div>
+                        </div>
+                            
+            <div class="layout_v2 container-link-topo_v2 col">
+                <div class="row link-rapido_v2">
+                <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.aguasdaprata.sp.gov.br/portal-da-transparencia" rel="" target="_self" title="Transparência" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Transparência</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center tira-span-circulo" data-has-sub="true">
+                            <a href="https://www.aguasdaprata.sp.gov.br/cidadao" rel="" target="_self" title="Cidadão" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Cidadão <span class="arrow-down">▼</span></p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a><div class="divide-sub-menu_v2"><pre class="conteudo-hidden_v2">.</pre></div><ul class="link-esconde_v2  scrollbar2_v2">
+                                            <a href="https://www.aguasdaprata.sp.gov.br/concurso" rel="" target="_self">
+                                                <li>Concurso</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/bolsa-familia" rel="" target="_self">
+                                                <li>Bolsa Família</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/ouvidoria" rel="" target="_self">
+                                                <li>Ouvidoria</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/prefeitura/perguntas-frequentes" rel="" target="_self">
+                                                <li>Perguntas Frequentes</li>
+                                            </a>
+                                        
+                                            <a href="https://aguasdapratasp.dcfiorilli.com.br:879/transparencia/?AcessoIndividual=lnkESIC" rel="nofollow" target="_blank">
+                                                <li>Sic</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/sus" rel="" target="_self">
+                                                <li>Sus</li>
+                                            </a>
+                                        </ul>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center tira-span-circulo" data-has-sub="true">
+                            <a href="https://www.aguasdaprata.sp.gov.br/empresa" rel="" target="_self" title="Empresa" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Empresa <span class="arrow-down">▼</span></p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a><div class="divide-sub-menu_v2"><pre class="conteudo-hidden_v2">.</pre></div><ul class="link-esconde_v2  scrollbar2_v2">
+                                            <a href="https://www.aguasdaprata.sp.gov.br/ouvidoria" rel="" target="_self">
+                                                <li>Ouvidoria</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/licitacao" rel="" target="_self">
+                                                <li>Licitação</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/legislacao" rel="" target="_self">
+                                                <li>Legislação</li>
+                                            </a>
+                                        </ul>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center tira-span-circulo" data-has-sub="true">
+                            <a href="#" rel="" target="_self" title="Servidor" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Servidor <span class="arrow-down">▼</span></p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a><div class="divide-sub-menu_v2"><pre class="conteudo-hidden_v2">.</pre></div><ul class="link-esconde_v2  scrollbar2_v2">
+                                            <a href="https://webmail.aguasdaprata.sp.gov.br" rel="nofollow" target="_blank">
+                                                <li>Webmail</li>
+                                            </a>
+                                        </ul>
+                                                    </div>
+                    
+                </div>
+            </div>
+        
+                            <div class="infoma-clima_v2 flex_v2 alinha-right_v2">
+                    <div class="background-clima_v2">
+                        <div class="layout_v2 icon-clima_v2 alinha-left_v2">
+                            <div class="tempo_v2" style="background:url(/site/imagens/prev-tempo/clima.png) -2px 2px no-repeat;background-size: 440px;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="background-clima-2_v2">
+                        <div class="layout_v2 texto-clima_v2 alinha-left_v2 text-end_v2">
+                            <p>Clima hoje</p>
+                            <span class="min_v2 alinha-left_v2">19°</span>
+                            <span class="max_v2 alinha-right_v2">26°</span>
+                        </div>
+                    </div>
+                </div>
+        
+                    </div><div class="container-xl col text-xl-center">
+                        <div class="link_v2 menu-fixo-habilitado">
+                        <div class="menu col-12 alinha-centro_v2" style="padding: 0 !important">
+                            <nav id="main-nav_v2" class="greedy_v2"><div class="btn-menu-mobile_v2">
+                                <a href="https://www.aguasdaprata.sp.gov.br/" rel="" title="Prefeitura Municipal  de Águas da Prata">
+                                    <img src="/admin/globalarq/logo/8855ad35453b20ebef852f47ef3fb188.png" alt="Prefeitura Municipal  de Águas da Prata" class="alinha-left_v2">
+                                </a>
+                                <a href="https://www.aguasdaprata.sp.gov.br/" rel="" title="Prefeitura Municipal  de Águas da Prata" class="alinha-centro_v2 orgao-mobile_v2">
+                                    <p class="font-subtitulo-mobile_v2">Prefeitura Municipal </p><span class="font-titulo-mobile_v2">Águas da Prata</span>
+                                </a><div id="toggle_v2">
+                                <div class="one_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                <div class="two_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                <div class="three_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </div>
+                            <ul id="main-menu" class="sm sm-clean left links">
+                                <li class="grupo-menu box-shadow"><a href=# target=_self rel="">A Cidade</a><ul><li class="box-shadow sub-link"><a href=/ target=_self rel="">Página Principal</a></li><li class="box-shadow sub-link"><a href=/cidade target=_self rel="">História do Município - A Cidade & Turismo</a></li><li class="box-shadow sub-link"><a href=/cidade/hino target=_self rel="">Hino</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/5/mapa-turistico-de-aguas-da-prata target=_self rel="">Mapa Turístico de Águas da Prata</a></li><li class="box-shadow sub-link"><a href=/guia-da-cidade target=_self rel="">Guia da Cidade</a></li><li class="box-shadow sub-link"><a href=/cidade/simbolo target=_self rel="">Símbolos Municipais</a></li><li class="box-shadow sub-link"><a href=/album-de-fotos target=_self rel="">Álbuns</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Prefeitura</a><ul><li class="box-shadow sub-link"><a href=/prefeitura/departamento target=_self rel="">Secretarias</a></li><li class="box-shadow sub-link"><a href=/obra target=_blank rel="nofollow">Obras</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/10/aprovacao-e-regularizacao-de-projetos target=_self rel="">Aprovação e Regularização de Projetos</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/galeria-videos target=_self rel="">TV Prefeitura</a></li><li class="box-shadow sub-link"><a href=/audiencia-publica target=_self rel="">Audiências Públicas</a></li><li class="box-shadow sub-link"><a href=/evento target=_self rel="">Calendário de eventos</a></li><li class="box-shadow sub-link"><a href=/comissao target=_self rel="">Comissão, Conselho e Comitê</a></li><li class="box-shadow sub-link"><a href=/prefeitura/telefones target=_self rel="">Telefones Úteis</a></li><li class="box-shadow sub-link"><a href=/prefeitura/links-uteis target=_self rel="">Links Úteis</a></li><li class="box-shadow sub-link"><a href=/expediente target=_self rel="">Expediente</a></li></ul></li><li class="box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/pagina/19/manutencao-da-iluminacao-publica/ target=_blank rel="nofollow">Manutenção da Iluminação Pública </a></li><li class="box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/pagina/18/coleta-de-lixo/ target=_self rel="">Coleta de Lixo</a></li><li class="grupo-menu box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/portal-da-transparencia target=_self rel="">Transparência</a><ul><li class="box-shadow sub-link"><a href=https://aguasdapratasp.dcfiorilli.com.br:879/transparencia/ target=_blank rel="nofollow">Portal da Transparência</a></li><li class="grupo-menu box-shadow"><a href=/ target=_self rel="">Diários</a><ul><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/diario-oficial-eletronico target=_blank rel="nofollow">Diário Oficial Eletrônico</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/diario-oficial target=_self rel="">Diário Oficial (Outros)</a></li></ul></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/8/banco-de-dados-municipal target=_self rel="">Banco de Dados Municipal</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/contratacao target=_self rel="">Contratação Direta</a></li><li class="box-shadow sub-link"><a href=/licitacao target=_self rel="">Licitação</a></li><li class="box-shadow sub-link"><a href=/conta-publica target=_self rel="">Contas Públicas</a></li><li class="box-shadow sub-link"><a href=/contrato target=_self rel="">Contratos</a></li><li class="box-shadow sub-link"><a href=/plano-municipal target=_self rel="">Planos Municipais</a></li><li class="box-shadow sub-link"><a href=http://168.227.226.112:8078/sseweb/ target=_blank rel="nofollow">Protocolo</a></li><li class="box-shadow sub-link"><a href=/legislacao target=_self rel="">Legislação</a></li><li class="box-shadow sub-link"><a href=/dados-abertos target=_self rel="">Dados Abertos</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Entre em Contato</a><ul><li class="box-shadow sub-link"><a href=/sic-servico-de-informacao-ao-cidadao target=_self rel="">Sic</a></li><li class="box-shadow sub-link"><a href=/ouvidoria target=_self rel="">Ouvidoria</a></li><li class="box-shadow sub-link"><a href=/carta-servico/categoria target=_self rel="">Carta de Serviço</a></li><li class="box-shadow sub-link"><a href=/fale-conosco target=_self rel="">Fale Conosco</a></li><li class="box-shadow sub-link"><a href=/denuncia-de-descarte target=_self rel="">Denúncia de Descarte Irregular</a></li></ul></li><li class="grupo-menu box-shadow"><a href=/empresa target=_self rel="">Portal de Contratações</a><ul><li class="box-shadow sub-link"><a href=/licitacao target=_self rel="">Licitação</a></li><li class="box-shadow sub-link"><a href=/ata-abertura target=_self rel="">Atas de Abertura</a></li><li class="box-shadow sub-link"><a href=/ata-registro-preco target=_self rel="">Atas de Registro de Preço</a></li><li class="box-shadow sub-link"><a href=/contrato target=_self rel="">Contratos</a></li></ul></li><li class="box-shadow"><a href=https://atendimento.sftransito.com.br/?municipio=aguasprata target=_blank rel="nofollow">Departamento Municipal de Trânsito</a></li><li class="grupo-menu box-shadow"><a href=/cidadao target=_self rel="">Cidadão</a><ul><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/diario-oficial-eletronico target=_blank rel="nofollow">Diário Oficial Eletrônico</a></li><li class="box-shadow sub-link"><a href=/agendamento target=_self rel="">Agendamento Online</a></li><li class="box-shadow sub-link"><a href=/concurso target=_self rel="">Concurso</a></li><li class="box-shadow sub-link"><a href=/bolsa-familia target=_self rel="">Bolsa Família</a></li><li class="grupo-menu box-shadow"><a href=/meio-ambiente target=_self rel="">Meio Ambiente</a><ul><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/public/admin/globalarq/meio-ambiente/cartilha-oficial.pdf target=_blank rel="nofollow">Cartilha de Arborização Urbana do Município de Águas da Prata</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/17/agricultura/ target=_self rel="">Agricultura</a></li></ul></li><li class="box-shadow sub-link"><a href=/noticia/categoria target=_self rel="">Notícias</a></li><li class="box-shadow sub-link"><a href=/portal-educacao target=_self rel="">Portal da Educação</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/public/admin/globalarq/educacao/normativas/protocolo-sanitario-municipal.pdf target=_blank rel="nofollow">Protocolo Sanitário Municipal</a></li><li class="box-shadow sub-link"><a href=/sus target=_self rel="">Sus</a></li></ul></li><li class="grupo-menu box-shadow"><a href=/ target=_self rel="">Servidor</a><ul><li class="box-shadow sub-link"><a href=https://webmail.aguasdaprata.sp.gov.br target=_blank rel="nofollow">Webmail</a></li><li class="box-shadow sub-link"><a href=http://aguasdapratasp.dcfiorilli.com.br:8081/sipweb/trabalhador/login/login.xhtml target=_blank rel="nofollow">Emissão de Holerites</a></li></ul></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Utilidade Pública</a><ul><li class="box-shadow sub-link"><a href=/concurso/categoria/26/conselho-tutelar/ target=_self rel="">Conselho Tutelar</a></li><li class="box-shadow sub-link"><a href=http://aguasdapratasp.dcfiorilli.com.br:8090/servicosweb/home.jsf target=_blank rel="nofollow">Portal de Serviços (2ª Via IPTU)</a></li><li class="box-shadow sub-link"><a href=https://www.car.gov.br/#/ target=_blank rel="nofollow">CAR - Cadastro Ambiental Rural</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/2/demutran target=_self rel="">DEMUTRAN</a></li><li class="box-shadow sub-link"><a href=https://portal.fazenda.sp.gov.br/servicos/ipva/ target=_blank rel="nofollow">IPVA</a></li><li class="box-shadow sub-link"><a href=http://aguasdapratasp.dcfiorilli.com.br:8090/issweb/home target=_blank rel="nofollow">NFS-e - Nota Fiscal Eletrônica</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/3/escala-de-trabalho-da-secretaria-de-saude target=_self rel="">Escala de Trabalho da Secretaria de Saúde</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/13/lei-geral-de-protecao-de-dados-lgpd target=_self rel="">Lei Geral de Proteção de Dados (LGPD)</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/7/edital-de-inscricao-cipa-gestao-20202021 target=_self rel="">Edital de Inscrição CIPA - Gestão 2020/2021</a></li><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/pagina/9/eleicoes-ao-conselho-de-administracao-e-conselho-fiscal target=_self rel="">Eleições ao Conselho de Administração e Conselho Fiscal</a></li></ul></li><li class="box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/pagina/12/plano-diretor target=_self rel="">Plano Diretor</a></li><li class="box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/pagina/11/informativos target=_self rel="">Informativos</a></li><li class="box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/pagina/16/relatorio-anual-de-gestao-saude-2024 target=_self rel="">Relatório Anual de Gestão - Saúde - 2024</a></li><li class="grupo-menu box-shadow"><a href=https://www.aguasdaprata.sp.gov.br/covid target=_self rel="">Covid-19</a><ul><li class="box-shadow sub-link"><a href=https://www.aguasdaprata.sp.gov.br/licitacao/categoria/24/contratacoes-covid-19/ target=_self rel="">Contratações Covid-19</a></li><li class="box-shadow sub-link"><a href=http://168.227.226.112:5656/Transparencia//Default.aspx?AcessoIndividual=lnkCoronaVirus target=_blank rel="nofollow">Receitas e Despesas</a></li></ul></li>
+                            </ul>
+                            <button aria-label="Mais itens do menu" title="Mais itens do menu">
+                                <div id="toggle-btn_v2">
+                                    <i class="icon_v2 icon_v2-seta-leia-mais"><pre class="conteudo-hidden_v2">.</pre></i>
+                                </div>
+                            </button>
+                            <ul class="hidden-links hidden row"></ul>
+                            </nav>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="linguagem_busca_mobile">
+                    <div class="container_linguagem_v2" style="display: none;">
+                        <button class="linguagem_button_v2" aria-label="Selecionar idioma" title="Selecionar idioma">
+                            <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                        </button>
+                        <div class="linguagem_content_v2 animate__fadeIn">
+                            <div class="linguagem_titulo_v2"><p>Idioma</p></div>
+                            <button class="linguagem_card_v2" id="pt">
+                                <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                <span class="linguagem_selecionada_v2">Português</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="en">
+                                <img src="/site/imagens/linguagem/estados-unidos.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">English</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="es">
+                                <img src="/site/imagens/linguagem/espanha.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Español</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="fr">
+                                <img src="/site/imagens/linguagem/franca.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Français</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="de">
+                                <img src="/site/imagens/linguagem/alemanha.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Deutsch</span>
+                            </button>
+                            <button class="linguagem_card_v2" id="it">
+                                <img src="/site/imagens/linguagem/italia.png" alt="" />
+                                    <span class="linguagem_selecionada_v2">Italiano</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="search-box_v2 busca-mobile_v2 hvr-sweep-to-left">
+                        <form class="frmBuscaCompleta_v2" method="get" action="#">
+                        <fieldset>
+                            <legend>Buscar conteúdo</legend>
+                            <label for="buscaCompletaMobile_v2">Buscar: </label>
+                            <input class="col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2" type="text" id="buscaCompletaMobile_v2" name="buscaCompletaMobile_v2" placeholder="Buscar" title="Buscar">
+                            <input class="enviar_busca_v2 btnBuscaCompleta_v2" type="submit" id="btnBuscaCompleta_v2Mobile" name="btnBuscaCompleta_v2" value="&#xe912" title="Buscar" aria-label="Buscar">
+                        </fieldset>
+                        </form>
+                    </div>
+                    </div>
+                    <div class="link-rapido-mobile">
+            <div class="layout_v2 container-link-topo_v2 col">
+                <div class="row link-rapido_v2">
+                <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="col container-link-rapido_v2 text-center effect-hover_v2" data-has-sub="false">
+                            <a href="https://www.aguasdaprata.sp.gov.br/portal-da-transparencia" rel="" target="_self" title="Transparência" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Transparência</p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center tira-span-circulo" data-has-sub="true">
+                            <a href="https://www.aguasdaprata.sp.gov.br/cidadao" rel="" target="_self" title="Cidadão" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Cidadão <span class="arrow-down">▼</span></p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a><div class="divide-sub-menu_v2"><pre class="conteudo-hidden_v2">.</pre></div><ul class="link-esconde_v2  scrollbar2_v2">
+                                            <a href="https://www.aguasdaprata.sp.gov.br/concurso" rel="" target="_self">
+                                                <li>Concurso</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/bolsa-familia" rel="" target="_self">
+                                                <li>Bolsa Família</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/ouvidoria" rel="" target="_self">
+                                                <li>Ouvidoria</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/prefeitura/perguntas-frequentes" rel="" target="_self">
+                                                <li>Perguntas Frequentes</li>
+                                            </a>
+                                        
+                                            <a href="https://aguasdapratasp.dcfiorilli.com.br:879/transparencia/?AcessoIndividual=lnkESIC" rel="nofollow" target="_blank">
+                                                <li>Sic</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/sus" rel="" target="_self">
+                                                <li>Sus</li>
+                                            </a>
+                                        </ul>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center tira-span-circulo" data-has-sub="true">
+                            <a href="https://www.aguasdaprata.sp.gov.br/empresa" rel="" target="_self" title="Empresa" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Empresa <span class="arrow-down">▼</span></p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a><div class="divide-sub-menu_v2"><pre class="conteudo-hidden_v2">.</pre></div><ul class="link-esconde_v2  scrollbar2_v2">
+                                            <a href="https://www.aguasdaprata.sp.gov.br/ouvidoria" rel="" target="_self">
+                                                <li>Ouvidoria</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/licitacao" rel="" target="_self">
+                                                <li>Licitação</li>
+                                            </a>
+                                        
+                                            <a href="https://www.aguasdaprata.sp.gov.br/legislacao" rel="" target="_self">
+                                                <li>Legislação</li>
+                                            </a>
+                                        </ul>
+                                                    </div>
+                    
+                        <div class="col container-link-rapido_v2 text-center tira-span-circulo" data-has-sub="true">
+                            <a href="#" rel="" target="_self" title="Servidor" class="link-primario-toggle">
+                                <div class="link-primario_v2 muda-cor_v2">
+                                    <p class="ellipse-line-2_v2">Servidor <span class="arrow-down">▼</span></p>
+                                    <div class="separa-link-rapido_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                                </div>
+                            </a><div class="divide-sub-menu_v2"><pre class="conteudo-hidden_v2">.</pre></div><ul class="link-esconde_v2  scrollbar2_v2">
+                                            <a href="https://webmail.aguasdaprata.sp.gov.br" rel="nofollow" target="_blank">
+                                                <li>Webmail</li>
+                                            </a>
+                                        </ul>
+                                                    </div>
+                    
+                </div>
+            </div>
+        </div>
+                </section>
+                </nav>
+            </header>
+        
+        <div class="container-conteudo background-cinza padding-padrao">
+    <div class="container-titulo">
+        <h2><span>Licitação</span></h2>
+    </div>
+
+    <div class="center col-md-12 col-lg-12 col-xl-10">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Início</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao">Licitação</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao/categoria/17/dispensa-de-licitacao/">Dispensa de licitação</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Página Atual</li>
+            </ol>
+        </nav>
+
+        
+        <div class="separa-conteudo"></div>
+        
+                                    <div class="container-filtro padding-15 col-md-12 col-lg-12 col-xl-12 alinha-justify">
+                    <h3>Deseja se cadastrar para ver os processos licitatórios?</h3><br />
+                    <strong>Vantagens</strong>
+                    <ul>
+                        <li>- Você fica sabendo rapidamente caso aconteça alguma modificação no edital.</li>
+                        <li>- Poderá receber notificações futuras sobre abertura de processo licitatório.</li>
+                        <li>- Ajuda o município a preparar o espaço onde ocorrerá a licitação com base no número de participantes cadastrados.</li>
+                    </ul>
+                    <p>Respeitamos sempre a sua liberdade de escolha, com ênfase na transparência pública.</p><br />
+                    <strong>O que deseja fazer então?</strong>
+                    <div class="ds-botoes-grupo">
+                        <a class="ds-action-button ds-action-button--link" href="/licitacao/continua-cadastro-usuario-licitacao/"><span class="ds-action-button__label">FAZER OU ENTRAR COM MEU CADASTRO</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></a>
+                        <a class="ds-action-button ds-action-button--link" href="/licitacao/continua-licitacao/"><span class="ds-action-button__label">CONTINUAR PARA LICITAÇÃO</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></a>
+                    </div>
+                </div>
+                                
+        
+    </div>
+</div>        
+        
+            <section class="layout_v2 container-banner-secundario_v2 line-section_v2" style="order: ;">
+            <div class="container-xl">
+                <div id="banner-servico_v2" class="midia_v2 owl-carousel_v2 col-md-12 owl-loaded_v2 owl-drag_v2"> <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/radar-da-transparencia-publica.html" title = "Radar&#x20;da&#x20;transpar&#xEA;ncia" rel="nofollow" target="_blank">
+                        <img loading="lazy" class="img-fluid" src = "/admin/globalarq/banner/banner-secundario/1024_270/de53d6d51cc0406013ca1f671fb54818.png" alt = "Radar&#x20;da&#x20;transpar&#xEA;ncia"/>
+                    </a></div></div></section>
+              <section class="layout_v2 evento_v2 line-section_v2"  style="padding-top: 25px">
+                <div class="container-xl"">
+                <div class="line-evento_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                <div class="row">
+                    <div class="container-calendario-evento_v2">
+                        <div class="barra-titulo_v2 flex_v2">
+                            <div class="separa-titulo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                            <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                                <h2>Calendário de eventos</h2>
+                            </div>
+                        </div>
+                        <div id="demoPicker"><pre class="conteudo-hidden_v2">.</pre></div>
+                    </div>
+        
+                    <div class="container-facebook-plugin_v2">
+                    <div class="barra-titulo_v2 flex_v2">
+                        <div class="separa-titulo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                        <div class="titulo_v2 font-titulo-mobile_v2 ponto-titulo_v2 block-mobile_v2 flex_v2">
+                            <h2>Acompanhe-nos</h2>
+                        </div>
+                    </div><div class="alinha-center_v2"><iframe src="https://www.facebook.com/plugins/page.php?href=https://www.facebook.com/61590753262177/&tabs=timeline&width=340&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="320" height="382" style="border:none;overflow:hidden;width: 100% !important;max-width: 355px !important;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="Página do FaceBook da Prefeitura Municipal  de Águas da Prata"></iframe>
+                      </div>
+                    </div>
+                  </div>
+              </section>
+            
+            <div class="separa-conteudo_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+            <div class="container-parallax_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+          <div class="newsletter-container" style="display: flex;">
+              <div class="newsletter-content">
+                  <div class="newsletter-info">
+                      <h2>Newsletter</h2>
+                      <p>Cadastre-se para receber nossas informações.</p>
+                  </div>
+                    <div class="newsletter-form" id="formNewsletter" data-url="/boletim/newsletter/" data-captcha-url="/boletim/captcha-newsletter/"><input type="hidden" name="csrf" value="00730fd2af7b32bddeca32f4dabd4094-59b6c884d4e2adb449b7e91ddca9f595"><div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true"><input type="text" name="_hp_c7f2" id="_hp_c7f2" autocomplete="off" tabindex="-1" value=""></div><input type="email" name="email" id="email" placeholder="Digite&#x20;seu&#x20;e-mail" value=""><input type="hidden" name="captchaNewsletter[id]" id="captchaNewsletterIdHidden" value=""><input type="hidden" name="captchaNewsletter[input]" id="captchaNewsletterInputHidden" value="">
+                      <button title="Cadastro de Email" id="btn_cadastro_email" type="submit">Cadastrar</button>
+                  </div>
+                  <div id="mensagemRetorno"></div>
+                  </div>
+          </div>
+          <footer>
+            <section class="layout_v2 rodape_v2">
+              <div class="container-xl rodape-wrapper_v2">
+                <div class="row"> <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important"><div class="logo-rodape_v2">
+                        <a href="/" title="Prefeitura Municipal  de Águas da Prata">
+                          <img class="img-fluid" src="/admin/globalarq/logo/ab3e44c757b60f1f92c308975740971d.png" alt="Prefeitura Municipal  de Águas da Prata" width="200" style="max-width: 100%;">
+                        </a>
+                        <div class="texto-logo-rodape_v2">
+                          <a href="/" title="Prefeitura Municipal  de Águas da Prata">
+                            <p class="font-subtitulo-mobile_v2">Prefeitura Municipal  de </p>
+                            <strong class="font-titulo-mobile_v2">Águas da Prata</strong>
+                          </a>
+                        </div>
+              <div class="inf-paragrafo_v2 text-center"><div class="texto-legal_v2 font-conteudo-mobile_v2"><p>CNPJ: 44.831.733/0001-43</p><p>MUNICIPIO DE AGUAS DA PRATA</p><p>AGUAS DA PRATA GABINETE PREFEITO</p></div></div></div></div>
+                    <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important">
+                      <div class="row lista-acesso_v2">
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Cidadão</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="https://www.aguasdaprata.sp.gov.br/pagina/17/agricultura/" rel="" target="_self" title="Agricultura">
+                                                    <p class="hvr-forward" >Agricultura</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/bolsa-familia" rel="" target="_self" title="Bolsa Família">
+                                                    <p class="hvr-forward" >Bolsa Família</p>
+                                                </a>
+                                            
+                                                <a href="https://www.cmaguasdaprata.sp.gov.br/" rel="nofollow" target="_blank" title="Câmara Municipal de Águas da Prata">
+                                                    <p class="hvr-forward" >Câmara Municipal de Águas da Prata</p>
+                                                </a>
+                                            
+                                                <a href="https://www.car.gov.br/" rel="nofollow" target="_blank" title="CAR - Cadastro Ambiental Rural">
+                                                    <p class="hvr-forward" >CAR - Cadastro Ambiental Rural</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/concurso" rel="" target="_self" title="Concurso">
+                                                    <p class="hvr-forward" >Concurso</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/conta-publica" rel="" target="_self" title="Contas Públicas">
+                                                    <p class="hvr-forward" >Contas Públicas</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/denuncia-de-descarte" rel="" target="_self" title="Denúncia de Descarte Irregular">
+                                                    <p class="hvr-forward" >Denúncia de Descarte Irregular</p>
+                                                </a>
+                                            
+                                                <a href="https://atendimento.sftransito.com.br/?municipio=aguasprata" rel="nofollow" target="_blank" title="Departamento Municipal de Trânsito">
+                                                    <p class="hvr-forward" >Departamento Municipal de Trânsito</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/diario-oficial-eletronico" rel="" target="_self" title="Diário Oficial Eletrônico">
+                                                    <p class="hvr-forward" >Diário Oficial Eletrônico</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/junta-militar" rel="" target="_self" title="Junta Militar">
+                                                    <p class="hvr-forward" >Junta Militar</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/legislacao" rel="" target="_self" title="Legislação">
+                                                    <p class="hvr-forward" >Legislação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/meio-ambiente" rel="" target="_self" title="Meio Ambiente">
+                                                    <p class="hvr-forward" >Meio Ambiente</p>
+                                                </a>
+                                            
+                                                <a href="http://aguasdapratasp.dcfiorilli.com.br:8090/issweb/home.jsf" rel="nofollow" target="_blank" title="NFS-e">
+                                                    <p class="hvr-forward" >NFS-e</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/noticia/categoria" rel="" target="_self" title="Notícias">
+                                                    <p class="hvr-forward" >Notícias</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/ouvidoria" rel="" target="_self" title="Ouvidoria">
+                                                    <p class="hvr-forward" >Ouvidoria</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/portal-educacao" rel="" target="_self" title="Portal da Educação">
+                                                    <p class="hvr-forward" >Portal da Educação</p>
+                                                </a>
+                                            
+                                                <a href="http://aguasdapratasp.dcfiorilli.com.br:8090/servicosweb/home.jsf" rel="nofollow" target="_blank" title="Portal de Serviços (2ª Via IPTU)">
+                                                    <p class="hvr-forward" >Portal de Serviços (2ª Via IPTU)</p>
+                                                </a>
+                                            
+                                                <a href="http://168.227.226.112:8078/sseweb/" rel="nofollow" target="_blank" title="Protocolo">
+                                                    <p class="hvr-forward" >Protocolo</p>
+                                                </a>
+                                            
+                                                <a href="https://transparencia.tce.sp.gov.br/municipio/aguas-da-prata/2020/receitas" rel="nofollow" target="_blank" title="Receitas Anuais">
+                                                    <p class="hvr-forward" >Receitas Anuais</p>
+                                                </a>
+                                            
+                                                <a href="https://transparencia.tce.sp.gov.br/municipio/aguas-da-prata/2020" rel="nofollow" target="_blank" title="Relatórios de Gestão">
+                                                    <p class="hvr-forward" >Relatórios de Gestão</p>
+                                                </a>
+                                            
+                                                <a href="http://168.227.226.112:5656/Transparencia/" rel="nofollow" target="_blank" title="Sic">
+                                                    <p class="hvr-forward" >Sic</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Empresa</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="https://www.aguasdaprata.sp.gov.br/ata-abertura" rel="" target="_self" title="Atas de Abertura">
+                                                    <p class="hvr-forward" >Atas de Abertura</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/ata-registro-preco" rel="" target="_self" title="Atas de Registro de Preço">
+                                                    <p class="hvr-forward" >Atas de Registro de Preço</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/contratacao" rel="" target="_self" title="Contratação Direta">
+                                                    <p class="hvr-forward" >Contratação Direta</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/contrato" rel="" target="_self" title="Contratos">
+                                                    <p class="hvr-forward" >Contratos</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/legislacao" rel="" target="_self" title="Legislação">
+                                                    <p class="hvr-forward" >Legislação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/licitacao" rel="" target="_self" title="Licitação">
+                                                    <p class="hvr-forward" >Licitação</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/noticia/categoria" rel="" target="_self" title="Notícias">
+                                                    <p class="hvr-forward" >Notícias</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/ouvidoria" rel="" target="_self" title="Ouvidoria">
+                                                    <p class="hvr-forward" >Ouvidoria</p>
+                                                </a>
+                                            
+                                                <a href="https://www.aguasdaprata.sp.gov.br/prefeitura/perguntas-frequentes" rel="" target="_self" title="Perguntas Frequentes">
+                                                    <p class="hvr-forward" >Perguntas Frequentes</p>
+                                                </a>
+                                            
+                                                <a href="http://168.227.226.112:5656/Transparencia/" rel="nofollow" target="_blank" title="Sic">
+                                                    <p class="hvr-forward" >Sic</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="col-sm-12 col-md-12 col-lg-6" style="padding: 0px !important">
+                                    <div class="acesso-rodape_v2 font-conteudo-mobile_v2">
+                                        <div class="mostra-conteudo-mobile_v2 container-titulo-cidadao_v2 flex_v2">
+                                            <p>Servidor</p>
+                                        </div>
+                                        <div class="esconde-conteudo-mobile_v2 link-acesso_v2 scrollbar_v2">
+                                                <a href="http://aguasdapratasp.dcfiorilli.com.br:8081/sipweb/trabalhador/login/login.xhtml" rel="nofollow" target="_blank" title="Emissão de Holerites">
+                                                    <p class="hvr-forward" >Emissão de Holerites</p>
+                                                </a>
+                                            
+                                                <a href="https://webmail.aguasdaprata.sp.gov.br" rel="nofollow" target="_blank" title="Webmail">
+                                                    <p class="hvr-forward" >Webmail</p>
+                                                </a>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                      </div>
+                    </div>
+                  
+                  <div class="col-sm-12 col-md-12 col-lg-4" style="padding: 0px !important">
+                    <div class="contato-rodape_v2">
+                      <div class="row alinha-rodape-inf_v2">
+                        <div class="col-lg-12 mostra-horario-fixo_v2" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2 marquee_v2 marquee-hidden">
+                            <div class="marquee_text"><p>Segunda à Sexta-feira, das 8h às 17h.</p></div>
+                            <i class="icon_v2 icon-color-contraste icon_v2-horario-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p>Av. Washington Luiz, 485, Centro<br /><br /><span style="text-align: right; display: block;">CEP: 13890-000</span></p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-endereco-secretaria">
+                              <pre class="conteudo-hidden_v2"></pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p>(19) 3642-1021 </p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-telefone-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <p><a href="mailto:comunicacao@aguasdaprata.sp.gov.br">comunicacao@aguasdaprata.sp.gov.br</a></p>
+                            <i class="icon_v2 icon-color-contraste icon_v2-mail-secretaria">
+                              <pre class="conteudo-hidden_v2">.</pre>
+                            </i>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <a href="https://www.aguasdaprata.sp.gov.br/webmail/" rel="nofollow" title="WebMail" target="_blank" class="container-link-rodape_v2 flex_v2"><p>Webmail</p></a>
+                          </div>
+                        </div>
+                        <div class="col-lg-12" style="padding: 0px !important">
+                          <div class="font-conteudo-mobile_v2 info-contato_v2 flex_v2">
+                            <a href="/fale-conosco/" class="container-link-rodape_v2 flex_v2"><p>Ver Localização</p></a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rede-social-rodape_v2 text-end_v2">
+                          <p>Siga nas redes sociais:</p>
+                          <div class="text-end_v2"><a href="https://www.facebook.com/61590753262177" rel="nofollow" target="_blank" title="Acessar Facebook" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-facebook">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.youtube.com/@prefaguasdaprata" rel="nofollow" target="_blank" title="Acessar YouTube" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-youtube">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a><a href="https://www.instagram.com/prefaguasdaprata/" rel="nofollow" target="_blank" title="Acessar Instagram" class="icon-rede-social_v2">
+                                <i class="icon_v2-social-instagram">
+                                  <pre class="conteudo-hidden_v2">.</pre>
+                                </i>
+                              </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-linkedin">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-pinterest">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-snapchat">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>
+      <a href="#" rel="nofollow" target="_blank" title="Acessar Messenger" class="icon-rede-social_v2 display-none_v2">
+          <i class="icon_v2-social-tiktok">
+          <pre class="conteudo-hidden_v2">.</pre>
+          </i>
+      </a>      
+    </div><div class="conteudo-social_v2">
+                    <a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a><br>
+                    <a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a><br></div><br/><div class="inf-paragrafo_v2 text-center lgpd_bottom">
+          <a href="/lgpd/" rel="" target="_blank" title="Lei Geral de Proteção de Dados">Lei Geral de Proteção de Dados</a>
+          </div>
+      </div></div>
+                  </div>
+                </div>
+        
+                <div id="gototop_v2" class="gototop_v2 hvr-radial-out">
+                  <i class="icon_v2 icon_v2-seta-diario-oficial">
+                    <pre class="conteudo-hidden_v2">.</pre>
+                  </i>
+                </div>
+        
+                <div class="linha-rodape_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                <div class="atualizacao-sistema_v2 center col-md-12 col-lg-12 " style="padding: 0px !important">
+                  <div class="row">
+                    <div class="col-sm-12 col-md-12 col-lg-6">
+                      <p class="font-conteudo-mobile_v2 text-end_v2">
+                        <i class="icon_v2 icon_v2-atualizacao"><label class="conteudo-hidden_v2">.</label></i>
+                        Versão do sistema: 2.0.0 - 27/11/2026
+                      </p>
+                    </div>
+                    <div class="col-sm-12 col-md-12 col-lg-6">
+                      <p class="font-conteudo-mobile_v2 text-start_v2">
+                        <i class="icon_v2 icon_v2-atualizacao2"><label class="conteudo-hidden_v2">.</label></i>
+                        <a href="/atualizacoes-do-portal/page/1/?dataInicial=30%2F11%2F2026&amp;dataFinal=30%2F11%2F2026" title="Atualizações do Portal" style="color: inherit;">Portal atualizado em: 30/11/2026 10:03:08</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="linha-rodape_v2">
+                  <pre class="conteudo-hidden_v2">.</pre>
+                </div>
+                <div class="copyright_v2 col-md-12" style="padding: 0px !important">
+                  <div class="row padding-40_v2"><div class="col-sm-12  col-md-12 col-lg-2 text-start_v2"><pre class="conteudo-hidden_v2">.</pre></div>
+                    <div class="col-sm-12  col-md-12 col-lg-8 text-center cidade">
+                      <p class="font-conteudo-mobile_v2">Copyright 2026 - Prefeitura Municipal  de <cidade id="cidade">Águas da Prata</cidade> - Todos os direitos reservados.</p>
+                    </div>
+                    <div class="col-sm-12  col-md-12 col-lg-2 kingpage_v2 desenvolvidoKingPage">
+                      <a href="https://kingpage.com.br/" rel="nofollow" target="_blank" title="Kingpage: Fábrica de Software"><img src="https://www.aguasdaprata.sp.gov.br/site/imagens/logo-kingpage.png" width="125" height="24" alt="Logo Kingpage: Fábrica de Software" /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </footer>
+          <div class="modal fade" id="modalCaptchaNewsletter" tabindex="-1" role="dialog" aria-labelledby="modalCaptchaNewsletterTitulo" aria-modal="true">
+            <div class="modal-dialog modal-sm" role="document" style="max-width:340px;width:calc(100% - 2rem);margin:1.75rem auto;">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h2 class="modal-title" id="modalCaptchaNewsletterTitulo" style="font-size:1.15rem;">Confirmação de Segurança</h2>
+                </div>
+                <div class="modal-body text-center">
+                  <p>Digite o código da imagem para confirmar seu cadastro.</p>
+                  <img id="imgCaptchaNewsletter" src="" alt="Captcha de segurança" class="img-fluid mb-2" style="max-width:100%;cursor:pointer;" title="Clique para atualizar">
+                  <div id="captchaModalErro" class="alert alert-danger mt-2" style="display:none;"></div>
+                  <input type="text" id="captchaModalInput" class="form-control mt-2" placeholder="Digite o código acima" autocomplete="off" maxlength="10">
+                  <small class="d-block mt-1"><a href="#" id="captchaNewsletterRefresh" style="color:var(--cor-primaria);"><i class="fa fa-refresh"></i> Gerar novo código</a></small>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                  <button type="button" class="btn" id="captchaModalConfirm" style="background-color:var(--cor-primaria);border-color:var(--cor-primaria);">Confirmar Cadastro</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <style>
+              .close{
+                  color: var(--cor-primaria) !important;
+              }
+              #modalCaptchaNewsletter .modal-title {
+                  font-size: 1.15rem !important;
+                  font-weight: 600 !important;
+                  font-family: inherit !important;
+                  letter-spacing: normal !important;
+                  text-transform: none !important;
+              }
+              #modalCaptchaNewsletter .modal-body p,
+              #modalCaptchaNewsletter .modal-body small,
+              #modalCaptchaNewsletter .modal-body a {
+                  font-size: 0.875rem !important;
+                  font-family: inherit !important;
+              }
+              #modalCaptchaNewsletter .modal-body input.form-control {
+                  font-size: 0.875rem !important;
+              }
+              #modalCaptchaNewsletter .btn {
+                  font-size: 0.875rem !important;
+                  font-family: inherit !important;
+              }
+          </style>
+          <div class="modal fade" id="modalGeral" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+						<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+							<div class="modal-content" id="modalGeralContent">
+								<div class="modal-header">
+									<h3 class="modal-title" id="exampleModalLabel"><pre class="conteudo-hidden_v2">.</pre></h3>
+									<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+								</div>
+								<div class="modal-body scroollbar_v2">
+									
+								</div>
+							</div>
+						</div>
+					</div>
+        
+            <script src="/site/js/jquery-v3.3.1.js"></script>
+            <script src="/site2/js/plugins/Marquee/marquee.js"></script>
+            <script src="/site2/js/siteCustom.js?v="></script>
+            <script src="/site2/js/site.js?v=1795796721"></script>
+            <script src="/site2/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+            <script src="/site2/js/enquete.js?v="></script>
+            <script src="/site2/js/plugins/calendario-evento/datepickk.js"></script>
+            <script src="/site2/js/scrollrevealjs.js"></script>
+
+            <script>
+              $(document).on("click", "#modalGeralContent .btn-close", function(){
+                $("#modalGeral").modal("hide");
+              })
+            </script>
+          
+        <div class="message-cookies" data-ds-contraste-auto>
+            <div class="container-termo col-lg-12 col-md-12 col-sm-12">
+                <div class="center col-lg-11 col-md-11 col-sm-11">
+                    <div class="row">
+                        <div class="col-lg-10 col-md-10 col-sm-10">
+                            <p>Prefeitura Municipal  de Águas da Prata - SP.<br />Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa <strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a></strong> 
+                                                        e <strong><a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a></strong>.</p>
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-sm-2">
+                            <a href="javascript:void(0);" class="accepted-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Aceitar</a>
+                            <a href="javascript:void(0);" class="personalized-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Personalizar</a>
+                            <a href="javascript:void(0);" class="rejected-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Rejeitar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-alerta modal-cookies" id="modalCookiesPersonalizar" tabindex="-1" aria-labelledby="modalCookiesPersonalizarLabel" aria-hidden="true" style="z-index: 9999999;">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content container-alerta center">
+                    <div class="modal-header">
+                        <h2>Personalizar Cookies</h2>
+                        <button type="button" class="close close-modal-cookies" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body scroollbar_v2">
+                        <p class="p-cookies"><strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Clique aqui para ver nossas políticas de cookies</a></strong></p>
+                        <p class="p-cookies">Selecione os tipos de cookies que você deseja permitir:</p>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-necessarios" checked disabled>
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies estritamente necessários (sempre ativos)</strong><br>Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site.</span>
+                        </div>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-desempenho">
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies de desempenho</strong><br>Estes cookies coletam informações sobre como os visitantes usam o site, como quais páginas são mais visitadas e se ocorrem erros. Eles nos ajudam a melhorar o desempenho do site e a entender como os usuários interagem com ele. As informações coletadas são agregadas e anônimas.</span>
+                        </div><br>
+                        <button id="salvar-cookies" class="btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="margin: auto">Salvar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SIMULADORES DE CLICK PARA ACESSIBILIDADE -->
+        <a id="gotobody" class="gotobody" href="#primeira-div" rel="" title="Ir para o Topo" style="display: none"></a>
+        <a id="gotomenu" class="gotomenu" href="#main-menu" rel="" title="Ir para o Topo" style="display: none"></a>
+    </div>
+
+        
+    <script type="text/javascript" src="/site/js/jquery-v3.3.1.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/acessibilidade/jbility.js"></script>
+<script type="text/javascript" src="/site/css/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/site/js/mini-plugins.js"></script>
+<script type="text/javascript" src="/site2/js/menu.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/Marquee/marquee.js"></script>
+<script type="text/javascript" src="/site/js/plugins/calendario/dncalendar.js"></script>
+<script type="text/javascript" src="/site/js/ekko-lightbox.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/menu/jquery.smartmenus.js"></script>
+<script type="text/javascript" src="/site/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+<script type="text/javascript" src="/site/js/icones-decorativos.js?v=1.0"></script>
+<script type="text/javascript" src="/site/js/site.js"></script>
+<script type="text/javascript" src="/site/js/siteCustom.js?v="></script>
+<script type="text/javascript" src="/site/js/plugins/tradutor/tradutor.js"></script>
+<script type="text/javascript" src="/site/js/prev-tempo.js"></script>
+<script type="text/javascript" src="/site/js/enquete.js?v="></script>
+<script type="text/javascript" src="/site/js/boletim.js"></script>    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script type="text/javascript" src="/site/js/plugins/timeline/js/timeline.js?v=1795796715"></script><script type="text/javascript" src="/site/js/licitacao.js?v=1795796711"></script><script type="text/javascript" src="/site/js/mascara.js?v=1795796708"></script><script type="text/javascript" src="/site/js/plugins/mask/mask.js?v=1795796716"></script><script type="text/javascript" src="/site/js/tab-servico.js?v=1795796712"></script><script type="text/javascript" src="/site/js/plugins/grid-tab/gridtab.min.js?v=1787242677"></script>
+    
+    
+    
+    <style>
+                            .modal-alerta .buttonDownloadClickImage {
+                                display: none !important;
+                                pointer-events: none !important;
+                            }
+                        </style>
+                <style>
+                    .modal-header{
+                        display: -ms-flexbox;
+                        display: flex;
+                        -ms-flex-align: start;
+                        align-items: flex-start;
+                        -ms-flex-pack: justify;
+                        justify-content: space-between;
+                        padding: 1rem 1rem;
+                        border-bottom: 1px solid #dee2e6;
+                        border-top-left-radius: .3rem;
+                        border-top-right-radius: .3rem;
+                        width: 100%;
+                    }
+                    .modal-body{
+                        font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+                        position: relative;
+                        -ms-flex: 1 1 auto;
+                        flex: 1 1 auto;
+                        padding: 1rem;
+                        width: 100%;
+                    }
+                    .modal-content{
+                        position: relative;
+                        display: -ms-flexbox;
+                        display: flex;
+                        -ms-flex-direction: column;
+                        flex-direction: column;
+                        width: 100%;
+                        pointer-events: auto;
+                        background-color: #fff;
+                        background-clip: padding-box;
+                        border: 1px solid rgba(0,0,0,.2);
+                        border-radius: .3rem;
+                        outline: 0;
+                    }
+                    .modal-dialog-scrollable .modal-body {
+                        overflow-y: auto;
+                    }
+                    .modal-alerta h2, .modal-alerta p{
+                        font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji" !important;
+                        font-size: 1rem !important;
+                        font-weight: 400 !important;
+                        line-height: 1.5 !important;
+                        color: #212529 !important;
+                        text-align: left !important;
+                        margin-top: 0;
+                        margin-bottom: 1rem;
+                    }
+                    .modal-alerta h2{
+                        font-size: 20px !important;
+                    }
+                    .container-termo{
+                        position: fixed !important;
+                    }
+                    .close{
+                        font-size: 1.5rem !important;
+                        font-weight: 700 !important;
+                        line-height: 1 !important;
+                        padding: 1rem 2rem !important;
+                        color: var(--cor-primaria) !important;
+                        text-shadow: 0 1px 0 #fff !important;
+                        opacity: .5 !important;
+                    }
+                    figure figcaption {
+                        font-size: 16px;
+                    }
+                    span.slider.round{
+                        box-sizing: border-box;
+                        border: none;
+                    }
+                    #salvar-cookies{
+                        display: block !important;
+                    }
+                </style>
+                
+            <script type="text/javascript" src="/site/js/plugins/jquery-qrcode/jquery-qrcode.min.js"></script>
+            <script type="text/javascript" src="/site/js/plugins/jquery-pdf/jspdf.min.js"></script>
+            <script>
+                $(document).ready(function() {
+                    $("#generate").click(function(){
+                        $("#modalQrCode").modal("show")
+                        $("#qrcode_v2").empty();
+                        $("#qrcode_v2").qrcode({
+                        size: 300,
+                        text: window.location.href
+                        })
+                    });
+                    $("#printQrCode").click(async function() {
+                        await new Promise(resolve => setTimeout(resolve, 500));
+                    
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        const { jsPDF } = window.jspdf;
+                        const pdf = new jsPDF();
+                    
+                        const qrCodeSize = 180; 
+                        const pageWidth = pdf.internal.pageSize.getWidth();
+                        const pageHeight = pdf.internal.pageSize.getHeight();
+                        const xPos = (pageWidth - qrCodeSize) / 2;
+                        const yPos = (pageHeight - qrCodeSize) / 2;
+                    
+                        pdf.addImage(qrCodeDataUrl, "PNG", xPos, yPos, qrCodeSize, qrCodeSize);
+                    
+                        var pdfBlob = pdf.output("blob");
+                        var pdfUrl = URL.createObjectURL(pdfBlob);
+                        window.open(pdfUrl, "_blank");
+                    });
+                    $("#downloadQrCode").click(function() {
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        var a = document.createElement("a");
+                        a.href = qrCodeDataUrl;
+                        a.download = "qrcode.png";
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                    });
+                })
+            </script>
+            <style>
+                .body_qrCode {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                }
+                .qrcode_button{
+                    width: 100%;
+                    display: flex;
+                    gap: 1rem;
+                    justify-content: center;
+                    margin-top: 15px;
+                }
+            </style>
+        
+                    <div class="modal animated bounceIn modal-qrCode" id="modalQrCode" tabindex="-1" role="dialog" aria-labelledby="modalQrCodeTitle" style="display: none">
+                        <div class="modal-dialog modal-dialog-centered" role="document">
+                            <div class="modal-content container-qrCode center">
+                                <div class="modal-header">
+                                    <h2>QR Code da página atual</h2>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                                    </button>
+                                </div>
+                                <div class="modal-body body_qrCode">
+                                    <div id="qrcode_v2"></div>
+                                    <div class="qrcode_button">
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="printQrCode">Imprimir</button>
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="downloadQrCode">Baixar QR Code</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>        
+            <div class="tema-efeito-balao" id="tema-efeito-balao" data-tema-efeito="campanha" data-tema-id="13" data-tema-cor="#00A6D0" hidden>
+                <button type="button" class="tema-efeito-balao__abrir" data-toggle="modal" data-target="#tema-efeito-modal" aria-haspopup="dialog">
+                    <span class="tema-efeito-balao__titulo">Novembro Azul</span>
+                    <span class="tema-efeito-balao__seta" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><path d="M4.5 2.5 8 6 4.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+            </div>
+            <div class="modal fade tema-efeito-modal" id="tema-efeito-modal" tabindex="-1" role="dialog" aria-labelledby="tema-efeito-modal-titulo" aria-hidden="true" style="display: none">
+                <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title" id="tema-efeito-modal-titulo">Novembro Azul</h2>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body"><p>Novembro Azul promove conscientização sobre cuidados com a saúde masculina. Durante o mês de novembro, diversos prédios e monumentos históricos se iluminam de azul com o objetivo de chamar a atenção para o movimento global de conscientização em prol da saúde do homem.</p></div>
+                    </div>
+                </div>
+            </div>
+            <script src="/site/js/tema-efeito.js?v=1795796708"></script>
+    <!--modal com informações detalhadas dos temas-->
+        
+     <!--modal com informações detalhadas do porque utilizar o player-->
+     <div class="modal animated bounceInDown" id="informa" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-tema" role="document" style="max-width: 991px">
+                <div class="modal-content container-detalhe-tema">
+                    <div class="modal-header">
+                        <h2 class="modal-title" id="exampleModalCenterTitle">O PROBLEMA</h2>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <span>Muitas pessoas no Brasil ficam à margem da informação por dificuldades de visão ou leitura. Entenda o tamanho do público que sua entidade atinge:</span>
+                        <div class="separa-conteudo"></div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>13%</strong></font><strong>&nbsp;&nbsp;DOS BRASILEIROS SÃO IDOSOS</strong></p>
+                                <p>Pessoas acima de 60 anos tendem a ter dificuldade de consumir informação escrita na internet.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>19%</strong></font><strong>&nbsp;&nbsp;TÊM ALGUMA DEFICIÊNCIA VISUAL</strong></p>
+                                <p>Tais como cegueira, visão subnormal ou dificuldade permanente de enxergar, ainda que usando óculos ou lentes.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>25%</strong></font><strong>&nbsp;&nbsp;SÃO SEMI-ANALFABETOS</strong></p>
+                                <p>1 a cada 4 brasileiros são analfabetos ou analfabetos funcionais (aqueles que têm dificuldades para interpretar um texto).</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>30%</strong></font><strong>&nbsp;&nbsp;APRESENTA VISTA CANSADA</strong></p>
+                                <p>A presbiopia causa desinteresse pela leitura, principalmente em telas de celulares e computadores.</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script type="text/javascript" defer src="/site/js/componentes.js?v=1795796708"></script> <!-- Componentes do Design System Kingpage -->
+</body>
+
+</html>
+

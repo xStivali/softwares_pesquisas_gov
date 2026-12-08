@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-ds-tema class="ds-scrollbar">
+
+<head>
+    <meta charset="UTF-8">
+        
+        
+    <meta name="theme-color" content="#004d61">
+
+    <title>Licitação - Processo n º1295-2015 Pregão Presencial nº 037-2015 prestação de serviços técnicos em informática... - Prefeitura Municipal  de Mococa</title>
+                            <meta name="description" content="Licitação da Prefeitura Municipal  de Mococa - Processo n º1295-2015 Pregão Presencial nº 037-2015 prestação de serviços técnicos em informática..." />
+                            <meta name="keywords" content="Processo n º1295-2015 Pregão Presencial nº 037-2015 prestação de serviços técnicos em informática..., licitacao, prefeitura, municipal, mococa, cidade" />
+                <meta property="og:url" content="http://www.mococa.sp.gov.br/licitacao/detalhe/747/processo-n-1295-2015-pregao-presencial-n-037-2015-prestacao-de-servicos-tecnicos-em-informaticasoftware-destinados-ao-departamento-saude/" />
+                <meta property="og:image" content="https://www.mococa.sp.gov.br/admin/globalarq/logo/7f57f703b6b6af7bf7420aca0921132a_reta.png" />
+                <meta property="og:title" content="Prefeitura Municipal de Mococa" />
+                <meta property="og:description" content="Prefeitura Municipal de Mococa" />
+                <meta property="og:site_name" content="Prefeitura Municipal de Mococa" />
+                <meta property="og:type" content="website" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/site/js/plugins/grid-tab/gridtab.css?v=1795796674"><link rel="stylesheet" type="text/css" href="/site/js/plugins/timeline/css/timeline.min.css?v=1787242677">    <!-- Le styles -->
+    <link href="/admin/icones/familia/style.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/bootstrap-4.3.1/css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/normalize.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/cssCustom.css?v=" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/css_v2.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/tradutor/tradutor.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/font/icomoon_v2/style.css?v=1795796675" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/mini-plugins.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/animate.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/ekko-lightbox.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/calendario/dncalendar-skin.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/font/fontawesome/font-awesome.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/menu/sm-core-css.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/menu/sm-clean.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.carousel.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/owlcarousel/owl.theme.default.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/speech.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/js/plugins/acessibilidade/jbility.css?v=1795796674" media="screen" rel="stylesheet" type="text/css">
+<link href="/site/css/boletim-informativo/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/site2/css/boletim.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/admin/globalarq/logo/favicon.webp" rel="shortcut icon" type="image/vnd.microsoft.icon">
+<link href="/site/css/componentes.css?v=1795796672" media="screen" rel="stylesheet" type="text/css">    
+          <script>
+          var _paq = window._paq = window._paq || [];
+          /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+              var u="https://analytics.kingpage.com.br/";
+              _paq.push(['setTrackerUrl', u+'matomo.php']);
+              _paq.push(['setSiteId', '9']);
+              var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+              g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+          })();
+      </script>
+            <link rel="stylesheet" type="text/css" href="/site/css/tema-efeito.css?v=1795796671"></head>
+
+<style>
+     :root {
+        --tamanho-fonte-cidade: 40px;
+                    /*cores que se trocam (prefeitura ou tema ativo, ver $corPrimariaDs acima)*/
+            --cor-primaria: #004d61;
+            --cor-secundaria: #005970;
+            /*ícones da família seguem a cor do site (ou do tema ativo), não a cor fixa da família*/
+            --cor-icon: var(--cor-primaria);
+                /*Design System: componentes ds- seguem a cor da prefeitura*/
+        --ds-tema-cor: #004d61; --ds-tema-cor-texto: #ffffff; --ds-tema-cor-clara: #005970; --ds-tema-cor-faixa: color-mix(in srgb, #004d61 50%, #005970);    }
+            /*Ícones da família na cor do site: a luminosidade é limitada para o contorno preto dos ícones
+      continuar legível em cores muito escuras ou muito claras (o tom é mantido).*/
+    @supports (color: oklch(from red l c h)) {
+        :root {
+            --cor-icon: oklch(from var(--cor-primaria) clamp(0.62, l, 0.85) c h);
+        }
+    }
+    .familia2 span {
+        color: var(--cor-icon);
+    }
+    
+    .img-logo {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/7f57f703b6b6af7bf7420aca0921132a_reta.png);
+        background-size: 100% 100%;
+    }
+
+    .img-logo-rodape {
+        width: 100px;
+        height: 100px;
+        background: url(/admin/globalarq/logo/3e46b0d46891628eebe29f84b239b649.png);
+        background-size: 100% 100%;
+        margin-bottom: 10px;
+    }
+
+    .btn-menu-mobile {
+        background: url('../../../../admin/globalarq/logo/7f57f703b6b6af7bf7420aca0921132a_reta.png') no-repeat;
+        background-size: 50px auto;
+    }
+
+    .caixa-dialogo {
+        background: linear-gradient(rgba(255, 255, 255, .9), rgba(255, 255, 255, .9)), url('../../admin/globalarq/logo/7f57f703b6b6af7bf7420aca0921132a_reta.png') space;
+    }
+</style>
+
+<body>    
+    <!--barra lateral de acessibilidade-->
+    
+                    <div class="ds-topo ds-topo--acessibilidade">
+                        <div class="ds-topo__acessibilidade">
+                            <div class="ds-topo__container" role="toolbar" aria-label="Acessibilidade">
+                                <button type="button" id="increaseFont" class="ds-topo__acesso" title="Aumentar fonte"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-aumentar-fonte"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Aumentar Fonte</span></button>
+                                <button type="button" id="decreaseFont" class="ds-topo__acesso" title="Diminuir fonte"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-diminuir-fonte"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Diminuir Fonte</span></button>
+                                <button type="button" id="resetaFont" class="ds-topo__acesso" title="Fonte normal"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-texto-normal"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Fonte Normal</span></button>
+                                <button type="button" id="contrast" class="ds-topo__acesso" title="Contraste"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-contraste"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Contraste</span></button>
+                                <div class="ds-topo__acesso mostra-atalho" title="Teclas de atalho"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-atalho"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Atalhos</span>
+                                    <div class="caixa-balao caixa-atalho">
+                                        <div class="balao">
+                                            <p><a id="altZ" title="Abrir Caixa de Pesquisa">Alt + Z - Abrir Caixa de Pesquisa</a></p>
+                                            <p><a id="altC" title="Foco no Menu">Alt + C - Foco no Menu</a></p>
+                                            <p><a id="altR" title="Ir para o Rodapé do Site">Alt + R - Ir para o Rodapé do Site</a></p>
+                                            <p><a id="altB" title="Ativar Alto Contraste">Alt + B - Ativar Alto Contraste</a></p>
+                                            <p><a id="altW" title="Aumentar Letra">Alt + W - Aumentar Letra</a></p>
+                                            <p><a id="altS" title="Diminuir Letra">Alt + S - Diminuir Letra</a></p>
+                                            <p><a id="altQ" title="Letra Normal">Alt + Q - Letra Normal</a></p>
+                                            <p><a id="altN" title="Ir para o Conteúdo do Site">Alt + N - Ir para o Conteúdo do Site</a></p>
+                                            <p><a id="altL" title="Abrir Libras">Alt + L - Abrir Libras</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <a class="ds-topo__acesso" rel="" href="/mapa-site/" title="Mapa do site"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-mapa-do-site"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Mapa do site</span></a>
+                                <a class="ds-topo__acesso" target="_blank" rel="nofollow" href="http&#x3A;&#x2F;&#x2F;www.acessoainformacao.gov.br&#x2F;assuntos&#x2F;conheca-seu-direito&#x2F;a-lei-de-acesso-a-informacao" title="Acesso à informação"><span class="ds-topo__acesso-icone" aria-hidden="true"><i class="icon_v2-acessibilidade-acesso-a-informacao"></i></span><span class="ds-topo__acesso-texto" unselectable="on">Acesso à informação</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- INICIO VLIBRAS -->
+                    <div vw class="enabled" data-vlibras-position="R">
+                        <div vw-access-button class="active"></div>
+                        <div vw-plugin-wrapper>
+                            <div class="vw-plugin-top-wrapper"></div>
+                        </div>
+                    </div>
+                    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+                    <script>
+                        new window.VLibras.Widget({
+                            rootPath: "https://vlibras.gov.br/app",
+                            position: (document.querySelector("div[vw]") && document.querySelector("div[vw]").getAttribute("data-vlibras-position")) || "R"
+                        });
+                    </script>
+                    <!-- FIM VLIBRAS -->
+    <div class="container-all">
+        
+                <header class="ds-topo" data-ds-topo>
+                    <div class="ds-topo__info container-atendimento" data-tipo="novembro-azul">
+                        <div class="ds-topo__container">
+                            <ul class="ds-topo__contatos" data-ds-topo-contatos><li class="ds-topo__contato"><button type="button" class="ds-topo__contato-botao" data-ds-topo-contato aria-expanded="true" aria-controls="ds-topo-contato-0" title="Atendimento"><i class="icon_v2-horario-secretaria" aria-hidden="true"></i><span class="ds-visually-hidden">Atendimento</span></button><span class="ds-topo__contato-texto" id="ds-topo-contato-0"><span><span class="ds-topo__contato-conteudo"><span class="ds-topo__contato-rotulo">Atendimento:</span>De Segunda a Sexta das 9:00 às 17:00 Horas</span></span></span></li><li class="ds-topo__contato"><button type="button" class="ds-topo__contato-botao" data-ds-topo-contato aria-expanded="false" aria-controls="ds-topo-contato-1" title="Endereço"><i class="icon_v2-endereco-secretaria" aria-hidden="true"></i><span class="ds-visually-hidden">Endereço</span></button><span class="ds-topo__contato-texto" id="ds-topo-contato-1"><span><span class="ds-topo__contato-conteudo">R. Quinze de Novembro, 360  - Centro</span></span></span></li><li class="ds-topo__contato"><button type="button" class="ds-topo__contato-botao" data-ds-topo-contato aria-expanded="false" aria-controls="ds-topo-contato-2" title="Telefone"><i class="icon_v2-telefone-secretaria" aria-hidden="true"></i><span class="ds-visually-hidden">Telefone</span></button><span class="ds-topo__contato-texto" id="ds-topo-contato-2"><span><span class="ds-topo__contato-conteudo"><a href="tel:1930941600">(19) 3094-1600 </a></span></span></span></li><li class="ds-topo__contato"><button type="button" class="ds-topo__contato-botao" data-ds-topo-contato aria-expanded="false" aria-controls="ds-topo-contato-3" title="E-mail"><i class="icon_v2-mail-secretaria" aria-hidden="true"></i><span class="ds-visually-hidden">E-mail</span></button><span class="ds-topo__contato-texto" id="ds-topo-contato-3"><span><span class="ds-topo__contato-conteudo"><a href="mailto:gabinete&#x40;mococa.sp.gov.br">gabinete@mococa.sp.gov.br</a></span></span></span></li></ul>
+                            <div id="google_translate_element"></div>
+                            <div class="ds-topo__idioma wrapper_linguagem" id="linguagem_desktop">
+                                <div class="container_linguagem">
+                                    <button class="linguagem_button" aria-label="Selecionar idioma" title="Selecionar idioma">
+                                        <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                    </button>
+                                    <div class="linguagem_content animate__fadeIn">
+                                        <div class="linguagem_titulo"><p>Idioma</p></div>
+                                        <button class="linguagem_card" id="pt"><img src="/site/imagens/linguagem/brasil.png" alt="" /><p class="linguagem_selecionada">Português</p></button><button class="linguagem_card" id="en"><img src="/site/imagens/linguagem/estados-unidos.png" alt="" /><p>English</p></button><button class="linguagem_card" id="es"><img src="/site/imagens/linguagem/espanha.png" alt="" /><p>Español</p></button><button class="linguagem_card" id="fr"><img src="/site/imagens/linguagem/franca.png" alt="" /><p>Français</p></button><button class="linguagem_card" id="de"><img src="/site/imagens/linguagem/alemanha.png" alt="" /><p>Deutsch</p></button><button class="linguagem_card" id="it"><img src="/site/imagens/linguagem/italia.png" alt="" /><p>Italiano</p></button>
+                                    </div>
+                                </div>
+                                <span class="ds-topo__idioma-nome" data-ds-topo-idioma-nome translate="no">Português</span>
+                            </div>
+                            <nav class="ds-topo__redes" aria-label="Redes sociais"><a class="ds-topo__rede ds-topo__rede--facebook" href="https&#x3A;&#x2F;&#x2F;www.facebook.com&#x2F;prefeiturademococa&#x2F;" rel="nofollow" target="_blank" title="Acessar Facebook"><svg class="ds-icone-rede" viewBox="95 -1536 864 1664" aria-hidden="true" focusable="false"> <path transform="scale(1 -1)" fill-rule="evenodd" d="M959 1524v-264h-157q-86 0 -116 -36t-30 -108v-189h293l-39 -296h-254v-759h-306v759h-255v296h255v218q0 186 104 288.5t277 102.5q147 0 228 -12z"/> </svg><span class="ds-visually-hidden">Facebook</span></a><a class="ds-topo__rede ds-topo__rede--instagram" href="https&#x3A;&#x2F;&#x2F;www.instagram.com&#x2F;prefeituramococa&#x2F;" rel="nofollow" target="_blank" title="Acessar Instagram"><svg class="ds-icone-rede" viewBox="0 -1408 1536 1536" aria-hidden="true" focusable="false"> <path transform="scale(1 -1)" fill-rule="evenodd" d="M1024 640q0 106 -75 181t-181 75t-181 -75t-75 -181t75 -181t181 -75t181 75t75 181zM1162 640q0 -164 -115 -279t-279 -115t-279 115t-115 279t115 279t279 115t279 -115t115 -279zM1270 1050q0 -38 -27 -65t-65 -27t-65 27t-27 65t27 65t65 27t65 -27t27 -65zM768 1270 q-7 0 -76.5 0.5t-105.5 0t-96.5 -3t-103 -10t-71.5 -18.5q-50 -20 -88 -58t-58 -88q-11 -29 -18.5 -71.5t-10 -103t-3 -96.5t0 -105.5t0.5 -76.5t-0.5 -76.5t0 -105.5t3 -96.5t10 -103t18.5 -71.5q20 -50 58 -88t88 -58q29 -11 71.5 -18.5t103 -10t96.5 -3t105.5 0t76.5 0.5 t76.5 -0.5t105.5 0t96.5 3t103 10t71.5 18.5q50 20 88 58t58 88q11 29 18.5 71.5t10 103t3 96.5t0 105.5t-0.5 76.5t0.5 76.5t0 105.5t-3 96.5t-10 103t-18.5 71.5q-20 50 -58 88t-88 58q-29 11 -71.5 18.5t-103 10t-96.5 3t-105.5 0t-76.5 -0.5zM1536 640q0 -229 -5 -317 q-10 -208 -124 -322t-322 -124q-88 -5 -317 -5t-317 5q-208 10 -322 124t-124 322q-5 88 -5 317t5 317q10 208 124 322t322 124q88 5 317 5t317 -5q208 -10 322 -124t124 -322q5 -88 5 -317z"/> </svg><span class="ds-visually-hidden">Instagram</span></a></nav>
+                        </div>
+                    </div>
+                    <div class="ds-topo__cabecalho">
+                        <div class="ds-topo__container">
+                            <a class="ds-topo__marca" href="https&#x3A;&#x2F;&#x2F;www.mococa.sp.gov.br&#x2F;" rel="" title="Prefeitura&#x20;Municipal&#x20;&#x20;de&#x20;Mococa"><img class="ds-topo__logo" src="/admin/globalarq/logo/7f57f703b6b6af7bf7420aca0921132a_reta.png" alt="Prefeitura&#x20;Municipal&#x20;&#x20;de&#x20;Mococa" /></a>
+                            <div class="ds-topo__servicos">
+                                <button type="button" class="ds-topo__alternar" data-ds-topo-alternar aria-label="Ver a previsão do tempo" title="Ver a previsão do tempo">
+                                    <span class="ds-topo__alternar-icone ds-topo__alternar-icone--clima" aria-hidden="true"></span>
+                                    <span class="ds-topo__alternar-icone ds-topo__alternar-icone--link" aria-hidden="true"></span>
+                                </button>
+                                <div class="ds-topo__painel" data-ds-topo-painel="atalhos"><ul class="ds-topo__atalhos"><li class="ds-topo__atalho container-link-rapido" data-has-sub="false"><a class="ds-topo__atalho-link link-primario-toggle" href="https&#x3A;&#x2F;&#x2F;leideacesso.etransparencia.com.br&#x2F;mococa.prefeitura.sp&#x2F;TDAPortalClient.aspx&#x3F;417" rel="nofollow" target="_blank" title="PORTAL&#x20;DA&#x20;TRANSPAR&#xCA;NCIA"><span class="ds-topo__atalho-icone" aria-hidden="true"><span class="icon-83"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span><span class="path7"></span><span class="path8"></span><span class="path9"></span></span></span><span class="ds-topo__atalho-texto">PORTAL DA TRANSPARÊNCIA</span></a></li><li class="ds-topo__atalho container-link-rapido" data-has-sub="false"><a class="ds-topo__atalho-link link-primario-toggle" href="https&#x3A;&#x2F;&#x2F;mococa-po.mitraonline.com.br&#x2F;&#x23;&#x2F;solicitar-servico-login" rel="nofollow" target="_blank" title="PLANTA&#x20;ON-LINE"><span class="ds-topo__atalho-icone" aria-hidden="true"><span class="icon-199"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span><span class="path7"></span><span class="path8"></span><span class="path9"></span><span class="path10"></span></span></span><span class="ds-topo__atalho-texto">PLANTA ON-LINE</span></a></li><li class="ds-topo__atalho container-link-rapido" data-has-sub="false"><a class="ds-topo__atalho-link link-primario-toggle" href="https&#x3A;&#x2F;&#x2F;www.mococa.sp.gov.br&#x2F;pagina&#x2F;31&#x2F;femuc-2026-regulamento" rel="" target="_self" title="CONECTA&#x20;CIDAD&#xC3;O"><span class="ds-topo__atalho-icone" aria-hidden="true"><span class="icon-61"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span><span class="path7"></span><span class="path8"></span><span class="path9"></span><span class="path10"></span><span class="path11"></span><span class="path12"></span><span class="path13"></span><span class="path14"></span></span></span><span class="ds-topo__atalho-texto">CONECTA CIDADÃO</span></a></li></ul></div>
+                                <div class="ds-topo__painel ds-topo__clima" data-ds-topo-painel="clima" hidden><div class="previsao_tempo">
+                    <div class="container-prev efeito-prev">
+                        <div class="mostraPrev"></div>
+                        <div class="dia">
+                        <div class="alinha-prev">
+                            <div class="semana">
+                                Segu
+                            </div>
+                            <div class="data">
+                                30/11
+                            </div>
+                            </div>
+                            <div class="tempo" data-clima="c" style="background:url(/site/imagens/prev-tempo/clima.png) -4px 4px no-repeat;">
+                            
+                            </div>
+                            <div class="msg-clima">
+                            Chuva
+                            </div>
+                        </div>
+                        <div class="escondePrev">
+                        
+                        <div class="tempMax">
+                            Máx 30&nbsp;°C
+                        </div>
+                        <div class="tempMin">
+                            Min 21&nbsp;°C
+                        </div>
+                        <div class="separaPrevTemp">
+                        
+                        </div>
+                        <div class="umiIndice">                           
+                            <div class="uv">Índice UV</div>
+                            <div class="ico">0.0</div>
+                        </div>
+                        </div>
+                    </div> 
+                    <div class="container-prev separa-dia">
+                        <div class="mostraPrev"></div>
+                        <div class="dia">
+                        <div class="alinha-prev">
+                            <div class="semana">
+                                Terç
+                            </div>
+                            <div class="data">
+                                01/12
+                            </div>
+                            </div>
+                            <div class="tempo" data-clima="c" style="background:url(/site/imagens/prev-tempo/clima.png) -4px 4px no-repeat;">
+                                
+                            </div>
+                            <div class="msg-clima">
+                            Chuva
+                            </div>
+                        </div>
+                        <div class="escondePrev">
+                        
+                        <div class="tempMax">
+                            Máx 30&nbsp;°C
+                        </div>
+                        <div class="tempMin">
+                            Min 21&nbsp;°C
+                        </div>
+                        <div class="separaPrevTemp">
+                        
+                        </div>
+                        <div class="umiIndice">                           
+                            <div class="uv">Índice UV</div>
+                            <div class="ico">0.0</div>
+                        </div>
+                        </div>
+                    </div> 
+                    <div class="container-prev separa-dia">
+                        <div class="mostraPrev"></div>
+                        <div class="dia">
+                            <div class="alinha-prev">
+                            <div class="semana">
+                                Quar
+                            </div>
+                            <div class="data">
+                                02/12
+                            </div>
+                            </div>
+                            <div class="tempo" data-clima="c" style="background:url(/site/imagens/prev-tempo/clima.png) -4px 4px no-repeat;">
+                                
+                            </div>
+                            <div class="msg-clima">
+                            Chuva
+                            </div>
+                        </div>
+                        <div class="escondePrev">
+                        
+                        <div class="tempMax">
+                            Máx 34&nbsp;°C
+                        </div>
+                        <div class="tempMin">
+                            Min 20&nbsp;°C
+                        </div>
+                        <div class="separaPrevTemp">
+                        
+                        </div>
+                        <div class="umiIndice">                           
+                            <div class="uv">Índice UV</div>
+                            <div class="ico">0.0</div>
+                        </div>
+                        </div>
+                    </div> 
+                    <div class="container-prev separa-dia">
+                        <div class="mostraPrev"></div>
+                        <div class="dia">
+                        <div class="alinha-prev">
+                            <div class="semana">
+                                Quin
+                            </div>
+                            <div class="data">
+                                03/12
+                            </div>
+                            </div>
+                            <div class="tempo" data-clima="c" style="background:url(/site/imagens/prev-tempo/clima.png) -4px 4px no-repeat;">
+                                
+                            </div>
+                            <div class="msg-clima">
+                            Chuva
+                            </div>
+                        </div>
+                        <div class="escondePrev">
+                        
+                        <div class="tempMax">
+                            Máx 26&nbsp;°C
+                        </div>
+                        <div class="tempMin">
+                            Min 22&nbsp;°C
+                        </div>
+                        <div class="separaPrevTemp">
+                        
+                        </div>
+                        <div class="umiIndice">                           
+                            <div class="uv">Índice UV</div>
+                            <div class="ico">0.0</div>
+                        </div>
+                        </div>
+                    </div> 
+                    </div> 
+                    </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--menu da versão desktop-->
+                    <div class="ds-topo__menu container-menu menu-fixo">
+                        <div class="menu ds-topo__container ds-topo__menu-linha">
+                            <div class="wrapper_linguagem" style="display: none">
+                                <div class="container_linguagem">
+                                    <button class="linguagem_button" aria-label="Selecionar idioma" title="Selecionar idioma">
+                                        <img src="/site/imagens/linguagem/brasil.png" alt="" />
+                                    </button>
+                                    <div class="linguagem_content animate__fadeIn">
+                                        <div class="linguagem_titulo"><p>Idioma</p></div>
+                                        <button class="linguagem_card" id="pt"><img src="/site/imagens/linguagem/brasil.png" alt="" /><p class="linguagem_selecionada">Português</p></button><button class="linguagem_card" id="en"><img src="/site/imagens/linguagem/estados-unidos.png" alt="" /><p>English</p></button><button class="linguagem_card" id="es"><img src="/site/imagens/linguagem/espanha.png" alt="" /><p>Español</p></button><button class="linguagem_card" id="fr"><img src="/site/imagens/linguagem/franca.png" alt="" /><p>Français</p></button><button class="linguagem_card" id="de"><img src="/site/imagens/linguagem/alemanha.png" alt="" /><p>Deutsch</p></button><button class="linguagem_card" id="it"><img src="/site/imagens/linguagem/italia.png" alt="" /><p>Italiano</p></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <nav id="main-nav" class="greedy" aria-label="Menu principal">
+                                
+                                <div class="btn-menu-mobile" style="background: none;">
+                                    <div id="toggle">
+                                        <div class="one"></div>
+                                        <div class="two"></div>
+                                        <div class="three"></div>
+                                    </div>
+                                    <a href="https&#x3A;&#x2F;&#x2F;www.mococa.sp.gov.br&#x2F;" rel="" title="Prefeitura&#x20;Municipal&#x20;&#x20;de&#x20;Mococa" style="display: inline-block;">
+                                        <img src="/admin/globalarq/logo/7f57f703b6b6af7bf7420aca0921132a_reta.png" alt="Prefeitura&#x20;Municipal&#x20;&#x20;de&#x20;Mococa" style="height: 50px;position: absolute;left: 5px;top: 5px;">
+                                    </a>
+                                </div>
+                                <ul id="main-menu" class="sm sm-clean left links">
+                                    <li class="grupo-menu box-shadow"><a href=Educação target=_self rel="">Institucional</a><ul><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/prefeitura target=_self rel="">Galeria de Prefeitos</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/prefeitura/departamento target=_self rel="">Secretarias</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/guia-da-cidade target=_self rel="">Guia da Cidade</a></li><li class="box-shadow sub-link"><a href=https://turismo.mococa.sp.gov.br/ target=_blank rel="nofollow">Turismo</a></li><li class="grupo-menu box-shadow"><a href=# target=_self rel="">Cadastro Cultura</a><ul><li class="box-shadow sub-link"><a href=https://docs.google.com/forms/d/e/1FAIpQLScJr056dzHFq_MNKNgGePo-tlyhCyu3D-UNvTMgBFBU8U6WOQ/viewform?usp=sf_link target=_blank rel="nofollow">Cadastro Artistas </a></li><li class="box-shadow sub-link"><a href=https://docs.google.com/forms/d/e/1FAIpQLSc1EraQmzR9MSB0p5qmQu7XNeKwVg_Q4zsRiby95rpJKqnEsw/viewform?usp=sf_link target=_blank rel="nofollow">Cadastro Espaços</a></li></ul></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/cidade/hino target=_self rel="">Hino de Mococa</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/cidade target=_self rel="">História do Município</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/prefeitura/telefones target=_blank rel="nofollow">Telefones Úteis</a></li></ul></li><li class="grupo-menu box-shadow"><a href='#' target=_self rel="">Serviços </a><ul><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/mococa/2via_iptu_soap.php target=_self rel="">2ª VIA IPTU 2026</a></li><li class="box-shadow sub-link"><a href=https://protocolo.cidadao.conam.com.br/mococa/ target=_blank rel="nofollow">Consulta e Abertura de Processos</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/guia-da-cidade target=_self rel="">Guia da Cidade</a></li><li class="box-shadow sub-link"><a href=https://ouvidoria.etransparencia.com.br/mococa.sp/wpstartpagenew.aspx target=_self rel="">Ouvidoria</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/10/nota-fiscal-eletronica target=_self rel="">Nota Fiscal Eletrônica</a></li><li class="box-shadow sub-link"><a href=https://empresafacil.conam.com.br/mococa.sp/ target=_blank rel="nofollow">Empresa Fácil</a></li><li class="box-shadow sub-link"><a href=https://portal.cidadao.conam.com.br/mococa/ target=_self rel="">Serviços ao Contribuinte</a></li><li class="box-shadow sub-link"><a href=https://leideacesso.etransparencia.com.br/esic/wp_login.aspx?3530508,1 target=_self rel="">Serviço de Informação ao Cidadão - SIC</a></li><li class="box-shadow sub-link"><a href=https://mococa-po.mitraonline.com.br/#/solicitar-servico-login target=_blank rel="nofollow">Planta On-line</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/35/comunicados-secretaria-de-financas target=_self rel="">COMUNICADOS - SECRETARIA DE FINANÇAS</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/43/fiscais-de-obras-e-postura target=_self rel="">Fiscais de Obras e Postura</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/carta-servico/categoria target=_self rel="">Carta de Serviço</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/conta-publica target=_self rel="">Contas Públicas</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/45/esclarecimentos-sobre-os-criterios-de-calculos-da-taxa-de-obra-e-issqn target=_self rel="">Critérios de cálculos da Taxa de Obra e ISSQN</a></li></ul></li><li class="grupo-menu box-shadow"><a href=/ target=_self rel="">Licitação</a><ul><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/licitacao target=_self rel="">Licitação</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/contratacao target=_self rel="">Contratação Direta</a></li></ul></li><li class="grupo-menu box-shadow"><a href=https://www.mococa.sp.gov.br/pagina/11/transporte-coletivo target=_self rel="">Transparência Pública</a><ul><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/diario-oficial-eletronico target=_blank rel="nofollow">Diário Oficial Eletrônico</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/27/politica-nacional-aldir-blanc-pnab target=_self rel="">Política Nacional Aldir Blanc (PNAB)</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/28/lei-paulo-gustavo target=_self rel="">Lei Paulo Gustavo</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/30/conselho-municipal-de-educacao target=_self rel="">Conselho Municipal de Educação</a></li><li class="box-shadow sub-link"><a href=https://emendas.metabit.com.br/transparencia/pm-mococa target=_blank rel="nofollow">Emendas Parlamentares</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/29/secretaria-de-saude-transparencia target=_self rel="">Secretaria de Saúde - Transparência</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/16/gastos-destinados-ao-enfrentamento-do-coronavirus target=_self rel="">Ações de enfrentamento COVID 19</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/legislacao target=_self rel="">Legislação</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/11/transporte-coletivo target=_blank rel="nofollow">Transporte Coletivo</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/12/tac-e-recomendacoes-do-ministerio-publico target=_self rel="">TAC e Recomendações do Ministério Público</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/22/cartilha-de-arborizacao-urbana target=_self rel="">Resíduos, Coleta de Lixo, Arborização</a></li><li class="box-shadow sub-link"><a href=https://leideacesso.etransparencia.com.br/mococa.prefeitura.sp/TDAPortalClient.aspx?417 target=_blank rel="nofollow">Portal da Transparência </a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/36/reforma-emeb-washington-g-carneiro target=_self rel="">Reforma Emeb Washington G Carneiro</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/33/pdti-plano-diretor-de-tecnologia-da-informacao target=_self rel="">PDTI PLANO DIRETOR TECNOLOGIA DA INFORMAÇÃO</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/40/lgpd target=_self rel="">LGPD</a></li><li class="box-shadow sub-link"><a href= https://pncp.gov.br/app/pca/44763928000101/2026/1 target=_self rel="">Portal Nacional de Compras Públicas</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/42/andamento-de-obras-publicas target=_self rel="">Andamento de Obras Públicas</a></li><li class="box-shadow sub-link"><a href=https://www.mococa.sp.gov.br/pagina/46/lista-de-demanda-da-educacao-infantil-2026 target=_self rel="">Lista de Demanda da Educação Infantil 2026</a></li></ul></li>
+                                </ul>
+                                <button aria-label="Mais itens do menu" title="Mais itens do menu">
+                                    <div id="toggle-btn">
+                                        <div class="menu-icon"></div>
+                                    </div>
+                                </button>
+                                <ul class="hidden-links hidden row"></ul>
+                            </nav>
+                            <form class="ds-topo__busca frmBuscaCompleta" method="get" action="#" role="search">
+                                <label class="ds-visually-hidden" for="ds-topo-busca">Buscar no site</label>
+                                <input class="ds-topo__busca-campo busca buscaCompletaTexto" id="ds-topo-busca" type="text" placeholder="Buscar" autocomplete="off" />
+                                <button class="ds-topo__busca-botao enviar_busca btnBuscaCompleta" id="btnBuscaCompleta" type="button" title="Buscar" aria-label="Buscar"><svg class="ds-topo__busca-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7"/><path d="m15 15 6.5 6.5"/></svg></button>
+                            </form>
+                            <div class="btn_busca_v1">
+                                <form class="frmBuscaCompleta_mobile" method="get" action="#">
+                                    <input class="busca buscaCompletaTexto_mobile" type="text" placeholder="Pesquisar" />
+                                    <input class="enviar_busca btnBuscaCompleta_mobile" type="submit" value="Buscar" />
+                                </form>
+                            </div>
+                            <div class="link-rapido-mobile"><div class="row link-rapido"><div class="col-lg-3 col-md-6 col-sm-6 alinha-center container-link-rapido" data-has-sub="false">
+                                <a href="https://leideacesso.etransparencia.com.br/mococa.prefeitura.sp/TDAPortalClient.aspx?417" rel="nofollow" target="_blank" title="PORTAL DA TRANSPARÊNCIA" class="link-primario-toggle">
+                                    <div class="link-primario muda-cor">
+                                        <div>
+                                            <span class="icon-83"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span><span class="path7"></span><span class="path8"></span><span class="path9"></span></span>
+                                            <p>PORTAL DA TRANSPARÊNCIA</p>
+                                        </div>
+                                    </div>
+                                </a><div class="separa-sub-link"></div></div><div class="col-lg-3 col-md-6 col-sm-6 alinha-center container-link-rapido" data-has-sub="false">
+                                <a href="https://mococa-po.mitraonline.com.br/#/solicitar-servico-login" rel="nofollow" target="_blank" title="PLANTA ON-LINE" class="link-primario-toggle">
+                                    <div class="link-primario muda-cor">
+                                        <div>
+                                            <span class="icon-199"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span><span class="path7"></span><span class="path8"></span><span class="path9"></span><span class="path10"></span></span>
+                                            <p>PLANTA ON-LINE</p>
+                                        </div>
+                                    </div>
+                                </a><div class="separa-sub-link"></div></div><div class="col-lg-3 col-md-6 col-sm-6 alinha-center container-link-rapido" data-has-sub="false">
+                                <a href="https://www.mococa.sp.gov.br/pagina/31/femuc-2026-regulamento" rel="" target="_self" title="CONECTA CIDADÃO" class="link-primario-toggle">
+                                    <div class="link-primario muda-cor">
+                                        <div>
+                                            <span class="icon-61"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span><span class="path6"></span><span class="path7"></span><span class="path8"></span><span class="path9"></span><span class="path10"></span><span class="path11"></span><span class="path12"></span><span class="path13"></span><span class="path14"></span></span>
+                                            <p>CONECTA CIDADÃO</p>
+                                        </div>
+                                    </div>
+                                </a><div class="separa-sub-link"></div></div></div></div>
+                        </div>
+                    </div>
+                </header>
+                
+        <div class="container-conteudo background-cinza padding-padrao">
+    <div class="container-titulo">
+        <h2><span>Licitação</span></h2>
+    </div>
+
+    <div class="center col-md-12 col-lg-12 col-xl-10">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Início</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao">Licitação</a></li>
+                <li class="breadcrumb-item"><a href="/licitacao/categoria/22/pregao-presencial/">Pregão Presencial</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Página Atual</li>
+            </ol>
+        </nav>
+
+        
+        <div class="separa-conteudo"></div>
+        
+        
+                    <strong>Faça o download completo da Licitação: </strong> <a class="ds-action-button ds-action-button--link" target="_blank" title="Gerar Comprovante" href="/licitacao/comprovante/747/pregao-presencial/"><span class="ds-action-button__label">GERAR COMPROVANTE</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></a>
+            <div class="separa-conteudo"></div>
+            <div class="mostra-aba">
+                <dl class="ds-tabs-dl" data-ds-tabs-dl>
+                    <dt>
+                        <div class="icon icon-descricao-dados">
+                            <span class="path1"></span>
+                        </div>
+                        <p class="center">Dados</p>
+                        <div class="seta-servico"></div>
+                    </dt>
+                    <dd>
+                        <section class="ds-speech-reader ds-speech-reader--centro" aria-label="Leitura de conteúdo em voz alta" data-ds-speech-reader data-ds-speech-target=".speak-area" data-ds-speech-scope="parent" data-state="idle"><div class="ds-speech-reader__speaker"><button class="ds-speech-reader__button ds-speech-reader__volume-toggle" type="button" aria-label="Volume: 100%. Ajustar volume" aria-expanded="false" data-ds-speech-volume-toggle><svg class="ds-speech-reader__speaker-icon" viewBox="0 0 40 34" aria-hidden="true" focusable="false"><path d="M1 10h6v14H1zM9 10 21 2q1-.7 1 1v28q0 1-1 .3L9 24z"/><g class="ds-speech-reader__volume-waves" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="ds-speech-reader__volume-wave--low" d="M26 14v6"/><path class="ds-speech-reader__volume-wave--medium" d="M31 9v16"/><path class="ds-speech-reader__volume-wave--high" d="M36 12v10m3-7v4"/></g><path class="ds-speech-reader__volume-muted" d="m28 12 10 10m0-10L28 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="ds-speech-reader__volume-panel" role="group" aria-label="Controle de volume" data-ds-speech-volume-panel hidden><div class="ds-speech-reader__volume-heading"><span>Volume</span><output class="ds-speech-reader__volume-value" aria-hidden="true" data-ds-speech-volume-label>100%</output></div><input class="ds-speech-reader__volume-range" type="range" min="0" max="100" step="1" value="100" aria-label="Volume da leitura" aria-valuetext="100%" data-ds-speech-volume></div></div><div class="ds-speech-reader__track"><button class="ds-speech-reader__button ds-speech-reader__help-toggle" type="button" aria-label="Como usar o leitor de conteúdo" aria-expanded="false" data-ds-speech-help><svg class="ds-speech-reader__help-icon" viewBox="0 0 32 34" aria-hidden="true" focusable="false"><path d="M12 1h9c7 0 10 5 10 14s-6 13-15 13h-1l-5 4c-1 .8-1.5 .3-1.5-.5V28C4 26 2 22 2 15 2 6 5 1 12 1Z"/><path class="ds-speech-reader__question" d="M12.5 12c0-4.5 7-4.5 7 0 0 2.5-3.5 2.5-3.5 5.5m0 4v.1"/></svg></button><div class="ds-speech-reader__play-slot"><button class="ds-speech-reader__button ds-speech-reader__play" type="button" aria-label="Iniciar leitura" aria-pressed="false" data-ds-speech-play><svg class="ds-speech-reader__play-icon" viewBox="0 0 32 34" aria-hidden="true" focusable="false"><path d="M9 3c-1.5-.8-3 .1-3 2v24c0 1.9 1.5 2.8 3 2l21-12c2-1.2 2-3 0-4Z"/></svg><svg class="ds-speech-reader__pause-icon" viewBox="0 0 32 34" aria-hidden="true" focusable="false"><rect x="7" y="4" width="6" height="26" rx="2"/><rect x="20" y="4" width="6" height="26" rx="2"/></svg></button></div><div class="ds-speech-reader__speed"><button class="ds-speech-reader__button ds-speech-reader__speed-toggle" type="button" aria-label="Velocidade da leitura: Normal" aria-expanded="false" data-ds-speech-speed-toggle><span class="ds-speech-reader__speed-text" aria-hidden="true"><span class="ds-speech-reader__speed-label">Velocidade:</span><span class="ds-speech-reader__speed-value" data-ds-speech-speed-label>Normal</span></span><svg class="ds-speech-reader__chevron" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m4 7 6 6 6-6"/></svg></button><select class="ds-speech-reader__select" aria-label="Velocidade da leitura" data-ds-speech-rate hidden><option value="0.75">Lenta</option><option value="1" selected>Normal</option><option value="1.25">Rápida</option><option value="1.5" data-ds-speech-label="1,5×">Muito rápida (1,5×)</option></select><div class="ds-speech-reader__speed-panel" data-ds-speech-speed-panel hidden><span class="ds-speech-reader__speed-heading">Velocidade</span><fieldset class="ds-speech-reader__speed-options"><legend class="ds-visually-hidden">Velocidade da leitura</legend><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="0.75" data-ds-speech-speed-option><span>Lenta</span><span class="ds-speech-reader__speed-multiplier">0,75×</span></label><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="1" data-ds-speech-speed-option checked><span>Normal</span><span class="ds-speech-reader__speed-multiplier">1×</span></label><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="1.25" data-ds-speech-speed-option><span>Rápida</span><span class="ds-speech-reader__speed-multiplier">1,25×</span></label><label class="ds-speech-reader__speed-option"><input class="ds-speech-reader__speed-radio" type="radio" value="1.5" data-ds-speech-speed-option><span>Muito rápida</span><span class="ds-speech-reader__speed-multiplier">1,5×</span></label></fieldset></div></div></div><aside class="ds-speech-reader__help" aria-label="Ajuda do leitor de conteúdo" data-ds-speech-help-panel hidden><strong class="ds-speech-reader__help-title">Ouça o conteúdo</strong>Use o botão central para iniciar a leitura, pausar ou continuar. Clique no alto-falante para ajustar o volume e escolha a velocidade à direita. Para fechar esta ajuda, pressione Escape ou clique fora do controle.</aside><aside class="ds-speech-reader__help ds-speech-reader__help--aviso" role="alert" data-ds-speech-alert hidden></aside><span class="ds-visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-ds-speech-status>Pronto para iniciar a leitura.</span></section>                        <div class="separa-conteudo"></div>
+                        <h3>Modalidade - Pregão Presencial - 37/2015</h3>
+                        <div class="ds-table-group">
+                                                            <div class="ds-table-container" role="region" aria-label="Datas e horários do processo" tabindex="0"><table class="ds-table ds-table--dates">
+                                        <caption class="ds-visually-hidden">Datas e horários do processo</caption>
+                                <thead>
+                                    <tr>
+                                        <th class="ds-table__heading" scope="col">DATA DE CADASTRO | HORÁRIO</th>
+                                        <th class="ds-table__heading" scope="col">DATA DE ACOLHIMENTO | HORÁRIO</th>
+                                        <th class="ds-table__heading" scope="col">DATA DE ABERTURA | HORÁRIO</th>
+                                        <th class="ds-table__heading" scope="col">DATA DA DISPUTA | HORÁRIO</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                                                                        <td class="ds-table__cell">20/07/2015 | 00:00:00</td>
+                                                                                                                                <td class="ds-table__cell">20/07/2015 | 00:00:00</td>
+                                                                                                                            <td class="ds-table__cell">20/07/2015 | 00:00:00</td>
+                                                                                                                            <td class="ds-table__cell">20/07/2015 | 00:00:00</td>
+                                                                            </tr>
+                                </tbody>
+                            </table></div>
+                                                <div class="ds-table-container" role="region" aria-label="Dados e descrição do processo" tabindex="0"><table class="ds-table ds-table--process">
+                                        <caption class="ds-visually-hidden">Dados e descrição do processo</caption>
+                                        <tbody>
+                                            <tr>
+                                                <th class="ds-table__heading" scope="col">N° DO PROCESSO</th>
+                                                <th class="ds-table__heading" scope="col">STATUS</th>
+                                                <th class="ds-table__heading" scope="col">VALOR ESTIMADO</th>
+                                            </tr>
+                                            <tr>
+                                                                                                    <td class="ds-table__cell">1295/2015</td>
+                                                                                                                                                <td class="ds-table__cell"><span class="ds-info ds-info--status ds-info--closed">ENCERRADO</span></td>
+                                                <td class="ds-table__cell speak-area">
+                                                    Não definido                                                </td>
+                                            </tr>
+                                        </tbody>
+                                        <tbody>
+                                            <tr><th class="ds-table__heading" scope="rowgroup" colspan="3">OBJETO</th></tr>
+                                            <tr><td class="ds-table__cell ds-table__cell--description speak-area" colspan="3">Processo n º1295-2015 Pregão Presencial nº 037-2015 prestação de serviços técnicos em informática(Software) destinados ao Departamento Saúde</td></tr>
+                                        </tbody>
+                                        <tbody>
+                                            <tr><th class="ds-table__heading" scope="rowgroup" colspan="3">RESUMO</th></tr>
+                                            <tr><td class="ds-table__cell ds-table__cell--description speak-area" colspan="3">Processo n º1295-2015 Pregão Presencial nº 037-2015 prestação de serviços técnicos em informática(Software) destinados ao Departamento Saúde</td></tr>
+                                        </tbody>
+                                    </table></div>
+                                </div>
+                    </dd>
+
+                    <dt>
+                        <div class="icon icon-arquivos-auxiliares">
+                            <span class="path1"></span>
+                        </div>
+                        <p class="center">Arquivos</p>
+                        <div class="seta-servico"></div>
+                    </dt>
+                    <dd>
+                        <h3>Documentos da Licitação</h3>
+                                                    <div class="ds-table-container ds-table-container--lista"><table class="ds-table ds-table--lista">
+                                <thead>
+                                    <tr>
+                                        <th scope='col'><strong>Data</strong></th>
+                                        <th scope='col'><strong>Nome do documento</strong></th>
+                                        <th scope='col'><strong>Download</strong></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                            <td>20/07/2015</td>
+                                            <td>Edital</td>
+                                            <td class="alinha-center"><a class="ds-action-button ds-action-button--download" href="/licitacao/download/847/" title="Download"><span class="ds-action-button__label">BAIXAR</span><span class="ds-action-button__arrow" aria-hidden="true"><svg class="ds-action-button__icon" viewBox="0 0 20 20" focusable="false"><path d="M10 3v13m-5-5 5 5 5-5"/></svg></span></a></td>
+                                        </tr>
+                                                                    </tbody>
+                            </table></div>
+                                            </dd>
+
+                    
+                    
+                                                        </dl>
+            </div>
+        
+    </div>
+</div>        
+        <div class="ds-home ds-home--rodape"><div class="container-conteudo background-cinza padding-padrao alinha-center" style="order: ;--banner-secundario-proporcao: 1112 / 235;"><div class="center col-md-12 col-lg-12 col-xl-10"></div></div> <div id="calendario" class="container-conteudo background-cinza padding-padrao position-relative subclass-calendario">
+                          <div class="center col-md-12 col-lg-12 col-xl-10">
+                              <div class="row">
+                                  <div class="center col-sm-12 col-md-12 col-lg-8 col-xl-8">
+                                      <div class="container-titulo alinha-left">
+                                          <h2><span class="padding-0">Calendário de Eventos</span></h2>
+                                      </div>
+          
+                                      <div id="dncalendar-container" class="col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                                          <div class="row"></div>
+                                      </div>
+                                      <div class="separa-conteudo-mobile"></div>
+                                  </div>
+                                  <div class="center col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                                      <div class="container-titulo alinha-left">
+                                          <h2><span class="padding-0">Acompanhe-nos</span></h2>
+                                      </div>
+                                      <div class="center alinha-center container-facebook-plugin"><iframe src="https://www.facebook.com/plugins/page.php?href=https://www.facebook.com/prefeiturademococa//&tabs=timeline&width=340&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="340" height="500" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media" loading="lazy"></iframe></div>
+                                  </div>
+                              </div>
+                          </div>
+                      </div><div class="container-conteudo background-cinza padding-padrao">
+                          <div class="center col-md-12 col-lg-12 col-xl-10">
+                              <div class="row">
+                                  <div class="container-subtitulo col-sm-12 col-md-3 col-lg-3 col-xl-3">
+                                      <h2><span>Unidades Fiscais</span></h2>
+                                      <p>Fique por dentro dos índices - <a href="/unidade-fiscal" title="Ver Todas" rel="">ver todas</a></p>
+                                  </div>
+                                  <div class="container-indice col-sm-12 col-md-9 col-lg-9 col-xl-9">
+                                      <div class="row">
+                                          <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                                    <div class="separa-conteudo"></div>
+                                        <div class="sem-resultado center alinha-center">Nenhuma unidade fiscal cadastrada no momento!</div>            
+                                    <div class="separa-conteudo"></div>
+                                </div>
+                                      </div>
+                                  </div>
+                              </div>
+                          </div>
+                      </div></div>
+                <div class="container-parallax ds-parallax container-conteudo background-cinza padding-padrao"></div>
+              <div class="newsletter-container ds-newsletter ds-newsletter--layout-1" style="display: flex">
+                <div class="newsletter-content">
+                    <div class="newsletter-info">
+                        <h2>Newsletter</h2>
+                        <p>Cadastre-se para receber nossas informações.</p>
+                    </div>
+                      <div class="newsletter-form" id="formNewsletter" data-url="/boletim/newsletter/" data-captcha-url="/boletim/captcha-newsletter/"><input type="hidden" name="csrf" value="7f6b55b88174b8c25ac642cbc5adc0e2-498ba595e7cb0c24c9d0e17ecd08a6fc"><div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true"><input type="text" name="_hp_c7f2" id="_hp_c7f2" autocomplete="off" tabindex="-1" value=""></div><input type="email" name="email" id="email" placeholder="Digite&#x20;seu&#x20;e-mail" value=""><input type="hidden" name="captchaNewsletter[id]" id="captchaNewsletterIdHidden" value=""><input type="hidden" name="captchaNewsletter[input]" id="captchaNewsletterInputHidden" value="">
+                        <button title="Cadastro de Email" id="btn_cadastro_email" type="submit">Cadastrar</button>
+                      </div>
+                    <div id="mensagemRetorno"></div>
+                  </div>
+              </div>
+                <div class="container-rodape ds-rodape recebe-tema-rodape" id="rodape" data-ds-contraste-auto>
+                    <div class="conteudo-rodape center col-md-12 col-lg-12 col-xl-10">
+                        <div class="row">
+                            <div class="col-md-6 col-lg-3 col-xl-3 text-atendimento"><a class="link-logo" href="/" title="Prefeitura Municipal  de Mococa">
+                                                  <div class="img-logo-rodape center"></div>
+                                              </a>
+                                              <a class="link-logo" href="/" title="Prefeitura Municipal  de Mococa">
+                                                  <h3>Prefeitura Municipal  de<br />
+                                                      <font>Mococa</font>
+                                                  </h3>
+                                              </a><div class="atualizacaoSistema ds-rodape__juridico"><i>CNPJ: 44.763.928/0001-01</i><i>Razão Social: MUNICÍPIO DE MOCOCA</i><i>Nome Fantasia: PREFEITURA MUNICIPAL DE MOCOCA</i>
+                                </div>
+        
+                                <div class="separa-conteudo-mobile"></div>
+                            </div>
+        
+                            <!--ACESSO RÁPIDO-->
+                            <div class="col-md-6 col-lg-2 col-xl-2">
+                            <h2>CADASTRO CULTURA</h2><ul class="acesso-esconde"><li><a href="https://www.mococa.sp.gov.br/pagina/25/cadastro-cultura" rel="" target="_self" title="Cadastro de Artistas / Espaços Culturais" style="cursor: pointer">Cadastro de Artistas / Espaços Culturais</a></li></ul><div class="separa-conteudo-mobile"></div><div class="separa-conteudo-mobile"></div></div><div class="col-md-6 col-lg-2 col-xl-2">
+                            <h2>Serviços</h2><ul class="acesso-esconde"><li><a href="https://www.mococa.sp.gov.br/contrato" rel="" target="_self" title="Contratos" style="cursor: pointer">Contratos</a></li><li><a href="https://www.mococa.sp.gov.br/diario-oficial-eletronico" rel="" target="_self" title="Diário Oficial Eletrônico" style="cursor: pointer">Diário Oficial Eletrônico</a></li><li><a href="https://www.mococa.sp.gov.br/licitacao" rel="" target="_self" title="Licitação" style="cursor: pointer">Licitação</a></li><li><a href="https://www.mococa.sp.gov.br/pagina/10/nota-fiscal-eletronica" rel="" target="_self" title="Nota Fiscal Eletrônica" style="cursor: pointer">Nota Fiscal Eletrônica</a></li><li><a href="https://ouvidoria.etransparencia.com.br/mococa.sp/wpstartpagenew.aspx" rel="nofollow" target="_blank" title="Ouvidoria" style="cursor: pointer">Ouvidoria</a></li><li><a href="https://leideacesso.etransparencia.com.br/mococa.prefeitura.sp/TDAPortalClient.aspx?417" rel="nofollow" target="_blank" title="Portal da Transparência" style="cursor: pointer">Portal da Transparência</a></li><li><a href="https://leideacesso.etransparencia.com.br/esic/wp_login.aspx?3530508,1" rel="nofollow" target="_blank" title="Serviço de Informação ao Cidadão" style="cursor: pointer">Serviço de Informação ao Cidadão</a></li><li><a href="http://turismo.mococa.sp.gov.br" rel="nofollow" target="_blank" title="Turismo" style="cursor: pointer">Turismo</a></li></ul><div class="separa-conteudo-mobile"></div><div class="separa-conteudo-mobile"></div></div><div class="col-md-6 col-lg-2 col-xl-2">
+                            <h2>Servidor</h2><ul class="acesso-esconde"><li><a href="https://novoportal.conam.com.br/rhmococa/" rel="nofollow" target="_blank" title="Acesse seu Holerite" style="cursor: pointer">Acesse seu Holerite</a></li><li><a href="https://e-gov.betha.com.br/protocolo/01038-162/login.faces" rel="nofollow" target="_blank" title="Gerenciamento de protocolos" style="cursor: pointer">Gerenciamento de protocolos</a></li><li><a href="https://centraldofuncionario.com.br/102220/" rel="nofollow" target="_blank" title="Ponto eletrônico" style="cursor: pointer">Ponto eletrônico</a></li><li><a href="https://www1.consignet.com.br/portal/#!/mococa" rel="nofollow" target="_blank" title="Portal Consignet" style="cursor: pointer">Portal Consignet</a></li><li><a href="https://www.mococa.sp.gov.br/pagina/34/termo-de-adesao-cartao-alimentacao" rel="" target="_self" title="Termo de Adesão Cartão Alimentação" style="cursor: pointer">Termo de Adesão Cartão Alimentação</a></li><li><a href="http://webmail.mococa.sp.gov.br" rel="nofollow" target="_blank" title="Webmail" style="cursor: pointer">Webmail</a></li></ul><div class="separa-conteudo-mobile"></div><div class="separa-conteudo-mobile"></div></div>
+        
+                            <div class="col-md-6 col-lg-3 col-xl-3 ds-rodape__direita">
+                                <div class="separa-conteudo-mobile"></div><ul class="ds-rodape__contatos" data-telefone="&#x28;19&#x29;&#x20;3094-1600&#x20;"><li><span class="ds-rodape__contato-texto" tabindex="0" title="De&#x20;Segunda&#x20;a&#x20;Sexta&#x20;das&#x20;9&#x3A;00&#x20;&#xE0;s&#x20;17&#x3A;00&#x20;Horas"><span class="ds-visually-hidden">Horário de atendimento: </span><span class="ds-rodape__contato-conteudo">De Segunda a Sexta das 9:00 às 17:00 Horas</span></span><span class="ds-rodape__contato-icone" aria-hidden="true"><i class="icon_v2-horario-secretaria"></i></span></li><li><span class="ds-rodape__contato-texto" tabindex="0" title="R.&#x20;Quinze&#x20;de&#x20;Novembro,&#x20;360&#x20;&#x20;-&#x20;Centro&#x20;&#xB7;&#x20;Mococa&#x20;-&#x20;SP,&#x20;CEP&#x20;13730-020"><span class="ds-visually-hidden">Endereço: </span><span class="ds-rodape__contato-conteudo">R. Quinze de Novembro, 360  - Centro · Mococa - SP, CEP 13730-020</span></span><span class="ds-rodape__contato-icone" aria-hidden="true"><i class="icon_v2-endereco-secretaria"></i></span></li><li><span class="ds-rodape__contato-texto" tabindex="0" title="&#x28;19&#x29;&#x20;3094-1600&#x20;"><span class="ds-visually-hidden">Telefone: </span><span class="ds-rodape__contato-conteudo"><a href="tel:1930941600">(19) 3094-1600 </a></span></span><span class="ds-rodape__contato-icone" aria-hidden="true"><i class="icon_v2-telefone-secretaria"></i></span></li><li><span class="ds-rodape__contato-texto" tabindex="0" title="gabinete&#x40;mococa.sp.gov.br"><span class="ds-visually-hidden">E-mail: </span><span class="ds-rodape__contato-conteudo"><a href="mailto:gabinete&#x40;mococa.sp.gov.br">gabinete@mococa.sp.gov.br</a></span></span><span class="ds-rodape__contato-icone" aria-hidden="true"><i class="icon_v2-mail-secretaria"></i></span></li></ul><h2 class="ds-rodape__redes-titulo">Siga nas redes sociais</h2>
+                                <nav class="ds-rodape__redes" aria-label="Redes sociais"><a class="ds-rodape__rede ds-rodape__rede--facebook" href="https&#x3A;&#x2F;&#x2F;www.facebook.com&#x2F;prefeiturademococa&#x2F;" rel="nofollow" target="_blank" title="Acessar Facebook"><svg class="ds-icone-rede" viewBox="95 -1536 864 1664" aria-hidden="true" focusable="false"> <path transform="scale(1 -1)" fill-rule="evenodd" d="M959 1524v-264h-157q-86 0 -116 -36t-30 -108v-189h293l-39 -296h-254v-759h-306v759h-255v296h255v218q0 186 104 288.5t277 102.5q147 0 228 -12z"/> </svg><span class="ds-visually-hidden">Facebook</span></a><a class="ds-rodape__rede ds-rodape__rede--instagram" href="https&#x3A;&#x2F;&#x2F;www.instagram.com&#x2F;prefeituramococa&#x2F;" rel="nofollow" target="_blank" title="Acessar Instagram"><svg class="ds-icone-rede" viewBox="0 -1408 1536 1536" aria-hidden="true" focusable="false"> <path transform="scale(1 -1)" fill-rule="evenodd" d="M1024 640q0 106 -75 181t-181 75t-181 -75t-75 -181t75 -181t181 -75t181 75t75 181zM1162 640q0 -164 -115 -279t-279 -115t-279 115t-115 279t115 279t279 115t279 -115t115 -279zM1270 1050q0 -38 -27 -65t-65 -27t-65 27t-27 65t27 65t65 27t65 -27t27 -65zM768 1270 q-7 0 -76.5 0.5t-105.5 0t-96.5 -3t-103 -10t-71.5 -18.5q-50 -20 -88 -58t-58 -88q-11 -29 -18.5 -71.5t-10 -103t-3 -96.5t0 -105.5t0.5 -76.5t-0.5 -76.5t0 -105.5t3 -96.5t10 -103t18.5 -71.5q20 -50 58 -88t88 -58q29 -11 71.5 -18.5t103 -10t96.5 -3t105.5 0t76.5 0.5 t76.5 -0.5t105.5 0t96.5 3t103 10t71.5 18.5q50 20 88 58t58 88q11 29 18.5 71.5t10 103t3 96.5t0 105.5t-0.5 76.5t0.5 76.5t0 105.5t-3 96.5t-10 103t-18.5 71.5q-20 50 -58 88t-88 58q-29 11 -71.5 18.5t-103 10t-96.5 3t-105.5 0t-76.5 -0.5zM1536 640q0 -229 -5 -317 q-10 -208 -124 -322t-322 -124q-88 -5 -317 -5t-317 5q-208 10 -322 124t-124 322q-5 88 -5 317t5 317q10 208 124 322t322 124q88 5 317 5t317 -5q208 -10 322 -124t124 -322q5 -88 5 -317z"/> </svg><span class="ds-visually-hidden">Instagram</span></a></nav><a class="btn-rodape ds-rodape__localizacao padding-0" href="/fale-conosco/">
+                                    <div class="texto"><span>Ver Localização</span></div>
+                                </a>
+                            </div>
+                        </div>
+                                <nav class="ds-rodape__legal" aria-label="Links institucionais e privacidade">
+                                    <a href="https://www.mococa.sp.gov.br/webmail/" rel="nofollow" title="WebMail" target="_blank">Webmail</a>
+                                    <a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a>
+                                    <a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a>
+                                    <a class="link-cookie" href="/lgpd/" rel="" target="_blank" title="Lei Geral de Proteção de Dados">Lei Geral de Proteção de Dados</a></nav>
+                    <a id="gototop" class="gototop ds-voltar-topo" href="#" rel="" title="Ir para o Topo" data-ds-voltar-topo=".ds-rodape__contatos">
+                        <i class="icon_v2-seta-diario-oficial" aria-hidden="true"></i><span class="ds-visually-hidden">Ir para o topo</span>
+                    </a><div class="atualizacaoSistema center ds-rodape__versao">
+                        <div class="row">
+                            <div class="alinha-right col-md-6">
+                                <p><i class="fa fa-cog" aria-hidden="true"></i> <i>Versão do sistema: 2.0.0 - 27/11/2026</i></p>
+                            </div>
+                            <div class="alinha-left col-md-6">
+                                <p><i class="fa fa-clock-o" aria-hidden="true"></i> <i><a href="/atualizacoes-do-portal/page/1/?dataInicial=27%2F11%2F2026&amp;dataFinal=27%2F11%2F2026" title="Atualizações do Portal" style="color: inherit;">Portal atualizado em: 27/11/2026 16:55:15</a></i></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="copyright ds-rodape__copyright">
+                                    <p>Copyright 2026 - Prefeitura Municipal  de <cidade id="cidade">Mococa</cidade> - Todos os direitos reservados.</p>
+                                    <div class="ds-rodape__assinaturas"><a class="desenvolvidoKingPage" href="https://kingpage.com.br/" rel="nofollow" target="_blank" title="Kingpage: Fábrica de Software"><span class="ds-visually-hidden">Website desenvolvido por: </span><img src="/site/imagens/logo-kingpage.png" alt="Logo Kingpage: Fábrica de Software" /></a>
+                                    </div>
+                                </div>
+                    </div>
+                </div>
+                <div class="ds-side-buttons ds-side-buttons--left ds-botoes-flutuantes"><button class="ds-side-button ds-side-button--qrcode" type="button" aria-label="QR Code" data-ds-side-button="qrcode" id="generate" title="QR Code"><span class="ds-side-button__surface"><svg class="ds-side-button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M1 0h9v9H1ZM3 2v5h5V2ZM15 0h9v9h-9ZM17 2v5h5V2ZM15 14h9v9h-9ZM17 16v5h5v-5Z"/><path d="M4 4h2v2H4ZM18 4h2v2h-2ZM18 18h2v2h-2ZM12 2h2v2h-2ZM11 7h3v4h-3ZM18 9h2v2h-2ZM22 9h2v2h-2ZM2 12h2v2H2ZM7 12h2v4H7ZM5 14h2v2H5ZM11 14h3v2h-3ZM15 12h2v2h-2ZM2 16h2v2H2ZM11 16h5v2h-5ZM5 18h2v3H5ZM9 18h2v5H9ZM2 21h2v2H2ZM7 21h2v2H7ZM11 21h2v2h-2Z"/></svg></span></button><button class="ds-side-button ds-side-button--theme" type="button" data-ds-side-button="theme" aria-label="Novembro&#x20;Azul: soltar a animação" aria-controls="tema-efeito-balao" aria-expanded="false" data-tema-efeito-botao><span class="ds-side-button__surface"><svg class="ds-side-button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 22.5 13.7 10.2C15.6 6.9 15 1.8 12 1.8S8.4 6.9 10.3 10.2L17.5 22.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/></svg></span></button></div>
+              <div class="modal fade" id="modalCaptchaNewsletter" tabindex="-1" role="dialog" aria-labelledby="modalCaptchaNewsletterTitulo" aria-modal="true">
+                <div class="modal-dialog" role="document" style="max-width:440px;width:calc(100% - 2rem);margin:1.75rem auto;">
+                  <style>
+                    /* Botões do DS sem quebrar o texto; se não couberem lado a lado (celular), empilham */
+                    #modalCaptchaNewsletter .modal-footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+                    #modalCaptchaNewsletter .modal-footer > * { margin: 0; }
+                    #modalCaptchaNewsletter .modal-footer .ds-action-button,
+                    #modalCaptchaNewsletter .modal-footer .ds-action-button__label { white-space: nowrap; word-break: normal; overflow-wrap: normal; hyphens: none; }
+                  </style>
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h2 class="modal-title" id="modalCaptchaNewsletterTitulo">Confirmação de Segurança</h2>
+                    </div>
+                    <div class="modal-body text-center">
+                      <p>Digite o código da imagem para confirmar seu cadastro.</p>
+                      <img id="imgCaptchaNewsletter" src="" alt="Captcha de segurança" class="img-fluid mb-2" style="max-width:100%;cursor:pointer;" title="Clique para atualizar">
+                      <div id="captchaModalErro" class="alert alert-danger mt-2" style="display:none;"></div>
+                      <input type="text" id="captchaModalInput" class="form-control mt-2" placeholder="Digite o código acima" autocomplete="off" maxlength="10">
+                      <small class="d-block mt-1"><a href="#" id="captchaNewsletterRefresh" style="color:var(--cor-primaria);"><i class="fa fa-refresh"></i> Gerar novo código</a></small>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="ds-action-button ds-action-button--link ds-action-button--neutral" data-dismiss="modal"><span class="ds-action-button__label">CANCELAR</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></button>
+                      <button type="button" class="ds-action-button ds-action-button--form ds-action-button--register" id="captchaModalConfirm"><span class="ds-action-button__label">CONFIRMAR CADASTRO</span><span class="ds-action-button__arrow" aria-hidden="true"><i class="ds-action-button__icon ds-icone icon_v2-seta-leia-mais ds-icone--girar" aria-hidden="true"></i></span></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                
+        <div class="message-cookies" data-ds-contraste-auto>
+            <div class="container-termo col-lg-12 col-md-12 col-sm-12">
+                <div class="center col-lg-11 col-md-11 col-sm-11">
+                    <div class="row">
+                        <div class="col-lg-10 col-md-10 col-sm-10">
+                            <p>Prefeitura Municipal  de Mococa - SP.<br />Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa <strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Políticas de cookies</a></strong> 
+                                                        e <strong><a class="link-cookie" href="/termos-e-condicoes-gerais-de-uso/" rel="" target="_blank" title="Termos e condições gerais de uso">Termos e condições gerais de uso</a></strong>.</p>
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-sm-2">
+                            <a href="javascript:void(0);" class="accepted-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Aceitar</a>
+                            <a href="javascript:void(0);" class="personalized-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Personalizar</a>
+                            <a href="javascript:void(0);" class="rejected-cookies btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="width: 120px; margin: 5px auto;" rel="nofollow">Rejeitar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-alerta modal-cookies" id="modalCookiesPersonalizar" tabindex="-1" aria-labelledby="modalCookiesPersonalizarLabel" aria-hidden="true" style="z-index: 9999999;">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content container-alerta center">
+                    <div class="modal-header">
+                        <h2>Personalizar Cookies</h2>
+                        <button type="button" class="close close-modal-cookies" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body scroollbar_v2">
+                        <p class="p-cookies"><strong><a class="link-cookie" href="/politicas-de-cookies/" rel="" target="_blank" title="Políticas de cookies">Clique aqui para ver nossas políticas de cookies</a></strong></p>
+                        <p class="p-cookies">Selecione os tipos de cookies que você deseja permitir:</p>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-necessarios" checked disabled>
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies estritamente necessários (sempre ativos)</strong><br>Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site.</span>
+                        </div>
+                        <div class="toggle-container">
+                            <label class="switch">
+                                <input type="checkbox" id="cookies-desempenho">
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="toggle-label"><strong>Cookies de desempenho</strong><br>Estes cookies coletam informações sobre como os visitantes usam o site, como quais páginas são mais visitadas e se ocorrem erros. Eles nos ajudam a melhorar o desempenho do site e a entender como os usuários interagem com ele. As informações coletadas são agregadas e anônimas.</span>
+                        </div><br>
+                        <button id="salvar-cookies" class="btn alinha-centro_v2 btn-primary btn-padrao-termo_v2" style="margin: auto">Salvar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SIMULADORES DE CLICK PARA ACESSIBILIDADE -->
+        <a id="gotobody" class="gotobody" href="#primeira-div" rel="" title="Ir para o Topo" style="display: none"></a>
+        <a id="gotomenu" class="gotomenu" href="#main-menu" rel="" title="Ir para o Topo" style="display: none"></a>
+    </div>
+
+        
+    <script type="text/javascript" src="/site/js/jquery-v3.3.1.js"></script>
+<script type="text/javascript" src="/site/js/plugins/acessibilidade/jbility.js"></script>
+<script type="text/javascript" src="/site/css/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/site/js/mini-plugins.js"></script>
+<script type="text/javascript" src="/site/js/menu.js"></script>
+<script type="text/javascript" src="/site2/js/plugins/Marquee/marquee.js"></script>
+<script type="text/javascript" src="/site/js/plugins/calendario/dncalendar.js"></script>
+<script type="text/javascript" src="/site/js/ekko-lightbox.js"></script>
+<script type="text/javascript" src="/site/js/plugins/menu/jquery.smartmenus.js"></script>
+<script type="text/javascript" src="/site/js/plugins/owlcarousel/owl.carousel.min.js"></script>
+<script type="text/javascript" src="/site/js/icones-decorativos.js?v=1.0"></script>
+<script type="text/javascript" src="/site/js/site.js"></script>
+<script type="text/javascript" src="/site/js/siteCustom.js?v="></script>
+<script type="text/javascript" src="/site/js/plugins/tradutor/tradutor.js"></script>
+<script type="text/javascript" src="/site/js/prev-tempo.js"></script>
+<script type="text/javascript" src="/site/js/enquete.js?v="></script>
+<script type="text/javascript" src="/site/js/boletim.js"></script>    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script type="text/javascript" src="/site/js/plugins/timeline/js/timeline.js?v=1795796715"></script><script type="text/javascript" src="/site/js/licitacao.js?v=1795796711"></script><script type="text/javascript" src="/site/js/mascara.js?v=1795796708"></script><script type="text/javascript" src="/site/js/plugins/mask/mask.js?v=1795796716"></script><script type="text/javascript" src="/site/js/tab-servico.js?v=1795796712"></script><script type="text/javascript" src="/site/js/plugins/grid-tab/gridtab.min.js?v=1787242677"></script>
+    
+    
+                
+    <style>
+                            .modal-alerta .buttonDownloadClickImage {
+                                display: none !important;
+                                pointer-events: none !important;
+                            }
+                        </style>    
+            <script type="text/javascript" src="/site/js/plugins/jquery-qrcode/jquery-qrcode.min.js"></script>
+            <script type="text/javascript" src="/site/js/plugins/jquery-pdf/jspdf.min.js"></script>
+            <script>
+                $(document).ready(function() {
+                    $("#generate").click(function(){
+                        $("#modalQrCode").modal("show")
+                        $("#qrcode_v2").empty();
+                        $("#qrcode_v2").qrcode({
+                        size: 300,
+                        text: window.location.href
+                        })
+                    });
+                    $("#printQrCode").click(async function() {
+                        await new Promise(resolve => setTimeout(resolve, 500));
+                    
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        const { jsPDF } = window.jspdf;
+                        const pdf = new jsPDF();
+                    
+                        const qrCodeSize = 180; 
+                        const pageWidth = pdf.internal.pageSize.getWidth();
+                        const pageHeight = pdf.internal.pageSize.getHeight();
+                        const xPos = (pageWidth - qrCodeSize) / 2;
+                        const yPos = (pageHeight - qrCodeSize) / 2;
+                    
+                        pdf.addImage(qrCodeDataUrl, "PNG", xPos, yPos, qrCodeSize, qrCodeSize);
+                    
+                        var pdfBlob = pdf.output("blob");
+                        var pdfUrl = URL.createObjectURL(pdfBlob);
+                        window.open(pdfUrl, "_blank");
+                    });
+                    $("#downloadQrCode").click(function() {
+                        var qrCodeElement = document.getElementById("qrcode_v2").getElementsByTagName("canvas")[0];
+                        var qrCodeDataUrl = qrCodeElement.toDataURL("image/png");
+                    
+                        var a = document.createElement("a");
+                        a.href = qrCodeDataUrl;
+                        a.download = "qrcode.png";
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                    });
+                })
+            </script>
+            <style>
+                .body_qrCode {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                }
+                .qrcode_button{
+                    width: 100%;
+                    display: flex;
+                    gap: 1rem;
+                    justify-content: center;
+                    margin-top: 15px;
+                }
+            </style>
+        
+                    <div class="modal animated bounceIn modal-qrCode" id="modalQrCode" tabindex="-1" role="dialog" aria-labelledby="modalQrCodeTitle" style="display: none">
+                        <div class="modal-dialog modal-dialog-centered" role="document">
+                            <div class="modal-content container-qrCode center">
+                                <div class="modal-header">
+                                    <h2>QR Code da página atual</h2>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                                    </button>
+                                </div>
+                                <div class="modal-body body_qrCode">
+                                    <div id="qrcode_v2"></div>
+                                    <div class="qrcode_button">
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="printQrCode">Imprimir</button>
+                                        <button class="btn_busca btn btn-primary btn-background-2_v2 btn-padrao" id="downloadQrCode">Baixar QR Code</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>        
+            <div class="tema-efeito-balao" id="tema-efeito-balao" data-tema-efeito="campanha" data-tema-id="13" data-tema-cor="#00A6D0" hidden>
+                <button type="button" class="tema-efeito-balao__abrir" data-toggle="modal" data-target="#tema-efeito-modal" aria-haspopup="dialog">
+                    <span class="tema-efeito-balao__titulo">Novembro Azul</span>
+                    <span class="tema-efeito-balao__seta" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><path d="M4.5 2.5 8 6 4.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+            </div>
+            <div class="modal fade tema-efeito-modal" id="tema-efeito-modal" tabindex="-1" role="dialog" aria-labelledby="tema-efeito-modal-titulo" aria-hidden="true" style="display: none">
+                <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2 class="modal-title" id="tema-efeito-modal-titulo">Novembro Azul</h2>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body"><p>Novembro Azul promove conscientização sobre cuidados com a saúde masculina. Durante o mês de novembro, diversos prédios e monumentos históricos se iluminam de azul com o objetivo de chamar a atenção para o movimento global de conscientização em prol da saúde do homem.</p></div>
+                    </div>
+                </div>
+            </div>
+            <script src="/site/js/tema-efeito.js?v=1795796708"></script>
+    <!--modal com informações detalhadas dos temas-->
+        
+     <!--modal com informações detalhadas do porque utilizar o player-->
+     <div class="modal animated bounceInDown" id="informa" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-tema" role="document" style="max-width: 991px">
+                <div class="modal-content container-detalhe-tema">
+                    <div class="modal-header">
+                        <h2 class="modal-title" id="exampleModalCenterTitle">O PROBLEMA</h2>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i class="fa fa-times" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <span>Muitas pessoas no Brasil ficam à margem da informação por dificuldades de visão ou leitura. Entenda o tamanho do público que sua entidade atinge:</span>
+                        <div class="separa-conteudo"></div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>13%</strong></font><strong>&nbsp;&nbsp;DOS BRASILEIROS SÃO IDOSOS</strong></p>
+                                <p>Pessoas acima de 60 anos tendem a ter dificuldade de consumir informação escrita na internet.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>19%</strong></font><strong>&nbsp;&nbsp;TÊM ALGUMA DEFICIÊNCIA VISUAL</strong></p>
+                                <p>Tais como cegueira, visão subnormal ou dificuldade permanente de enxergar, ainda que usando óculos ou lentes.</p>
+                                <div class="separa-conteudo"></div>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>25%</strong></font><strong>&nbsp;&nbsp;SÃO SEMI-ANALFABETOS</strong></p>
+                                <p>1 a cada 4 brasileiros são analfabetos ou analfabetos funcionais (aqueles que têm dificuldades para interpretar um texto).</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                            <div class="col-lg-6">
+                                <p style="line-height: 30px; color: var(--cor-primaria)"><font style="font-size: 35px;"><strong>30%</strong></font><strong>&nbsp;&nbsp;APRESENTA VISTA CANSADA</strong></p>
+                                <p>A presbiopia causa desinteresse pela leitura, principalmente em telas de celulares e computadores.</p>
+                                <div class="separa-conteudo"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script type="text/javascript" defer src="/site/js/componentes.js?v=1795796708"></script> <!-- Componentes do Design System Kingpage -->
+</body>
+
+</html>
+

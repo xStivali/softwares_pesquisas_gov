@@ -1,0 +1,316 @@
+{
+  "url": "https://www.aguai.sp.gov.br/licitacoes",
+  "links": [
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-76",
+      "Aberto Contratação Direta Aquisição de unidade de imagem para impressora para utilização na Secretaria de Negócios Jurídicos."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-75",
+      "Aberto Contratação Direta Contratação De Empresa Especializada Para Locação De Concentradores De Oxigênio."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/aviso-de-contratacao-direta",
+      "Aberto Aviso de Contratação Direta Aquisição de utensílios e materiais de copa e cozinha para atender às necessidades das unidades escolares da Rede Municipal de Ensino e da Secretaria Municipal de Educação."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/aviso-de-contratacao-direta-1",
+      "Aberto Aviso de Contratação Direta Aquisição de mobiliários, eletrodomésticos e equipamentos diversos destinados a atender às necessidades das Creches Municipais e da Secretaria Municipal de Educação."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-73",
+      "Encerrado Contratação Direta Aquisição de troféus destinados à premiação das equipes e participantes dos Campeonatos Municipais de Futebol de Campo e Futsal, nas categorias Série Ouro e Série Prata, para atender as demandas Coordenadoria de Esportes – SMEEC."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-63",
+      "Encerrado Contratação Direta Contratação de empresa especializada em prestação de serviço de manutenção corretiva em Autoclave."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-74",
+      "Encerrado Contratação Direta Aquisição de Contratação de empresa especializada em prestação de serviço de fornecimento de kit de internet via satélite Starlink Mini, destinado à mobilidade terrestre, incluindo todos os equipamentos e acessórios necessários, instalação, configuração, ativação e prestação continuada do serviço de conexão à internet por meio de plano de assinatura Starlink com franquia mensal de 500 GB (quinhentos gigabytes), na modalidade veicular, pelo prazo de 24 (vinte e quatro) meses."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-71",
+      "Encerrado Contratação Direta Aquisição de materiais destinados à adequação e melhoria dos ambientes hospitalares."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-72",
+      "Encerrado Contratação Direta Aquisição de cortinas persianas com instalação."
+    ],
+    [
+      "https://www.aguai.sp.gov.br/licitacoes/contratacao-direta-65",
+      "Encerrado Contratação Direta Contratação de empresa especializada em prestação de serviço de manutenção preventiva e instalação em Aparelhos de Ar Condicionado no prédio da Coordenadoria Municipal de Esportes."
+    ]
+  ],
+  "forms": [
+    [
+      "form",
+      {
+        "method": "post",
+        "id": "search-form",
+        "class": "search-box",
+        "action": "/pesquisar"
+      }
+    ],
+    [
+      "input",
+      {
+        "id": "busca",
+        "type": "search",
+        "name": "q",
+        "value": "",
+        "placeholder": "Digite a sua busca",
+        "required": "",
+        "minlength": "3",
+        "maxlength": "40",
+        "title": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "id": "g-recaptcha-response01",
+        "name": "g-recaptcha-response"
+      }
+    ],
+    [
+      "select",
+      {
+        "class": "pagination__select",
+        "onchange": "goto(this.value);",
+        "title": "Selecionar página",
+        "aria-label": "Selecionar página"
+      }
+    ],
+    [
+      "option",
+      {
+        "selected": "selected"
+      }
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "option",
+      {}
+    ],
+    [
+      "form",
+      {
+        "action": "/licitacoes",
+        "method": "get"
+      }
+    ],
+    [
+      "input",
+      {
+        "id": "anexos",
+        "type": "checkbox",
+        "checked": null,
+        "data-toggle": ""
+      }
+    ],
+    [
+      "select",
+      {
+        "name": "modalidade"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": ""
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Concorrência Eletrônica"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Contratação Direta"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Credenciamento"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Leilão"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Pregão Eletrônico"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "objeto",
+        "placeholder": "Objeto"
+      }
+    ],
+    [
+      "select",
+      {
+        "name": "status"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": ""
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Aberto"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Anulado"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Concluído"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Em análise"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Encerrado"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Fracassado"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Julgado"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "Suspenso"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "dia",
+        "data-mask": "numero",
+        "placeholder": "Dia",
+        "maxlength": "2",
+        "inputmode": "numeric"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "mes",
+        "data-mask": "numero",
+        "placeholder": "Mês",
+        "maxlength": "2",
+        "inputmode": "numeric"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "ano",
+        "data-mask": "numero",
+        "placeholder": "Ano",
+        "maxlength": "4",
+        "inputmode": "numeric"
+      }
+    ],
+    [
+      "form",
+      {
+        "method": "post",
+        "id": "search-form",
+        "class": "search-box",
+        "action": "/pesquisar"
+      }
+    ],
+    [
+      "input",
+      {
+        "id": "busca",
+        "type": "search",
+        "name": "q",
+        "value": "",
+        "placeholder": "Digite a sua busca",
+        "required": "",
+        "minlength": "3",
+        "maxlength": "40",
+        "title": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "id": "g-recaptcha-response01",
+        "name": "g-recaptcha-response"
+      }
+    ]
+  ],
+  "text": " Licitações - Prefeitura de Aguaí Telefones úteis Perguntas frequentes Ir para o conteúdo Ir para o menu Ir para a busca Ir para o rodapé Boa tarde, Aguaí segunda-feira, 30 de novembro de 2026 Pesquisar: Buscar Assuntos em alta IPTU 2026 Diário Oficial Vagas em creche WebMail Ouvidoria Vagas de Emprego Espaço do Cidadão Emitir 2ª via do IPTU Pesquisa de Satisfação Cadastro de Comerciantes Vagas de Emprego Protocolo Online Serviços de Zeladoria Telefones Úteis Unidade de Saúde Vagas em Creche Diário Oficial Editais Culturais Secretarias Imprensa Notícias Contato Comunicados Cidade História Brasão e Bandeira Conheça Aguaí Serviços Protocolo Online Serviços Online Carta de Serviços Telefones Úteis Assistência Social Engenharia Junta Militar Pat Procon Sebrae Via Rápida Unidades Básicas de Saúde Vigilância e ccz Governamental Transparência Plano Anual de Contratações Processos Licitatórios Chamamentos Públicos Credenciamento Convênios Servidor Sei Cidades WebMail Sistemas de Chamados Suporte técnico Acesso a Informação Ouvidoria e-Sic Perguntas Frequentes Boletim Coronavírus Diário Oficial Aldir Blanc Concursos Concursos e Processos Seletivos Terceirizados Estagiários Nomeações Início Licitações Licitações Aberto Contratação Direta Aquisição de unidade de imagem para impressora para utilização na Secretaria de Negócios Jurídicos. Aberto Contratação Direta Contratação De Empresa Especializada Para Locação De Concentradores De Oxigênio. Aberto Aviso de Contratação Direta Aquisição de utensílios e materiais de copa e cozinha para atender às necessidades das unidades escolares da Rede Municipal de Ensino e da Secretaria Municipal de Educação. Aberto Aviso de Contratação Direta Aquisição de mobiliários, eletrodomésticos e equipamentos diversos destinados a atender às necessidades das Creches Municipais e da Secretaria Municipal de Educação. Encerrado Contratação Direta Aquisição de troféus destinados à premiação das equipes e participantes dos Campeonatos Municipais de Futebol de Campo e Futsal, nas categorias Série Ouro e Série Prata, para atender as demandas Coordenadoria de Esportes – SMEEC. Encerrado Contratação Direta Contratação de empresa especializada em prestação de serviço de manutenção corretiva em Autoclave. Encerrado Contratação Direta Aquisição de Contratação de empresa especializada em prestação de serviço de fornecimento de kit de internet via satélite Starlink Mini, destinado à mobilidade terrestre, incluindo todos os equipamentos e acessórios necessários, instalação, configuração, ativação e prestação continuada do serviço de conexão à internet por meio de plano de assinatura Starlink com franquia mensal de 500 GB (quinhentos gigabytes), na modalidade veicular, pelo prazo de 24 (vinte e quatro) meses. Encerrado Contratação Direta Aquisição de materiais destinados à adequação e melhoria dos ambientes hospitalares. Encerrado Contratação Direta Aquisição de cortinas persianas com instalação. Encerrado Contratação Direta Contratação de empresa especializada em prestação de serviço de manutenção preventiva e instalação em Aparelhos de Ar Condicionado no prédio da Coordenadoria Municipal de Esportes. 1 2 3 4 5 6 7 8 9 / 9 Filtrar Licitações Modalidade Concorrência Eletrônica Contratação Direta Credenciamento Leilão Pregão Eletrônico Situação Aberto Anulado Concluído Em análise Encerrado Fracassado Julgado Suspenso Pesquisar Pesquisar: Av. Olinda Silveira Cruz Braga, 215 Aguaí/SP - CEP: 13860-000 (19) 3653-7100 Seg a sex, das 8h às 17h [email protected] O Portal da Prefeitura utiliza cookies para melhorar a sua experiência, de acordo com a nossa Política de Privacidade , ao continuar navegando, você concorda com estas condições. Continuar Seu navegador não suporta Javascript"
+}

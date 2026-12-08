@@ -1,0 +1,615 @@
+{
+  "url": "https://pocosdecaldas.mg.gov.br/?s=software",
+  "forms": [
+    [
+      "form",
+      {
+        "action": "https://pocosdecaldas.mg.gov.br/"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "s",
+        "placeholder": "Digite a sua procura"
+      }
+    ],
+    [
+      "form",
+      {
+        "action": "https://pocosdecaldas.mg.gov.br/",
+        "class": "search-form"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "class": "form-control",
+        "name": "s",
+        "autocomplete": "off",
+        "id": "search",
+        "placeholder": "Pesquise por..."
+      }
+    ],
+    [
+      "form",
+      {
+        "method": "get",
+        "action": "https://pocosdecaldas.mg.gov.br/",
+        "class": "busca-filtros-form",
+        "id": "form-busca-filtros"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "s",
+        "value": "software"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "name": "f_transparencia",
+        "value": "1",
+        "onchange": "this.form.submit();"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "name": "f_paginas",
+        "value": "1",
+        "onchange": "this.form.submit();"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "name": "f_noticias",
+        "id": "checkbox-noticias",
+        "value": "1"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "f_categoria_noticias",
+        "id": "input-f-categoria-noticias",
+        "value": "",
+        "disabled": null
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "id": "input-buscar-categoria",
+        "placeholder": "Buscar categoria...",
+        "autocomplete": "off"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "150-anos",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "acessibilidade",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "administracao",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "aeroporto",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "assistencia-social",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "autarquia",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "autarquia-municipal-de-ensino",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "carnaval",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "cidade",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "clima",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "comunicacao",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "controladoria-geral",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "controle-interno",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "covid-19",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "cultura",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "defesa-civil",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "defesa-social",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "desenvolvimento-economico",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "dmae",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "dme",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "educacao",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "esportes",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "fazenda",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "feriado",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "fila-zero",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "fomento-agropecuario",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "gestao-financeira",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "governo",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "guarda-civil-municipal",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "habitacao",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "janeiro-roxo",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "jardim-botanico",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "meio-ambiente-e-sustentabilidade",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "mobilidade",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "natal",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "novembro-azul",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "obras",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "outubro-rosa",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "patrimonio-historico",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "planejamento",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "planejamento-e-desenvolvimento-urbano",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "privados",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "procon",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "procuradoria",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "procuradoria-geral-do-municipio",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "saude",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "seguranca",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "seguranca-alimentar",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "seguranca-publica-e-mobilidade-urbana",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "servicos-publicos",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "transito",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "turismo",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "urgencia",
+        "class": "chk-cat-item"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "value": "vacinacao",
+        "class": "chk-cat-item"
+      }
+    ]
+  ],
+  "links": [
+    [
+      "https://sistemas.pocosdecaldas.mg.gov.br/portal/transparencia?folder=transparencia-casa-dos-conselhos-8s098f",
+      "Casa dos Conselhos"
+    ],
+    [
+      "https://sistemas.pocosdecaldas.mg.gov.br/portal/feature/diario-oficial/(inline:item/diario-oficial-diario-oficial-7el9s9)",
+      "Diário Oficial Eletrônico do Município"
+    ],
+    [
+      "https://servicos.pocosdecaldas.mg.gov.br/ouvidoria",
+      "Solicitações – Reclamações"
+    ],
+    [
+      "https://sistemas.pocosdecaldas.mg.gov.br/GRP/login",
+      "Área do servidor"
+    ],
+    [
+      "https://sistemas.pocosdecaldas.mg.gov.br/portal/transparencia?folder=transparencia-casa-dos-conselhos-8s098f",
+      "Casa dos Conselhos"
+    ],
+    [
+      "https://sistemas.pocosdecaldas.mg.gov.br/portal/feature/diario-oficial/(inline:item/diario-oficial-diario-oficial-7el9s9)",
+      "Diário Oficial Eletrônico do Município"
+    ],
+    [
+      "https://servicos.pocosdecaldas.mg.gov.br/ouvidoria",
+      "Solicitações – Reclamações"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/educacao-disponibiliza-referencias-para-aquisicao-de-equipamentos-do-pdde-educacao-conectada/",
+      "A Secretaria Municipal de Educação de Poços de Caldas, por meio da Divisão de Tecnologias, informa que já está disponível o documento com sugestões e especificações técnicas de equipamentos para aquisição com recursos do Programa Dinheiro Direto na Escola (PDDE), Módulo Educação Conectada. O gerente da Seção de Software da Divisão de Tecnologias da SME, […]"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-sistema-do-procon-indisponivel/",
+      "Prefeitura informa: sistema do Procon indisponível"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-sistema-do-procon-indisponivel/",
+      "O ProConsumidor, sistema nacional utilizado pelo Procon de Poços de Caldas para atendimento, está instável desde segunda-feira (29). Nesta quinta-feira (2), o sistema encontra-se totalmente indisponível em todo o país, impossibilitando a realização de atendimentos e consultas. De acordo com o Ministério da Justiça, órgão responsável pela gestão do sistema junto à Secretaria Nacional de […]"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-e-mail-institucional-da-secretaria-municipal-de-educacao/",
+      "A Prefeitura informa que a Seção de Software da Secretaria Municipal de Educação é a nova responsável pelo suporte técnico do e-mail institucional, serviço exclusivo para os servidores lotados na secretaria. Para garantir um atendimento mais ágil, seguro e eficiente, os procedimentos para redefinição de senha e cadastro de novas contas foram centralizados em formulários […]"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-sistema-do-procon-apresenta-instabilidade/",
+      "Prefeitura Informa: sistema do Procon apresenta instabilidade"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-sistema-do-procon-apresenta-instabilidade/",
+      "A Prefeitura informa que o sistema ProConsumidor, utilizado pelo Procon municipal para o registro e gerenciamento de atendimentos, está enfrentando instabilidades devido a limitações de capacidade. A sobrecarga tem provocado quedas frequentes, comprometendo especialmente a criação de novos registros. Desde o dia 3 de abril, o sistema não registrava ocorrências, porém, no dia de hoje […]"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-problemas-no-sistema-proconsumidor-interferem-nos-atendimentos-do-procon/",
+      "Prefeitura Informa: Problemas no Sistema ProConsumidor interferem nos Atendimentos do Procon"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-informa-problemas-no-sistema-proconsumidor-interferem-nos-atendimentos-do-procon/",
+      "A Prefeitura informa que o sistema ProConsumidor, utilizado pelo Procon para registrar e gerenciar atendimentos, está enfrentando sérios problemas de capacidade. Isso tem causado colapsos frequentes, prejudicando o pleno funcionamento do sistema, especialmente na criação de novos atendimentos. A direção do Procon já entrou em contato com os responsáveis pelo sistema e foi informada de […]"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/page/2/?s=software",
+      "2"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/page/3/?s=software",
+      "3"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/page/4/?s=software",
+      "4"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/page/5/?s=software",
+      "5"
+    ],
+    [
+      "https://pocosdecaldas.mg.gov.br/page/2/?s=software",
+      "»"
+    ]
+  ],
+  "text": " Prefeitura de Poços de Caldas Mapa do Site × A Prefeitura Administração Regional Regional Sul Regional Oeste Regional Leste Autarquias e Empresas Públicas DMAE DME Água Mineral Poços de Caldas Fundação Jardim Botânico IASM Administradores Prefeito Vice-prefeito Casa dos Conselhos Secretarias Municipais A Cidade Perfil Vegetação Relevo Plano Diretor Perfil Regional IDH Economia Demografia Artesanato e culinária Clima Infraestrutura Agricultura Água e esgoto Comércio e Serviços Cultura Comunicação Energia Educação Empregos Indústrias Pecuária Saúde Segurança Transporte Conheça Poços de Caldas História Bandeira Brasão Cidades Irmãs Hino Turismo Centros Culturais e Museus Cristais Estátuas e Monumentos Principais eventos Feira de Arte e Artesanato de Poços de Caldas Fontes Igrejas Observatório Outros locais Parques Pontos Turísticos Termalismo Cadastro para Excursões em Poços de Caldas Serviços e Publicações Portal da Transparência Serviços Online Carta de Serviços Cadastro para Excursões em Poços de Caldas Nota Fiscal Eletrônica Legislação Municipal Diário Oficial Eletrônico do Município Solicitações – Reclamações Rádio Libertas Telefones Política de Privacidade Ver Mapa na Página Acessibilidade A+ A- Contraste Mapa do Site Área do servidor A Prefeitura Administração Regional Regional Sul Regional Oeste Regional Leste Autarquias e Empresas Públicas DMAE DME Água Mineral Poços de Caldas Fundação Jardim Botânico IASM Administradores Prefeito Vice-prefeito Casa dos Conselhos Secretarias Municipais A Cidade Perfil Vegetação Relevo Plano Diretor Perfil Regional IDH Economia Demografia Artesanato e culinária Clima Infraestrutura Agricultura Água e esgoto Comércio e Serviços Cultura Comunicação Energia Educação Empregos Indústrias Pecuária Saúde Segurança Transporte Conheça Poços de Caldas História Bandeira Brasão Cidades Irmãs Hino Turismo Centros Culturais e Museus Cristais Estátuas e Monumentos Principais eventos Feira de Arte e Artesanato de Poços de Caldas Fontes Igrejas Observatório Outros locais Parques Pontos Turísticos Termalismo Cadastro para Excursões em Poços de Caldas Serviços e Publicações Portal da Transparência Serviços Online Carta de Serviços Cadastro para Excursões em Poços de Caldas Nota Fiscal Eletrônica Legislação Municipal Diário Oficial Eletrônico do Município Solicitações – Reclamações Rádio Libertas Telefones Política de Privacidade Siga nas redes: Busca Resultados encontrados para: software Filtrar por: Transparência Páginas e Serviços Notícias 0 ▾ Categorias Filtre por uma ou mais × 150 anos Acessibilidade Administração e Gestão de Pessoas AEROPORTO Assistência Social Autarquia Autarquia Municipal de Ensino Carnaval Cidade Clima Comunicação Controladoria Geral Controle Interno Covid-19 Cultura Defesa Civil Defesa Social Desenvolvimento e Inovação DMAE DME Educação Esportes Fazenda Feriado Fila Zero Fomento Agropecuário Gestão Financeira Governo Guarda Civil Municipal Habitação Janeiro Roxo Jardim Botânico Meio Ambiente e Sustentabilidade Mobilidade Natal Novembro Azul Obras Outubro Rosa Patrimônio Histórico Planejamento Planejamento e Desenvolvimento Urbano Privados Procon PROCURADORIA Procuradoria Geral do Município Saúde Segurança Segurança Alimentar Segurança Pública e Mobilidade Urbana Serviços Públicos Trânsito Turismo Urgência Vacinação Limpar Aplicar Notícias VIRA DJ: projeto gratuito de discotecagem abre inscrições em Poços de Caldas Publicado em: 03/11/2026 Cultura Iniciativa da DJ Isadbob oferece 10 encontros gratuitos, com foco na prática Estão abertas as inscrições para o VIRA DJ – Oficinas de Discotecagem, projeto cultural idealizado e conduzido pela artista e DJ Isadbob, com patrocínio da Prefeitura de Poços de Caldas, por meio da Secretaria Municipal de Cultura. As inscrições devem ser realizadas neste […] Notícias Secretaria de Educação disponibiliza canal de suporte para implantação da BNCC Computação Publicado em: 08/09/2026 Educação Professores e supervisores pedagógicos da Rede Municipal de Ensino de Poços de Caldas passam a contar com um canal exclusivo de atendimento para esclarecer dúvidas e receber orientações sobre a implantação da BNCC Computação. A iniciativa é coordenada pela Divisão de Tecnologias da Secretaria Municipal de Educação e busca auxiliar os profissionais na integração da […] Notícias Power Meeting confirma Dante Barini Filho como novo palestrante no evento sobre Reforma Tributária e IA para Negócios Publicado em: 16/06/2026 Desenvolvimento e Inovação Empresários, gestores, contadores, profissionais liberais e empreendedores de diversos segmentos terão uma oportunidade única de se preparar para duas das maiores transformações que impactam atualmente o ambiente de negócios: a Reforma Tributária e a Inteligência Artificial. No próximo dia 23 de junho, Poços de Caldas recebe o Power Meeting – Reforma Tributária e IA para […] Notícias Educação disponibiliza referências para aquisição de equipamentos do PDDE – Educação Conectada Publicado em: 31/10/2025 Educação A Secretaria Municipal de Educação de Poços de Caldas, por meio da Divisão de Tecnologias, informa que já está disponível o documento com sugestões e especificações técnicas de equipamentos para aquisição com recursos do Programa Dinheiro Direto na Escola (PDDE), Módulo Educação Conectada. O gerente da Seção de Software da Divisão de Tecnologias da SME, […] Notícias Prefeitura informa: sistema do Procon indisponível Publicado em: 02/10/2025 O ProConsumidor, sistema nacional utilizado pelo Procon de Poços de Caldas para atendimento, está instável desde segunda-feira (29). Nesta quinta-feira (2), o sistema encontra-se totalmente indisponível em todo o país, impossibilitando a realização de atendimentos e consultas. De acordo com o Ministério da Justiça, órgão responsável pela gestão do sistema junto à Secretaria Nacional de […] Notícias Rede Municipal de Educação tem nova ferramenta de comunicação interna Publicado em: 26/06/2025 Educação A Secretaria Municipal de Educação lançou uma nova ferramenta de comunicação para os servidores da Rede Municipal de Ensino, um site interno com informações voltadas para os 3.452 trabalhadores da Educação. Na intranet, é possível ter acesso a serviços e informações institucionais. Entre as ferramentas oferecidas estão as inscrições para promoção horizontal, o acompanhamento de […] Notícias Prefeitura Informa – E-mail institucional da Secretaria Municipal de Educação Publicado em: 13/06/2025 Educação A Prefeitura informa que a Seção de Software da Secretaria Municipal de Educação é a nova responsável pelo suporte técnico do e-mail institucional, serviço exclusivo para os servidores lotados na secretaria. Para garantir um atendimento mais ágil, seguro e eficiente, os procedimentos para redefinição de senha e cadastro de novas contas foram centralizados em formulários […] Notícias Prefeitura Informa: sistema do Procon apresenta instabilidade Publicado em: 05/05/2025 A Prefeitura informa que o sistema ProConsumidor, utilizado pelo Procon municipal para o registro e gerenciamento de atendimentos, está enfrentando instabilidades devido a limitações de capacidade. A sobrecarga tem provocado quedas frequentes, comprometendo especialmente a criação de novos registros. Desde o dia 3 de abril, o sistema não registrava ocorrências, porém, no dia de hoje […] Notícias Olimpíada dos Trabalhadores: desfile das delegações seguirá ordem alfabética Publicado em: 28/04/2025 Esportes A abertura da 45ª Olimpíada dos Trabalhadores (Olimtra) é na próxima quinta (1º), Dia do Trabalhador, a partir das 8h30, no estádio municipal Ronaldo Junqueira, o Ronaldão, na zona oeste de Poços de Caldas. O evento é aberto ao público. Haverá desfile das delegações das empresas e instituições inscritas, juramento do atleta, pronunciamento das […] Notícias Prefeitura Informa: Problemas no Sistema ProConsumidor interferem nos Atendimentos do Procon Publicado em: 05/02/2025 Procon A Prefeitura informa que o sistema ProConsumidor, utilizado pelo Procon para registrar e gerenciar atendimentos, está enfrentando sérios problemas de capacidade. Isso tem causado colapsos frequentes, prejudicando o pleno funcionamento do sistema, especialmente na criação de novos atendimentos. A direção do Procon já entrou em contato com os responsáveis pelo sistema e foi informada de […] Página 1 de 5 1 2 3 4 5 » Telefone (35) 3697-5000 Endereço Av. Mansur Frayha - 1677, Bortolan, Poços de Caldas - 37704-722 Funcionamento 09:00 às 17:00h de seg. a sex. ÓRGÃO RESPONSÁVEL PELO SITE Secretaria Municipal de Transparência e Comunicação Todos os direitos reservados - Sobre | Aspectos legais e responsabilidades | Glossário Usamos cookies para melhorar sua experiência. Ao continuar navegando, você concorda com nossa Política de Privacidade . Concordar "
+}

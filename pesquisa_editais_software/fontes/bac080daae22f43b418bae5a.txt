@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <title>Transparência Pública</title>
+  <base href="/transparencia/020000/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <!-- <script type="text/javascript"
+    src="https://cdn.rybena.com.br/dom/master/latest/rybena.js?positionPlayer=right&positionBar=right&backgroundColorBar=#2a5f81">
+  </script> -->
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<link rel="stylesheet" href="styles.fbcd130acb32501b0a06.css"></head>
+
+<body>
+  <app-root></app-root>
+  <script type="text/javascript">
+
+    // Removed IE support in this demo for the sake of simplicity
+
+    (function () {
+
+      if (!sessionStorage.length) {
+        // Ask other tabs for session storage
+        localStorage.setItem('getSessionStorage', Date.now());
+      };
+
+      window.addEventListener('storage', function (event) {
+
+        if (event.key == 'getSessionStorage') {
+          // Some tab asked for the sessionStorage -> send it
+
+          localStorage.setItem('sessionStorage', JSON.stringify(sessionStorage));
+          localStorage.removeItem('sessionStorage');
+
+        } else if (event.key == 'sessionStorage' && !sessionStorage.length) {
+          // sessionStorage is empty -> fill it
+
+          var data = JSON.parse(event.newValue),
+            value;
+
+          for (key in data) {
+            sessionStorage.setItem(key, data[key]);
+          }
+
+        }
+      });
+    })();
+  </script>
+<script src="runtime-es2015.608cc0a7a969e582c02c.js" type="module"></script><script src="runtime-es5.608cc0a7a969e582c02c.js" nomodule defer></script><script src="polyfills-es5.b8129232e4915e744b0a.js" nomodule defer></script><script src="polyfills-es2015.2ab33574e769f50c77e6.js" type="module"></script><script src="scripts.5496c5ba4b1efa144865.js" defer></script><script src="vendor-es2015.a690b63b8470ec37f97c.js" type="module"></script><script src="vendor-es5.a690b63b8470ec37f97c.js" nomodule defer></script><script src="main-es2015.fe02855a380ed1396b23.js" type="module"></script><script src="main-es5.fe02855a380ed1396b23.js" nomodule defer></script></body>
+
+</html>

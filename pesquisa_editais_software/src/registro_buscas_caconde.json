@@ -1,0 +1,34 @@
+[
+  {
+    "municipio": "Caconde",
+    "termo": "software",
+    "total_busca": 12,
+    "paginas": 1,
+    "incluidos_intervalo": 12,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508702"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "sistema",
+    "total_busca": 46,
+    "paginas": 1,
+    "incluidos_intervalo": 46,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508702"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "informatizado",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508702"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508702"
+  }
+]

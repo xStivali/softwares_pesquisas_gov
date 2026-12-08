@@ -1,0 +1,494 @@
+[
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "SIAFIC",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3549102"
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "informatizado",
+    "total_busca": 7,
+    "paginas": 1,
+    "incluidos_intervalo": 7,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3549102"
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "plataforma",
+    "total_busca": 35,
+    "paginas": 1,
+    "incluidos_intervalo": 35,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3549102"
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "licenciamento",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3549102",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "software",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3549102",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "software",
+    "total_busca": 6,
+    "paginas": 1,
+    "incluidos_intervalo": 6,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "desenvolvimento",
+    "total_busca": 12,
+    "paginas": 1,
+    "incluidos_intervalo": 12,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303"
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "desenvolvimento",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3549102",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "termo": "sistema",
+    "total_busca": 285,
+    "paginas": 6,
+    "incluidos_intervalo": 285,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&ordenacao=-data&pagina=6&tam_pagina=50&municipios=3549102"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "licenciamento",
+    "total_busca": 3,
+    "paginas": 1,
+    "incluidos_intervalo": 3,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "plataforma",
+    "total_busca": 14,
+    "paginas": 1,
+    "incluidos_intervalo": 14,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500303"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "sistema",
+    "total_busca": 44,
+    "paginas": 1,
+    "incluidos_intervalo": 44,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3500303"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3556404"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "desenvolvimento",
+    "total_busca": 68,
+    "paginas": 2,
+    "incluidos_intervalo": 68,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=2&tam_pagina=50&municipios=3556404"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "software",
+    "total_busca": 30,
+    "paginas": 1,
+    "incluidos_intervalo": 30,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3556404"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "plataforma",
+    "total_busca": 16,
+    "paginas": 1,
+    "incluidos_intervalo": 16,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3556404"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "licenciamento",
+    "total_busca": 13,
+    "paginas": 1,
+    "incluidos_intervalo": 13,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3556404"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "software",
+    "total_busca": 18,
+    "paginas": 1,
+    "incluidos_intervalo": 18,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Aguaí",
+    "termo": "informatizado",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3500303",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "desenvolvimento",
+    "total_busca": 25,
+    "paginas": 1,
+    "incluidos_intervalo": 25,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "informatizado",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "plataforma",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "licenciamento",
+    "total_busca": 4,
+    "paginas": 1,
+    "incluidos_intervalo": 4,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "software",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508705"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "sistema",
+    "pagina": 3,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&pagina=3&tam_pagina=50&municipios=3556404",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508705"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "desenvolvimento",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508705"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "informatizado",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508705"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "plataforma",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3508705"
+  },
+  {
+    "municipio": "Mococa",
+    "termo": "sistema",
+    "total_busca": 71,
+    "paginas": 2,
+    "incluidos_intervalo": 71,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&ordenacao=-data&pagina=2&tam_pagina=50&municipios=3530508"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "software",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "termo": "informatizado",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3556404",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "desenvolvimento",
+    "total_busca": 4,
+    "paginas": 1,
+    "incluidos_intervalo": 4,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "informatizado",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "plataforma",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "licenciamento",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "software",
+    "total_busca": 26,
+    "paginas": 1,
+    "incluidos_intervalo": 26,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3102605"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "sistema",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3508705",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Águas da Prata",
+    "termo": "sistema",
+    "total_busca": 25,
+    "paginas": 1,
+    "incluidos_intervalo": 25,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3500402"
+  },
+  {
+    "municipio": "Caconde",
+    "termo": "licenciamento",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3508705",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "informatizado",
+    "total_busca": 5,
+    "paginas": 1,
+    "incluidos_intervalo": 5,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3102605"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "sistema",
+    "total_busca": 270,
+    "paginas": 6,
+    "incluidos_intervalo": 270,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&ordenacao=-data&pagina=6&tam_pagina=50&municipios=3102605"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "SIAFIC",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3102605",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "desenvolvimento",
+    "pagina": 3,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&pagina=3&tam_pagina=50&municipios=3102605",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "plataforma",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3102605",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  },
+  {
+    "municipio": "Andradas",
+    "termo": "licenciamento",
+    "total_busca": 6,
+    "paginas": 1,
+    "incluidos_intervalo": 6,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3102605"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "desenvolvimento",
+    "total_busca": 58,
+    "paginas": 2,
+    "incluidos_intervalo": 58,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=2&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "informatizado",
+    "total_busca": 7,
+    "paginas": 1,
+    "incluidos_intervalo": 7,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "plataforma",
+    "total_busca": 89,
+    "paginas": 2,
+    "incluidos_intervalo": 89,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=2&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "licenciamento",
+    "total_busca": 17,
+    "paginas": 1,
+    "incluidos_intervalo": 17,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "software",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3548104"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "software",
+    "total_busca": 36,
+    "paginas": 1,
+    "incluidos_intervalo": 36,
+    "url": "https://pncp.gov.br/api/search/?q=software&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "SIAFIC",
+    "total_busca": 2,
+    "paginas": 1,
+    "incluidos_intervalo": 2,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "desenvolvimento",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=desenvolvimento&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3548104"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "SIAFIC",
+    "total_busca": 0,
+    "paginas": 1,
+    "incluidos_intervalo": 0,
+    "url": "https://pncp.gov.br/api/search/?q=SIAFIC&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3548104"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "plataforma",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=plataforma&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3548104"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "informatizado",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=informatizado&tipos_documento=edital&ordenacao=-data&pagina=1&tam_pagina=50&municipios=3548104"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "termo": "sistema",
+    "total_busca": 254,
+    "paginas": 6,
+    "incluidos_intervalo": 254,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&ordenacao=-data&pagina=6&tam_pagina=50&municipios=3151800"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "licenciamento",
+    "total_busca": 1,
+    "paginas": 1,
+    "incluidos_intervalo": 1,
+    "url": "https://pncp.gov.br/api/search/?q=licenciamento&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3548104"
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "termo": "sistema",
+    "pagina": 1,
+    "url": "https://pncp.gov.br/api/search/?q=sistema&tipos_documento=edital&pagina=1&tam_pagina=50&municipios=3548104",
+    "erro": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+  }
+]

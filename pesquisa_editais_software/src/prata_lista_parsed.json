@@ -1,0 +1,444 @@
+{
+  "url": "https://www.aguasdaprata.sp.gov.br/licitacao",
+  "forms": [
+    [
+      "form",
+      {
+        "class": "frmBuscaCompleta_v2",
+        "method": "get",
+        "action": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2",
+        "type": "text",
+        "id": "buscaCompleta_v2",
+        "name": "buscaCompleta_v2",
+        "placeholder": "Buscar",
+        "title": "Buscar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca_v2 btnBuscaCompleta",
+        "type": "submit",
+        "id": "btnBuscaCompleta_v2",
+        "name": "btnBuscaCompleta_v2",
+        "value": "",
+        "title": "Buscar",
+        "aria-label": "Buscar"
+      }
+    ],
+    [
+      "form",
+      {
+        "class": "frmBuscaCompleta_v2",
+        "method": "get",
+        "action": "#"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "col busca_v2 buscaCompletaTexto_v2 font-conteudo-mobile_v2",
+        "type": "text",
+        "id": "buscaCompletaMobile_v2",
+        "name": "buscaCompletaMobile_v2",
+        "placeholder": "Buscar",
+        "title": "Buscar"
+      }
+    ],
+    [
+      "input",
+      {
+        "class": "enviar_busca_v2 btnBuscaCompleta_v2",
+        "type": "submit",
+        "id": "btnBuscaCompleta_v2Mobile",
+        "name": "btnBuscaCompleta_v2",
+        "value": "",
+        "title": "Buscar",
+        "aria-label": "Buscar"
+      }
+    ],
+    [
+      "form",
+      {
+        "method": "get",
+        "name": "BuscaLicitacao",
+        "action": "/licitacao/index/categoria/page/1/busca",
+        "class": "ds-form",
+        "id": "BuscaLicitacao"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "csrf",
+        "value": "5d21c107f470b772267bfa042ba1ce84-c328e5df6b60ec1497a6d7439378d9f8"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "objeto",
+        "id": "objeto",
+        "placeholder": "Digite aqui o objeto",
+        "class": "form-control",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "numero",
+        "id": "numero",
+        "placeholder": "Digite aqui o número",
+        "class": "form-control",
+        "value": ""
+      }
+    ],
+    [
+      "select",
+      {
+        "name": "departamento",
+        "id": "departamentoLicitacao",
+        "class": "form-control"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": ""
+      }
+    ],
+    [
+      "select",
+      {
+        "name": "status",
+        "id": "status",
+        "class": "form-control"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": ""
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "1"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "3"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "4"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "5"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "6"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "7"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "8"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "9"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "10"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "11"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "12"
+      }
+    ],
+    [
+      "option",
+      {
+        "value": "13"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "csrf",
+        "value": "271a1dda28f992d75bbbe4c127a1275b-f4cb612a207b6d43f8bcea28a733d7f1"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "name": "_hp_c7f2",
+        "id": "_hp_c7f2",
+        "autocomplete": "off",
+        "tabindex": "-1",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "email",
+        "name": "email",
+        "id": "email",
+        "placeholder": "Digite seu e-mail",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[id]",
+        "id": "captchaNewsletterIdHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "hidden",
+        "name": "captchaNewsletter[input]",
+        "id": "captchaNewsletterInputHidden",
+        "value": ""
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "text",
+        "id": "captchaModalInput",
+        "class": "form-control mt-2",
+        "placeholder": "Digite o código acima",
+        "autocomplete": "off",
+        "maxlength": "10"
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-necessarios",
+        "checked": null,
+        "disabled": null
+      }
+    ],
+    [
+      "input",
+      {
+        "type": "checkbox",
+        "id": "cookies-desempenho"
+      }
+    ]
+  ],
+  "links": [
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/pagina/7/edital-de-inscricao-cipa-gestao-20202021",
+      "Edital de Inscrição CIPA - Gestão 2020/2021"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/pagina/16/relatorio-anual-de-gestao-saude-2024",
+      "Relatório Anual de Gestão - Saúde - 2024"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/24/contratacoes-covid-19/",
+      "Contratações Covid-19"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao",
+      "LIMPAR FORMULÁRIO"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1101/pregistro-de-precos-para-futura-e-eventual-aquisicao-de-medicamentos-eticos-genericos-e-similares-de-a-a-z-para-abastecimento-das-unidades-de-saude-do-municipio-de-aguas-da-prataspp/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1100/pcontratacao-de-empresa-especializada-para-prestacao-de-servicos-de-iluminacao-e-decoracao-natalinap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1099/pcontratacao-de-empresa-especializada-para-a-prestacao-de-servicos-de-limpeza-higienizacao-manutencao-preventiva-e-conservacao-de-fontes-ornamentais-incluindo-a-remocao-de-residuos-solidos-lodo-algas-e-demais-impurezas-limpeza-de-superficies-internas-e-externas-tratamento-da-agua-quando-/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1098/pcontratacao-de-empresa-especializada-para-execucao-de-reforma-e-adequacao-do-predio-localizado-no-distrito-de-sao-roque-da-fartura-municipio-de-aguas-da-pratasp-destinado-a-instalacao-e-funcionamento-dos-equipamentos-fornecidos-pelo-programa-cozinhalimentop/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1097/pcontratacao-de-instrutor-de-oficina-socioeducativa-modalidade-capoeira-para-atendimento-ao-servico-de-convivencia-e-fortalecimento-de-vinculo-scfv-pelo-periodo-de-12-doze-meses-podendo-ser-prorrogado-nos-termos-da-lei-n-1413321p/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1096/pspan-stylecolorblackaquisicao-de-cestas-natalinas-a-serem-doadas-aos-funcionarios-publicos-ativos-inativos-pensionistas-estatutarios-ou-celetistas-comissionados-servidores-cedidos-ao-municipio-de-aguas-da-prata-pelos-demais-entes-da-federacao-membros-do-conselho-tutelar-e-estagiar/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1095/pspan-stylecolor000000registro-de-preco-para-contratacao-de-empresa-especializada-para-realizacao-de-servico-de-funeral-para-pessoas-em-situacao-de-vulnerabilidade-socialspanp/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1094/pcontratacao-de-empresa-especializada-no-fornecimento-de-estruturas-metalicas-e-fechamentos-para-instalacao-de-ponto-de-onibus-completo-no-municipio-de-aguas-da-prata-compreendendo-o-fornecimento-de-material-a-disponiblilizacao-de-mao-de-obra-e-instalacao-da-estrutura-nos-locais-definidos-no-/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1092/pstrongregistro-de-precos-para-contratacao-de-servicos-de-recreacao-locacao-de-brinquedos-carrinhos-de-pipoca-algodao-doce-cachorro-quente-e-afinsstrongp/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1091/pspan-stylecolor000000registro-de-precos-para-aquisicao-de-equipamentos-mobiliarios-e-utensilios-para-o-projeto-estadual-cozinhalimento-em-parceria-entre-a-secretaria-de-agricultura-e-abastecimento-do-estado-de-sao-paulo-saa-sp-e-prefeitura-do-municipio-de-aguas-da-prata-pelo-periodo/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1090/pregistro-de-precos-para-a-aquisicao-eventual-e-futura-de-produtos-hortifruti-granjeiros-para-atender-a-secretaria-de-educacao-da-estancia-hidromineral-de-aguas-da-prata-entrega-parceladap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1089/pconstituicao-de-sistema-de-registro-de-precos-para-aquisicao-de-suplementos-alimentares-formulas-infantis-fraldas-e-materiais-de-higiene-e-descartaveis-para-atender-as-necessidades-da-secretaria-municipal-de-saude-e-de-educacao-de-aguas-da-prata-conforme-condicoes-quantidades-e-exigencias/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1088/paquisicao-de-mobiliario-e-estruturacao-do-ambiente-administrativo-da-secretaria-de-esportes-e-lazer-com-entrega-imediatap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1087/p-styletext-alignjustifyspan-stylecolorhsl000contratacao-de-empresa-especializada-para-execucao-semi-integrada-de-provisao-habitacional-no-municipio-de-aguas-da-prata-com-fornecimento-de-material-e-disponibilizacao-de-mao-de-obraspanp/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1085/pregistro-de-precos-para-prestacao-de-servicos-continuos-de-manutencao-preventiva-corretiva-subtituicao-instalacao-e-reparos-no-sistema-de-iluminacao-publica-do-municipio-compreendendo-a-disponibilizacao-de-mao-de-obra-e-o-fornecimento-de-ferramentas-equipamentos-veiculos-e-demais-insumos/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1086/pcredenciamento-de-pessoas-fisicas-eou-juridicas-para-permissao-de-uso-oneroso-de-espacos-publicos-destinados-a-exploracao-comercial-temporaria-de-atividades-de-alimentacao-e-bebidas-nao-alcoolicas-durante-a-realizacao-do-evento-marcha-para-jesus-integrante-da-programacao-oficial-do-municip/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1084/pregistro-de-precos-para-futura-e-eventual-aquisicao-de-insumos-de-enfermagem-para-atender-a-secretaria-municipal-de-saude-do-municipio-da-estancia-hidromineral-de-aguas-da-prata-conforme-condicoes-quantidades-exigencias-e-estimativas-estabelecidas-no-edital-e-no-termo-de-referenciap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1082/paquisicao-de-produtos-de-limpeza-higienizacao-e-desinfeccao-de-uso-hospitalar-fornecimento-de-diluidor-de-produtos-quimicos-e-suporte-de-galao-em-sistema-de-comodato-destinados-as-unidades-de-saude-de-aguas-da-prata-entrega-parceladap/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1081/pcontratacao-de-empresa-especializada-para-a-prestacao-de-servicos-de-consultoria-e-apoio-tecnico-especializado-nas-areas-de-legislacao-do-servidor-publicop/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/detalhe/1072/p-styletext-alignjustifycontratacao-de-empresa-especializada-para-a-instalacao-de-equipamentos-e-infraestrutura-necessaria-para-a-execucao-dos-sistemas-de-protecao-de-combate-a-incendio-e-panico-na-unidade-integrada-de-saude-leopoldo-de-araujo-em-aguas-da-prata-com-fornecimento-de-materia/",
+      "DETALHES"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/15/concorrencia-publica/",
+      "Concorrência Pública 11"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/16/chamada-publica/",
+      "Chamada Pública 7"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/17/dispensa-de-licitacao/",
+      "Dispensa de licitação 239"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/18/edital-de-credenciamento/",
+      "Edital de Credenciamento 7"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/19/inexigibilidade/",
+      "Inexigibilidade 4"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/21/pregao-eletronico/",
+      "Pregão Eletrônico 118"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/22/pregao-presencial/",
+      "Pregão Presencial 339"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/23/tomada-de-precos/",
+      "Tomada de Preços 4"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/24/contratacoes-covid-19/",
+      "Contratações COVID-19 360"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao/categoria/25/compra-direta/",
+      "COMPRA DIRETA 1"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/licitacao",
+      "Licitação"
+    ],
+    [
+      "https://www.aguasdaprata.sp.gov.br/atualizacoes-do-portal/page/1/?dataInicial=30%2F11%2F2026&dataFinal=30%2F11%2F2026",
+      "Portal atualizado em: 30/11/2026 10:03:08"
+    ]
+  ],
+  "text": " Licitação - Prefeitura Municipal de Águas da Prata . . Acessibilidade Aumentar Fonte . Diminuir Fonte . Fonte Normal . Alto Contraste . Atalhos . Alt + Z - Abrir Caixa de Pesquisa Alt + C - Foco no Menu Alt + R - Ir para o Rodapé do Site Alt + B - Ativar Alto Contraste Alt + W - Aumentar Letra Alt + S - Diminuir Letra Alt + Q - Letra Normal Alt + N - Ir para o Conteúdo do Site Alt + L - Abrir Libras Mapa do Site . Acesso à informação . Segunda à Sexta-feira, das 8h às 17h. Buscar conteúdo Buscar: Português Idioma Português Português English Español Français Deutsch Italiano . . . . . . . Prefeitura Municipal de Águas da Prata . Transparência . Cidadão ▼ . . Concurso Bolsa Família Ouvidoria Perguntas Frequentes Sic Sus Empresa ▼ . . Ouvidoria Licitação Legislação Servidor ▼ . . Webmail Clima hoje 19° 26° Prefeitura Municipal Águas da Prata . . . A Cidade Página Principal História do Município - A Cidade & Turismo Hino Mapa Turístico de Águas da Prata Guia da Cidade Símbolos Municipais Álbuns Prefeitura Secretarias Obras Aprovação e Regularização de Projetos TV Prefeitura Audiências Públicas Calendário de eventos Comissão, Conselho e Comitê Telefones Úteis Links Úteis Expediente Manutenção da Iluminação Pública Coleta de Lixo Transparência Portal da Transparência Diários Diário Oficial Eletrônico Diário Oficial (Outros) Banco de Dados Municipal Contratação Direta Licitação Contas Públicas Contratos Planos Municipais Protocolo Legislação Dados Abertos Entre em Contato Sic Ouvidoria Carta de Serviço Fale Conosco Denúncia de Descarte Irregular Portal de Contratações Licitação Atas de Abertura Atas de Registro de Preço Contratos Departamento Municipal de Trânsito Cidadão Diário Oficial Eletrônico Agendamento Online Concurso Bolsa Família Meio Ambiente Cartilha de Arborização Urbana do Município de Águas da Prata Agricultura Notícias Portal da Educação Protocolo Sanitário Municipal Sus Servidor Webmail Emissão de Holerites Utilidade Pública Conselho Tutelar Portal de Serviços (2ª Via IPTU) CAR - Cadastro Ambiental Rural DEMUTRAN IPVA NFS-e - Nota Fiscal Eletrônica Escala de Trabalho da Secretaria de Saúde Lei Geral de Proteção de Dados (LGPD) Edital de Inscrição CIPA - Gestão 2020/2021 Eleições ao Conselho de Administração e Conselho Fiscal Plano Diretor Informativos Relatório Anual de Gestão - Saúde - 2024 Covid-19 Contratações Covid-19 Receitas e Despesas . Idioma Português English Español Français Deutsch Italiano Buscar conteúdo Buscar: . Transparência . Cidadão ▼ . . Concurso Bolsa Família Ouvidoria Perguntas Frequentes Sic Sus Empresa ▼ . . Ouvidoria Licitação Legislação Servidor ▼ . . Webmail Licitações Início Página Atual Consulte as licitações efetuadas pela Prefeitura Municipal, por meio do sistema que proporciona total transparência aos processos de contratação na Administração Pública Municipal. Última atualização: 26/11/2026 às 09:51:12 Objeto Número Departamento Todos os departamentos Status Todos os status Ativo Suspenso Cancelado Encerrado Revogado Adiado Anulado Deserta Fracassada Reaberta Retificada Homologada LIMPAR FORMULÁRIO BUSCAR Ultimas licitações ativas cadastradas Nº DA LICITAÇÃO Nº DO PROCESSO MODALIDADE STATUS OBJETO DATA DA DISPUTA VALOR ESTIMADO DETALHES 25/2026 60/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MEDICAMENTOS ÉTICOS, GENÉRICOS E SIMILARES, DE “A” A “Z”, PARA ABASTECIMENTO DAS UNIDADES DE SAÚDE DO MUNICÍPIO DE ÁGUAS DA PRATA/SP 04/12/2026 10:00:00 R$ 0,00 DETALHES 32/2026 75/2026 Dispensa de licitação ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ILUMINAÇÃO E DECORAÇÃO NATALINA 26/11/2026 09:00:00 R$ 106.700,00 DETALHES 22/2026 58/2026 Dispensa de licitação ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE LIMPEZA, HIGIENIZAÇÃO, MANUTENÇÃO PREVENTIVA E CONSERVAÇÃO DE FONTES ORNAMENTAIS, INCLUINDO A REMOÇÃO DE RESÍDUOS SÓLIDOS, LODO, ALGAS E DEMAIS IMPUREZAS, LIMPEZA DE SUPERFÍCIES INTERNAS E EXTERNAS, TRATAMENTO DA ÁGUA QUANDO ... 19/11/2026 09:00:00 R$ 64.000,00 DETALHES 25/2026 64/2026 Dispensa de licitação ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE REFORMA E ADEQUAÇÃO DO PRÉDIO LOCALIZADO NO DISTRITO DE SÃO ROQUE DA FARTURA, MUNICÍPIO DE ÁGUAS DA PRATA/SP, DESTINADO À INSTALAÇÃO E FUNCIONAMENTO DOS EQUIPAMENTOS FORNECIDOS PELO PROGRAMA COZINHALIMENTO 18/11/2026 09:00:00 R$ 40.712,58 DETALHES 20/2026 54/2026 Dispensa de licitação ATIVO CONTRATAÇÃO DE INSTRUTOR DE OFICINA SOCIOEDUCATIVA (MODALIDADE CAPOEIRA) PARA ATENDIMENTO AO SERVIÇO DE CONVIVÊNCIA E FORTALECIMENTO DE VÍNCULO (SCFV), PELO PERÍODO DE 12 (DOZE) MESES PODENDO SER PRORROGADO, NOS TERMOS DA LEI Nº 14.133/21 17/11/2026 09:00:00 R$ 14.400,00 DETALHES 29/2026 71/2026 Pregão Eletrônico ATIVO AQUISIÇÃO DE CESTAS NATALINAS A SEREM DOADAS AOS FUNCIONÁRIOS PÚBLICOS ATIVOS, INATIVOS, PENSIONISTAS, ESTATUTÁRIOS OU CELETISTAS, COMISSIONADOS, SERVIDORES CEDIDOS AO MUNICÍPIO DE ÁGUAS DA PRATA PELOS DEMAIS ENTES DA FEDERAÇÃO, MEMBROS DO CONSELHO TUTELAR E ESTAGIÁR... 24/11/2026 10:00:00 R$ 232.837,00 DETALHES 27/2026 66/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REALIZAÇÃO DE SERVIÇO DE FUNERAL PARA PESSOAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL 25/11/2026 10:00:00 R$ 157.456,42 DETALHES 28/2026 68/2026 Dispensa de licitação ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE ESTRUTURAS METÁLICAS E FECHAMENTOS PARA INSTALAÇÃO DE PONTO DE ÔNIBUS COMPLETO NO MUNICÍPIO DE ÁGUAS DA PRATA, COMPREENDENDO O FORNECIMENTO DE MATERIAL, A DISPONIBLILIZAÇÃO DE MÃO DE OBRA E INSTALAÇÃO DA ESTRUTURA NOS LOCAIS DEFINIDOS NO ... 12/11/2026 09:00:00 R$ 29.830,00 DETALHES 21/2026 52/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE SERVIÇOS DE RECREAÇÃO, LOCAÇÃO DE BRINQUEDOS, CARRINHOS DE PIPOCA, ALGODÃO DOCE, CACHORRO QUENTE E AFINS. 13/11/2026 10:00:00 R$ 587.953,41 DETALHES 26/2026 61/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS, MOBILIÁRIOS E UTENSÍLIOS PARA O PROJETO ESTADUAL COZINHALIMENTO EM PARCERIA ENTRE A SECRETARIA DE AGRICULTURA E ABASTECIMENTO DO ESTADO DE SÃO PAULO (SAA-SP) E PREFEITURA DO MUNICÍPIO DE ÁGUAS DA PRATA PELO PERÍODO... 16/10/2026 10:00:00 R$ 37.559,80 DETALHES 23/2026 56/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇOS PARA A AQUISIÇÃO EVENTUAL E FUTURA DE PRODUTOS HORTIFRUTI GRANJEIROS PARA ATENDER À SECRETARIA DE EDUCAÇÃO DA ESTÂNCIA HIDROMINERAL DE ÁGUAS DA PRATA – ENTREGA PARCELADA 09/10/2026 10:00:00 R$ 619.504,20 DETALHES 22/2026 53/2026 Pregão Eletrônico ATIVO CONSTITUIÇÃO DE SISTEMA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE SUPLEMENTOS ALIMENTARES, FÓRMULAS INFANTIS, FRALDAS E MATERIAIS DE HIGIENE E DESCARTÁVEIS, PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE E DE EDUCAÇÃO DE ÁGUAS DA PRATA, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS... 08/10/2026 10:00:00 R$ 1.981.450,12 DETALHES 18/2026 48/2026 Dispensa de licitação ATIVO AQUISIÇÃO DE MOBILIÁRIO E ESTRUTURAÇÃO DO AMBIENTE ADMINISTRATIVO DA SECRETARIA DE ESPORTES E LAZER, com entrega imediata. 27/08/2026 09:00:00 R$ 18.270,40 DETALHES 4/2026 51/2026 Concorrência Pública ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO SEMI-INTEGRADA DE PROVISÃO HABITACIONAL NO MUNICÍPIO DE ÁGUAS DA PRATA, com fornecimento de material e disponibilização de mão de obra 20/08/2026 08:00:00 R$ 3.057.382,59 DETALHES 19/2026 44/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇOS PARA PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE MANUTENÇÃO PREVENTIVA, CORRETIVA, SUBTITUIÇÃO, INSTALAÇÃO E REPAROS NO SISTEMA DE ILUMINAÇÃO PÚBLICA DO MUNICÍPIO, COMPREENDENDO A DISPONIBILIZAÇÃO DE MÃO DE OBRA E O FORNECIMENTO DE FERRAMENTAS, EQUIPAMENTOS, VEÍCULOS E DEMAIS INSUMOS... 01/09/2026 10:00:00 R$ 995.575,42 DETALHES 3/2026 55/2026 Edital de Credenciamento ATIVO CREDENCIAMENTO DE PESSOAS FÍSICAS E/OU JURÍDICAS PARA PERMISSÃO DE USO ONEROSO DE ESPAÇOS PÚBLICOS, DESTINADOS À EXPLORAÇÃO COMERCIAL TEMPORÁRIA DE ATIVIDADES DE ALIMENTAÇÃO E BEBIDAS NÃO ALCÓOLICAS, DURANTE A REALIZAÇÃO DO EVENTO MARCHA PARA JESUS, INTEGRANTE DA PROGRAMAÇÃO OFICIAL DO MUNICÍP... 17/08/2026 09:20:00 R$ 0,00 DETALHES 18/2026 26/2026 Pregão Eletrônico ATIVO REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE INSUMOS DE ENFERMAGEM PARA ATENDER A SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DA ESTÂNCIA HIDROMINERAL DE ÁGUAS DA PRATA, CONFORME CONDIÇÕES, QUANTIDADES, EXIGÊNCIAS E ESTIMATIVAS ESTABELECIDAS NO EDITAL E NO TERMO DE REFERÊNCIA.... 18/08/2026 10:00:00 R$ 5.338.034,05 DETALHES 16/2026 47/2026 Dispensa de licitação ATIVO AQUISIÇÃO DE PRODUTOS DE LIMPEZA, HIGIENIZAÇÃO E DESINFECÇÃO DE USO HOSPITALAR, FORNECIMENTO DE DILUIDOR DE PRODUTOS QUÍMICOS E SUPORTE DE GALÃO EM SISTEMA DE COMODATO, DESTINADOS ÀS UNIDADES DE SAÚDE DE ÁGUAS DA PRATA. ENTREGA PARCELADA 31/07/2026 09:00:00 R$ 16.766,91 DETALHES 13/2026 42/2026 Dispensa de licitação ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE CONSULTORIA E APOIO TÉCNICO ESPECIALIZADO NAS ÁREAS DE LEGISLAÇÃO DO SERVIDOR PÚBLICO. 07/07/2026 08:00:00 R$ 63.000,00 DETALHES 13/2026 24/2026 Pregão Eletrônico ATIVO CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A INSTALAÇÃO DE EQUIPAMENTOS E INFRAESTRUTURA NECESSÁRIA PARA A EXECUÇÃO DOS SISTEMAS DE PROTEÇÃO DE COMBATE A INCÊNDIO E PÂNICO NA UNIDADE INTEGRADA DE SAÚDE LEOPOLDO DE ARAÚJO EM ÁGUAS DA PRATA, COM FORNECIMENTO DE MATERIA... 12/06/2026 10:00:00 R$ 150.197,62 DETALHES Licitações por modalidade Carta Convite Não há licitações cadastradas Concorrência Pública 11 Chamada Pública 7 Dispensa de licitação 239 Edital de Credenciamento 7 Inexigibilidade 4 Leilão Não há licitações cadastradas Pregão Eletrônico 118 Pregão Presencial 339 Tomada de Preços 4 Contratações COVID-19 360 COMPRA DIRETA 1 . . Calendário de eventos . . Acompanhe-nos . . Newsletter Cadastre-se para receber nossas informações. Cadastrar Prefeitura Municipal de Águas da Prata CNPJ: 44.831.733/0001-43 MUNICIPIO DE AGUAS DA PRATA AGUAS DA PRATA GABINETE PREFEITO Cidadão Agricultura Bolsa Família Câmara Municipal de Águas da Prata CAR - Cadastro Ambiental Rural Concurso Contas Públicas Denúncia de Descarte Irregular Departamento Municipal de Trânsito Diário Oficial Eletrônico Junta Militar Legislação Meio Ambiente NFS-e Notícias Ouvidoria Portal da Educação Portal de Serviços (2ª Via IPTU) Protocolo Receitas Anuais Relatórios de Gestão Sic Empresa Atas de Abertura Atas de Registro de Preço Contratação Direta Contratos Legislação Licitação Notícias Ouvidoria Perguntas Frequentes Sic Servidor Emissão de Holerites Webmail Segunda à Sexta-feira, das 8h às 17h. . Av. Washington Luiz, 485, Centro CEP: 13890-000 (19) 3642-1021 . comunicacao@aguasdaprata.sp.gov.br . Webmail Ver Localização Siga nas redes sociais: . . . . . . . Termos e condições gerais de uso Políticas de cookies Lei Geral de Proteção de Dados . . . Versão do sistema: 2.0.0 - 27/11/2026 . Portal atualizado em: 30/11/2026 10:03:08 . . Copyright 2026 - Prefeitura Municipal de Águas da Prata - Todos os direitos reservados. Confirmação de Segurança Digite o código da imagem para confirmar seu cadastro. Gerar novo código Cancelar Confirmar Cadastro . × Prefeitura Municipal de Águas da Prata - SP. Usamos cookies para melhorar a sua navegação. Ao continuar você concorda com nossa Políticas de cookies e Termos e condições gerais de uso . Aceitar Personalizar Rejeitar Personalizar Cookies × Clique aqui para ver nossas políticas de cookies Selecione os tipos de cookies que você deseja permitir: Cookies estritamente necessários (sempre ativos) Estes cookies são essenciais para o funcionamento básico do site e permitem que você navegue pelas páginas e utilize recursos essenciais, como acesso a áreas seguras. Eles não coletam informações pessoais identificáveis e são necessários para garantir a funcionalidade adequada do site. Cookies de desempenho Estes cookies coletam informações sobre como os visitantes usam o site, como quais "
+}
