@@ -163,9 +163,9 @@
 
   function setView(view) {
     state.view = view;
-    $('workspace-body').hidden=view==='uploads';$('software-ranking').hidden=view==='uploads';$('uploads-view').hidden=view!=='uploads';
+    $('workspace-body').hidden=view==='uploads';$('software-ranking').hidden=view!=='ranking';$('uploads-view').hidden=view!=='uploads';
     $('map-view').hidden = view !== 'map'; $('list-view').hidden = view !== 'list';
-    for (const [id,value] of [['view-map','map'],['view-list','list'],['view-uploads','uploads']]) {
+    for (const [id,value] of [['view-map','map'],['view-list','list'],['view-ranking','ranking'],['view-uploads','uploads']]) {
       $(id).classList.toggle('active',view === value); $(id).setAttribute('aria-pressed',String(view === value));
     }
     if (view === 'map') requestAnimationFrame(buildGraph);
@@ -325,6 +325,7 @@
   function setupNavigation() {
     $('view-map').addEventListener('click', () => setView('map'));
     $('view-list').addEventListener('click', () => setView('list'));
+    $('view-ranking').addEventListener('click', () => setView('ranking'));
     $('view-uploads').addEventListener('click',()=>{setView('uploads');window.AtlasSystem?.refreshUploads();});
     $('nav-list').addEventListener('click', () => { setView('list'); $('explorar').scrollIntoView({ behavior:'smooth' }); });
     $('reset-filters').addEventListener('click',reset); $('empty-reset').addEventListener('click',reset);

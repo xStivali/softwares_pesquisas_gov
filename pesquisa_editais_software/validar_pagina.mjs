@@ -69,7 +69,11 @@ try {
   assert.ok(await evaluate('document.querySelectorAll(".city-marker[data-kind=cluster]").length>0'));
   assert.match(await evaluate('document.getElementById("inspector-content").innerText'),/050\/2026/);
   // Ranking dos tipos de software, abaixo do mapa, calculado com os filtros atuais.
-  assert.ok(await evaluate('document.getElementById("workspace-body").nextElementSibling===document.getElementById("software-ranking") && !document.getElementById("software-ranking").hidden'));
+  assert.equal(await evaluate('document.getElementById("software-ranking").hidden'),true);
+  await click('view-ranking');
+  assert.equal((await getState()).view,'ranking');
+  assert.equal(await evaluate('document.getElementById("view-ranking").getAttribute("aria-pressed")'),'true');
+  assert.equal(await evaluate('document.getElementById("software-ranking").hidden || document.getElementById("map-view").hidden===false'),false);
   assert.equal(await evaluate('document.querySelectorAll("#ranking-list .ranking-row").length'),10);
   assert.deepEqual(await evaluate('[...document.querySelectorAll("#ranking-list .ranking-row")].slice(0,2).map(row=>[row.dataset.category,row.querySelector(".ranking-value").textContent])'),[['Gestão pública integrada / ERP / SIAFIC','12'],['Saúde pública / SAMU','5']]);
   await click('ranking-more');
@@ -87,6 +91,7 @@ try {
   await fs.writeFile(path.join(preview,'ranking.png'),Buffer.from((await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:rankingBox})).data,'base64'));
   await evaluate('document.querySelector("#ranking-list .ranking-row").click()');await pause(200);
   assert.equal((await getState()).category,'');assert.equal((await getState()).count,38);
+  await click('view-map');assert.equal(await evaluate('document.getElementById("software-ranking").hidden'),true);
   await evaluate('window.scrollTo(0,0)');await pause(100);
   const metrics = await send('Page.getLayoutMetrics');
   const desktop = await send('Page.captureScreenshot',{ format:'png', captureBeyondViewport:true, clip:{ x:0,y:0,width:1600,height:Math.min(1800,metrics.cssContentSize.height),scale:1 } });
@@ -124,7 +129,7 @@ try {
   assert.equal((await getState()).count,94);
   await click('only-pdfs'); assert.equal((await getState()).count,27);
   await click('view-list');
-  assert.equal(await evaluate('document.getElementById("software-ranking").hidden'),false);
+  assert.equal(await evaluate('document.getElementById("software-ranking").hidden'),true);
   assert.equal(await evaluate('document.querySelectorAll(".record-card").length'),27);
   await evaluate('window.scrollTo({top:0,behavior:"instant"})');await screenshot('list.png');
   await evaluate('document.querySelector(".record-card").click()'); await pause(100);
@@ -183,12 +188,14 @@ try {
   const mobileMetrics = await send('Page.getLayoutMetrics');
   const mobile = await send('Page.captureScreenshot',{ format:'png',captureBeyondViewport:true,clip:{ x:0,y:0,width:390,height:Math.min(2400,mobileMetrics.cssContentSize.height),scale:1 } });
   await fs.writeFile(path.join(preview,'mobile.png'),Buffer.from(mobile.data,'base64'));
+  await click('view-ranking');await evaluate('document.getElementById("software-ranking").scrollIntoView({block:"start",behavior:"instant"})');await pause(200);
+  assert.equal(await evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'),true);
   const mobileRanking=await evaluate(`(()=>{const rect=document.getElementById('software-ranking').getBoundingClientRect();return {x:0,y:rect.top+scrollY,width:390,height:rect.height,scale:1};})()`);
   assert.ok(mobileRanking.height>200);
   await fs.writeFile(path.join(preview,'ranking-mobile.png'),Buffer.from((await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:mobileRanking})).data,'base64'));
   await click('logout');await until(()=>evaluate('Boolean(document.getElementById("login-form"))'));
   assert.equal(await evaluate('fetch("/api/records").then(r=>r.status)'),401);
   assert.deepEqual(exceptions,[]);
-  console.log(JSON.stringify({ result:'OK', checks:['login compartilhado e logout','Brasil com 27 estados e 9 cidades iniciais','agrupamento nacional e aproximação por clique real','coordenadas de São João da Boa Vista','filtros e clique real na cidade','94 registros e 27 PDFs','lista e detalhes','zoom e rótulos de cidades','documentos protegidos','upload real reconhece cidade e módulos','nova cidade posicionada no mapa','revisão e situação','controles de atualização','mobile sem rolagem horizontal','ranking de softwares abaixo do mapa'], screenshots:['.preview/desktop.png','.preview/region.png','.preview/mobile.png'] }));
+  console.log(JSON.stringify({ result:'OK', checks:['login compartilhado e logout','Brasil com 27 estados e 9 cidades iniciais','agrupamento nacional e aproximação por clique real','coordenadas de São João da Boa Vista','filtros e clique real na cidade','94 registros e 27 PDFs','lista e detalhes','zoom e rótulos de cidades','documentos protegidos','upload real reconhece cidade e módulos','nova cidade posicionada no mapa','revisão e situação','controles de atualização','mobile sem rolagem horizontal','aba de ranking de softwares'], screenshots:['.preview/desktop.png','.preview/region.png','.preview/mobile.png'] }));
 } catch (error) { console.error(error); console.error(browserError.slice(-1500)); process.exitCode=1; }
 finally { socket?.close(); browser.kill();await server.atlas.shutdown();for(const target of [dataDir,profile]){const resolved=path.resolve(target);assert.ok(resolved.startsWith(path.resolve(preview)+path.sep));await fs.rm(resolved,{recursive:true,force:true}).catch(()=>{});} }

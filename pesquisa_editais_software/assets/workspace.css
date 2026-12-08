@@ -35,11 +35,10 @@ body{font-size:15px;line-height:1.5}button,input,select,textarea{font-family:inh
 .list-controls select{width:100%;min-width:0;min-height:42px;margin:0;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:13px;color:var(--text);text-overflow:ellipsis}
 @media(max-width:800px){.list-controls select{font-size:16px}.list-controls label:last-child{grid-column:1/-1}}
 .hero{padding-top:22px;padding-bottom:18px}
-@media(max-width:800px){.workspace-topbar{flex-wrap:wrap}.view-switch{flex:1 1 100%;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.view-button{font-size:12px;justify-content:center;white-space:nowrap;padding:9px 5px}.view-button .icon{display:none}.mobile-filter-button{margin-left:auto;min-height:34px}.featured-deadline{margin-left:0;flex:1;min-width:0;padding:0}.featured-deadline>span{font-size:10px}.featured-deadline strong{font-size:12px;white-space:nowrap}.featured-button{font-size:12px;padding:9px 10px}.stage-heading h2{font-size:20px}}
+@media(max-width:800px){.workspace-topbar{flex-wrap:wrap}.view-switch{flex:1 1 100%;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.view-button{font-size:12px;justify-content:center;white-space:nowrap;padding:9px 5px}.view-button .icon{display:none}.mobile-filter-button{margin-left:auto;min-height:34px}.featured-deadline{margin-left:0;flex:1;min-width:0;padding:0}.featured-deadline>span{font-size:10px}.featured-deadline strong{font-size:12px;white-space:nowrap}.featured-button{font-size:12px;padding:9px 10px}.stage-heading h2{font-size:20px}}
 @media(max-width:800px){.featured-copy{flex:1 1 180px;min-width:0}.featured-deadline{flex:1 1 145px;min-width:145px}.featured-button{flex:0 0 auto;min-width:120px}}
 /* Ranking dos softwares mais pedidos (abaixo do mapa). Uma série: uma cor só, barras finas com a ponta arredondada. */
-.software-ranking{position:relative;padding:22px 24px 18px;border-top:1px solid var(--line);background:#fff}
-.ranking-heading,.ranking-list,.ranking-empty{max-width:1080px}
+.list-view.software-ranking{position:relative;padding-top:18px}
 .ranking-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:12px}
 .ranking-heading .eyebrow{color:var(--muted)}
 .ranking-heading h3{margin:2px 0 3px;font-size:17px;font-weight:600;letter-spacing:-.3px;color:var(--text)}
@@ -63,6 +62,6 @@ body{font-size:15px;line-height:1.5}button,input,select,textarea{font-family:inh
 .ranking-tooltip{position:absolute;z-index:4;max-width:300px;padding:10px 13px;border:1px solid #cbdabb;border-radius:10px;background:#fff;box-shadow:0 6px 25px #34482d16;pointer-events:none;font-size:12px;line-height:1.5}
 .ranking-tooltip strong{display:block;font-weight:600;margin-bottom:3px}
 .ranking-tooltip small{display:block;font-size:11px;line-height:1.6;color:var(--muted)}
-@media (max-width:720px){.software-ranking{padding:16px 14px 14px}.ranking-heading{display:block}.ranking-hint{display:block;margin-top:6px}.ranking-row{grid-template-columns:26px minmax(0,1fr) 30px;grid-template-areas:"pos name value" ". track track";row-gap:5px;padding:6px}.ranking-position{grid-area:pos}.ranking-name{grid-area:name}.ranking-value{grid-area:value}.ranking-track{grid-area:track}}
+@media (max-width:720px){.ranking-heading{display:block}.ranking-hint{display:block;margin-top:6px}.ranking-row{grid-template-columns:26px minmax(0,1fr) 30px;grid-template-areas:"pos name value" ". track track";row-gap:5px;padding:6px}.ranking-position{grid-area:pos}.ranking-name{grid-area:name}.ranking-value{grid-area:value}.ranking-track{grid-area:track}}
 @media (prefers-reduced-motion:reduce){.ranking-bar{transition:none}}
 @media (forced-colors:active){.ranking-bar{background:CanvasText!important;forced-color-adjust:none}}
