@@ -53,14 +53,14 @@
   let visible = [];
   let modalReturnFocus = null;
 
-  function filtered() {
+  function filtered(ignoreCategory=false) {
     const terms = normalize(state.search).trim().split(/\s+/).filter(Boolean);
     return records.filter(record =>
       (!state.onlyEditals || record.tipo === 'Edital') &&
       (!state.onlyPDFs || Boolean(record.pdf_local)) &&
       (!state.region || record.uf === state.region) &&
       (!state.city || record.municipio === state.city) &&
-      (!state.category || categoriesOf(record).includes(state.category)) &&
+      (ignoreCategory || !state.category || categoriesOf(record).includes(state.category)) &&
       (!state.status || (state.status==='open' ? record.status?.accepts_proposals===true : state.status==='closed' ? ['encerrado','homologado'].includes(record.status?.code) : state.status==='suspended' ? ['suspenso','cancelado'].includes(record.status?.code) : state.status==='future' ? record.status?.code==='previsto' : record.status?.accepts_proposals==null)) &&
       (!state.year || referenceOf(record).slice(0,4) === state.year) &&
       terms.every(term => normalize(`${record.municipio} ${record.numero} ${record.orgao} ${record.categoria} ${record.objeto} ${record.processo}`).includes(term))
@@ -150,7 +150,7 @@
   }
 
   function update() {
-    visible = sorted(filtered()); updateFilters(); renderList(); renderInspector();
+    visible = sorted(filtered()); updateFilters(); renderList(); renderInspector(); renderRanking();
     if (state.view === 'map') buildGraph();
     window.ATLAS_READY = true;
     window.dispatchEvent(new CustomEvent('atlas:update', { detail:{ count:visible.length, view:state.view } }));
@@ -163,7 +163,7 @@
 
   function setView(view) {
     state.view = view;
-    $('workspace-body').hidden=view==='uploads';$('uploads-view').hidden=view!=='uploads';
+    $('workspace-body').hidden=view==='uploads';$('software-ranking').hidden=view==='uploads';$('uploads-view').hidden=view!=='uploads';
     $('map-view').hidden = view !== 'map'; $('list-view').hidden = view !== 'list';
     for (const [id,value] of [['view-map','map'],['view-list','list'],['view-uploads','uploads']]) {
       $(id).classList.toggle('active',view === value); $(id).setAttribute('aria-pressed',String(view === value));
@@ -238,6 +238,69 @@
     bindCards(container);
   }
 
+  // Ranking dos tipos de software: conta os editais que pedem cada tipo com todos os filtros, menos o de tipo,
+  // para que o tipo escolhido continue comparável aos demais. Cada edital conta uma vez por tipo.
+  let rankingExpanded=false;
+  const RANKING_TOP=10;
+  function softwareRanking() {
+    const scope=filtered(true),counts=new Map();
+    for (const record of scope) for (const category of new Set(categoriesOf(record).filter(Boolean))) {
+      const entry=counts.get(category) || { category,count:0,cities:new Set() };
+      entry.count++; entry.cities.add(record.municipio); counts.set(category,entry);
+    }
+    const ranked=[...counts.values()].sort((a,b)=>b.count-a.count || shortCategory(a.category).localeCompare(shortCategory(b.category),'pt-BR'));
+    ranked.forEach((entry,index)=>{ entry.position=index && entry.count===ranked[index-1].count ? ranked[index-1].position : index+1; });
+    return { ranked,total:scope.length };
+  }
+  function renderRanking() {
+    const { ranked,total }=softwareRanking(),list=$('ranking-list'),more=$('ranking-more');
+    const noun=state.onlyEditals ? ['edital','editais'] : ['registro','registros'];
+    const plural=count=>`${count} ${count===1 ? noun[0] : noun[1]}`;
+    const max=ranked[0]?.count || 1;
+    let shown=rankingExpanded ? ranked : ranked.slice(0,RANKING_TOP);
+    // O tipo selecionado sempre aparece, mesmo fora dos primeiros colocados.
+    if (state.category && !shown.some(entry=>entry.category===state.category)) shown=[...shown,...ranked.filter(entry=>entry.category===state.category)];
+    list.replaceChildren(...shown.map(entry=>{
+      const item=document.createElement('li'),button=document.createElement('button'),active=entry.category===state.category;
+      const share=total ? Math.round(entry.count/total*100) : 0;
+      button.type='button'; button.className='ranking-row'; button.dataset.category=entry.category;
+      button.setAttribute('aria-pressed',String(active));
+      button.setAttribute('aria-label',`${entry.position}º · ${shortCategory(entry.category)}: ${plural(entry.count)} (${share}% de ${plural(total)}), em ${entry.cities.size} ${entry.cities.size===1 ? 'cidade' : 'cidades'}. ${active ? 'Clique para remover o filtro.' : 'Clique para filtrar.'}`);
+      button.dataset.tip=`<strong>${escape(entry.category)}</strong><small>${plural(entry.count)} · ${share}% de ${plural(total)}<br>${entry.cities.size} ${entry.cities.size===1 ? 'cidade' : 'cidades'}: ${escape([...entry.cities].sort((a,b)=>a.localeCompare(b,'pt-BR')).join(', '))}</small>`;
+      button.innerHTML=`<span class="ranking-position">${entry.position}º</span><span class="ranking-name">${escape(shortCategory(entry.category))}</span><span class="ranking-track"><i class="ranking-bar"></i></span><span class="ranking-value">${entry.count}</span>`;
+      button.querySelector('.ranking-bar').style.width=`${Math.max(entry.count/max*100,2)}%`;
+      item.append(button); return item;
+    }));
+    list.classList.toggle('has-selection',Boolean(state.category));
+    $('ranking-empty').hidden=ranked.length>0;
+    more.hidden=ranked.length<=RANKING_TOP;
+    more.textContent=rankingExpanded ? 'Mostrar só os 10 primeiros' : `Ver todos os ${ranked.length} tipos`;
+    more.setAttribute('aria-expanded',String(rankingExpanded));
+    $('ranking-tooltip').hidden=true;
+  }
+  function setupRanking() {
+    const list=$('ranking-list'),tooltip=$('ranking-tooltip'),section=$('software-ranking');
+    const show=(row,x,y)=>{
+      tooltip.innerHTML=row.dataset.tip; tooltip.hidden=false;
+      const box=section.getBoundingClientRect(),width=tooltip.offsetWidth;
+      tooltip.style.left=`${Math.min(Math.max(x-box.left+14,8),box.width-width-8)}px`;
+      tooltip.style.top=`${y-box.top+16}px`;
+    };
+    list.addEventListener('pointermove',event=>{const row=event.target.closest('.ranking-row');if(row)show(row,event.clientX,event.clientY);else tooltip.hidden=true;});
+    list.addEventListener('pointerleave',()=>{tooltip.hidden=true;});
+    list.addEventListener('focusin',event=>{const row=event.target.closest('.ranking-row');if(!row)return;const rect=row.querySelector('.ranking-track').getBoundingClientRect();show(row,rect.left,rect.bottom-8);});
+    list.addEventListener('focusout',()=>{tooltip.hidden=true;});
+    list.addEventListener('click',event=>{
+      const row=event.target.closest('.ranking-row');if(!row)return;
+      state.category=state.category===row.dataset.category ? '' : row.dataset.category;
+      state.context=state.category ? { kind:'category',value:state.category } : state.city ? { kind:'city',value:state.city } : null;
+      state.selected=null; state.focus=null; update();
+      // Pelo teclado, o foco continua no mesmo tipo depois de redesenhar a lista.
+      if(event.detail===0)list.querySelector(`.ranking-row[data-category="${CSS.escape(row.dataset.category)}"]`)?.focus({preventScroll:true});
+    });
+    $('ranking-more').addEventListener('click',()=>{rankingExpanded=!rankingExpanded;renderRanking();});
+  }
+
   let geographicMap;
   function setMapMode(mode,render=true) {
     state.layout=mode;
@@ -297,7 +360,7 @@
   let refreshing=null;
   function refresh(){return refreshing ||= window.AtlasAPI.request('/api/records').then(data=>{snapshot=data;records.splice(0,records.length,...data.records);byId.clear();for(const record of records)byId.set(record.id,record);populateFilters();updateSummary();if(state.selected && !byId.has(state.selected))state.selected=null;update();}).finally(()=>{refreshing=null;});}
   async function openRecord(id){await refresh();const record=byId.get(id);if(!record)return;Object.assign(state,{region:'',city:'',category:'',status:'',year:'',search:'',onlyEditals:record.tipo==='Edital',onlyPDFs:false,context:null});setView('map');selectRecord(id);update();$('explorar').scrollIntoView({behavior:'smooth'});}
-  setupFilters(); setupNavigation(); setupGraphInteraction();updateSummary();update();
+  setupFilters(); setupNavigation(); setupGraphInteraction(); setupRanking();updateSummary();update();
   window.ATLAS_APP = { getState:() => ({ ...state, count:visible.length }), reset, setView,refresh,openRecord };
   window.AtlasAPI.connect();window.dispatchEvent(new Event('atlas:ready'));
 })().catch(error=>{if(location.protocol==='file:')document.body.innerHTML='<p class="noscript-message">Abra o Atlas pelo servidor para acessar o acervo compartilhado.</p>';else if(!/Entre no Atlas/.test(error.message))window.AtlasSystem?.toast(error.message);});
